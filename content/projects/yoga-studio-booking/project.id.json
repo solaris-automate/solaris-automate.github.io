@@ -8,11 +8,10 @@
   "problem": "Setiap pemesanan masuk lewat WhatsApp dan dicatat dengan tangan. Meja depan harus memeriksa transfer bank satu per satu, mencatat siapa yang masih punya sisa kredit di paket kelasnya, dan menagih orang yang memesan tetapi tidak pernah membayar. Kelas kadang kelebihan peserta. Pemilik baru tahu hasil sebulan setelah menjumlahkan percakapan, transfer, dan lembar kerja, dan honor pelatih dihitung manual dari daftar hadir.",
   "solution": "Satu aplikasi web dengan tiga pintu. Pelanggan memesan kelas atau membeli paket dari ponselnya, membayar lewat transfer bank, dan menerima konfirmasi lewat WhatsApp. Meja depan melihat satu daftar tugas: pembayaran yang perlu diverifikasi, kelas hari ini, pengingat yang perlu dikirim, dan keanggotaan yang hampir habis. Pemilik mendapat area keuangan dengan bahasa sederhana: laba per bulan, buku kas, honor pelatih yang dihitung dari kehadiran sebenarnya, dan ekspor ke Excel. Basis data itu sendiri menjamin bahwa kelas tidak pernah kelebihan peserta dan kredit tidak pernah terpakai dua kali.",
   "outcomes": [
-    "Launched on 13 Nov 2026 with an opening voucher, four weeks after work started (TODO confirm launch date and promo)",
+    "Diluncurkan pada 13 November 2026 dengan voucer pembukaan, empat minggu setelah pekerjaan dimulai",
     "Booking, payment checks and attendance moved from WhatsApp and paper to one app (TODO confirm)",
     "No double bookings or overbooked classes since launch: the seat limit is enforced by the database (TODO confirm)",
-    "Coach pay and the monthly profit report are produced from the system instead of by hand (TODO confirm)",
-    "39 rangkaian pengujian otomatis menjaga aturan pemesanan, kredit, pembayaran, dan keuangan"
+    "Coach pay and the monthly profit report are produced from the system instead of by hand (TODO confirm)"
   ],
   "features": [
     { "title": "Jadwal publik yang selalu terbaru", "description": "Situs menampilkan kelas minggu ini beserta sisa tempat, pelatih, dan tingkatannya, dalam bahasa Indonesia atau bahasa Inggris.", "persona": "customer" },
@@ -54,7 +53,8 @@
     "Alur bayar-dulu yang dibangun untuk transfer bank lokal: tempat ditahan untuk waktu tertentu, meja depan memverifikasi, dan tahanan yang tidak dibayar berakhir dengan sendirinya.",
     "Keuangan yang menjawab dua pertanyaan pemilik: uang yang diterima bulan ini (tanggal pembayaran) dan pendapatan dari kelas bulan ini (tanggal kelas), ditampilkan sampai angkanya cocok.",
     "Honor pelatih dihitung dari kehadiran dengan tingkatan yang diatur pemilik, sehingga penggajian selesai dalam hitungan menit.",
-    "Pengamanan: row-level security di setiap tabel, batasan masukan, dan log audit atas tindakan staf."
+    "Pengamanan: row-level security di setiap tabel, batasan masukan, dan log audit atas tindakan staf.",
+    "39 rangkaian pengujian otomatis menjaga aturan pemesanan, kredit, pembayaran, dan keuangan."
   ],
   "screenshots": [
     { "file": "screenshots/01-home-hero.png", "caption": "Situs publik: halaman depan studio" },

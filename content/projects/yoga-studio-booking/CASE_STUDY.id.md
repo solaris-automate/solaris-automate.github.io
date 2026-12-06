@@ -46,7 +46,7 @@ Buku kas mencatat setiap pembayaran, pengembalian dana, dan pengeluaran, lengkap
 
 ## Hasilnya
 
-Platform ini berjalan dari baris kode pertama sampai peluncuran dalam sekitar empat minggu dan dibuka untuk pelanggan dengan voucer pembukaan *(TODO confirm launch date and promo)*. Pemesanan, pemeriksaan pembayaran, dan presensi pindah dari percakapan WhatsApp dan kertas ke satu tempat *(TODO confirm)*. Karena batas tempat dijaga oleh basis data, kelebihan peserta tidak mungkin lagi terjadi *(TODO confirm: no overbooked classes since launch)*. Pemilik kini mendapat laporan laba bulanan dan honor pelatih dari sistem, bukan menyusunnya secara manual *(TODO confirm)*.
+Platform ini berjalan dari baris kode pertama sampai peluncuran dalam sekitar empat minggu dan dibuka untuk pelanggan pada 13 November 2026 dengan voucer pembukaan. Pemesanan, pemeriksaan pembayaran, dan presensi pindah dari percakapan WhatsApp dan kertas ke satu tempat *(TODO confirm)*. Karena batas tempat dijaga oleh basis data, kelebihan peserta tidak mungkin lagi terjadi *(TODO confirm: no overbooked classes since launch)*. Pemilik kini mendapat laporan laba bulanan dan honor pelatih dari sistem, bukan menyusunnya secara manual *(TODO confirm)*.
 
 Studio tidak perlu mengubah cara kerjanya: pelanggan tetap membayar lewat transfer bank dan berkomunikasi dengan studio lewat WhatsApp. Aplikasi ini mengambil alih pekerjaan menghitung, memeriksa, dan menagih dari meja depan, sehingga orang-orang di meja depan punya lebih banyak waktu untuk orang-orang di atas matras.
 
