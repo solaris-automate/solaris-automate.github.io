@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import fontUrl from '@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2?url';
 import { t, href, switchLang, EMAIL, type Lang } from '../i18n/ui';
+import { getProjects } from '../lib/projects';
+import Logo from '../components/Logo.astro';
 
 interface Props {
   lang: Lang;
@@ -11,8 +13,13 @@ interface Props {
   bodyClass?: string;
   style?: string;
   themeColor?: string;
+  /** Colours for the soft light at the top of the page; defaults to the first three projects. */
+  glow?: string[];
 }
 const { lang, title, description, ogImage = 'og/site.png', bodyClass, style, themeColor } = Astro.props;
+// The page is lit by the work itself: each project's own colour, so the glow changes when projects do.
+const glowColors = Astro.props.glow ?? getProjects(lang).slice(0, 3).map((p) => p.tint.fill);
+const glowStyle = [0, 1, 2].map((i) => `--g${i + 1}:${glowColors[i % glowColors.length] ?? 'transparent'}`).join(';');
 const s = t(lang);
 const other: Lang = lang === 'en' ? 'id' : 'en';
 const site = Astro.site!;
@@ -38,12 +45,12 @@ const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="en" href={alt('en')} />
     <link rel="alternate" hreflang="id" href={alt('id')} />
-    <link rel="alternate" hreflang="x-default" href={alt('en')} />
+    <link rel="alternate" hreflang="x-default" href={alt('id')} />
     <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/?$/, '/')}favicon.svg`} type="image/svg+xml" />
     <link rel="sitemap" href={`${import.meta.env.BASE_URL.replace(/\/?$/, '/')}sitemap-index.xml`} />
-    <meta name="theme-color" media="(prefers-color-scheme: light)" content={themeColor ?? '#f3f3f0'} />
-    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111214" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content={themeColor ?? '#f4f5f7'} />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111925" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Solaris" />
     <meta property="og:title" content={title} />
@@ -57,9 +64,10 @@ const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
     <slot name="head" />
   </head>
   <body class={bodyClass} style={style}>
+    <div class="page-glow" aria-hidden="true" style={glowStyle}></div>
     <a class="skip" href="#main">{s.skip}</a>
     <header class="site-header wrap">
-      <a class="wordmark" href={href(lang)} aria-label={s.nav.home}>Solaris</a>
+      <a class="wordmark" href={href(lang)} aria-label={s.nav.home}><Logo class="logo" /></a>
       <nav aria-label="Main">
         <ul>
           {
@@ -85,7 +93,7 @@ const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
     </main>
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <p class="footer-mark">Solaris</p>
+        <p class="footer-mark"><Logo class="logo" /><span class="visually-hidden">Solaris</span></p>
         <p>{s.footer.line}</p>
         <p><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
         <p class="footer-meta">
@@ -98,6 +106,35 @@ const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
 </html>
 
 <style>
+  .page-glow {
+    position: absolute;
+    inset: 0 0 auto;
+    height: min(64rem, 140vh);
+    z-index: -1;
+    pointer-events: none;
+    --a: 30%;
+    background:
+      radial-gradient(42% 52% at 84% 26%, color-mix(in oklab, var(--g2) var(--a), transparent), transparent 72%),
+      radial-gradient(36% 46% at 62% 46%, color-mix(in oklab, var(--g1) var(--a), transparent), transparent 72%),
+      radial-gradient(40% 44% at 100% 64%, color-mix(in oklab, var(--g3) var(--a), transparent), transparent 72%),
+      radial-gradient(46% 38% at 8% 0%, color-mix(in oklab, var(--g1) calc(var(--a) * 0.55), transparent), transparent 70%);
+    mask-image: linear-gradient(to bottom, #000 45%, transparent);
+  }
+  @media (prefers-color-scheme: dark) {
+    .page-glow {
+      --a: 34%;
+    }
+  }
+  @media (max-width: 959px) {
+    .page-glow {
+      height: min(56rem, 150vh);
+      background:
+        radial-gradient(70% 34% at 85% 52%, color-mix(in oklab, var(--g2) var(--a), transparent), transparent 72%),
+        radial-gradient(60% 30% at 20% 62%, color-mix(in oklab, var(--g1) var(--a), transparent), transparent 72%),
+        radial-gradient(70% 30% at 100% 78%, color-mix(in oklab, var(--g3) var(--a), transparent), transparent 72%),
+        radial-gradient(70% 26% at 0% 0%, color-mix(in oklab, var(--g1) calc(var(--a) * 0.55), transparent), transparent 70%);
+    }
+  }
   .skip {
     position: absolute;
     left: var(--s-3);
@@ -126,10 +163,12 @@ const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    font-size: 1.4rem;
-    font-weight: 820;
-    letter-spacing: -0.045em;
     text-decoration: none;
+  }
+  .wordmark :global(.logo) {
+    display: block;
+    height: 1.9rem;
+    width: auto;
   }
   nav ul {
     display: flex;
@@ -177,9 +216,11 @@ const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
   }
   .footer-mark {
     color: var(--ink);
-    font-size: 1.1rem;
-    font-weight: 820;
-    letter-spacing: -0.045em;
+  }
+  .footer-mark :global(.logo) {
+    display: block;
+    height: 1.6rem;
+    width: auto;
   }
   .footer-meta {
     display: flex;
@@ -187,9 +228,20 @@ const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
     gap: var(--s-3);
     margin-top: var(--s-2);
   }
-  @media (max-width: 400px) {
-    .wordmark {
-      font-size: 1.2rem;
+  /* Phones: the Indonesian menu is the longest, so logo and links tighten to keep all four on one line */
+  @media (max-width: 440px) {
+    .site-header {
+      gap: var(--s-1);
+    }
+    .wordmark :global(.logo) {
+      height: 1.45rem;
+    }
+    nav ul {
+      gap: 0;
+    }
+    nav a {
+      padding-inline: 0.3rem;
+      font-size: var(--step--1);
     }
   }
 </style>

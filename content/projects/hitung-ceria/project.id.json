@@ -1,0 +1,65 @@
+{
+  "name": "Hitung Ceria: aplikasi penjadwalan bimbingan belajar",
+  "client": "Bimbingan belajar matematika anak di Surabaya (nama dirahasiakan)",
+  "industry": "Pendidikan / bimbingan belajar",
+  "role": "Dari awal sampai akhir: perencanaan produk bersama pemilik, UX dan UI, antarmuka, API, basis data, hosting, pencadangan, serta dukungan berkelanjutan",
+  "tagline": "Pemesanan les, presensi, dan catatan perkembangan untuk bimbingan belajar yang sibuk, di ponsel apa pun",
+  "summary": "Aplikasi web yang menggantikan percakapan WhatsApp dan buku presensi kertas di sebuah bimbingan belajar matematika anak. Orang tua memesan dan memindahkan jadwal les sendiri, guru mencatat presensi dan menulis catatan perkembangan di setiap pertemuan, dan petugas administrasi melihat pembayaran, jam les, buku, serta jadwal hari itu di satu tempat.",
+  "problem": "Penjadwalan berjalan lewat pesan WhatsApp dan buku presensi kertas. Petugas administrasi mengetik ulang jadwal harian secara manual, mencatat sisa jam prabayar setiap keluarga di lembar kerja, dan orang tua baru tahu perkembangan anaknya jika bertanya. Pemesanan ganda, jam yang terlupa, dan kebingungan pembayaran di akhir bulan sering terjadi.",
+  "solution": "Satu aplikasi web yang dapat dipasang di ponsel, dengan tiga tampilan. Orang tua melihat sisa jam anaknya, memesan jadwal tetap mingguan atau les satuan (paling lambat 24 jam sebelumnya), membatalkan atau memindahkannya, dan menerima notifikasi saat guru menulis catatan. Guru mendapat daftar siswa hari itu yang dikelompokkan per jam, lalu mencatat presensi beserta catatan singkat. Admin mengelola pembayaran, cuti sebulan, les pengganti, hari libur, stok dan pemesanan ulang buku, poin hadiah, serta formulir pembayaran dari dasbor yang menampilkan pekerjaan hari itu.",
+  "outcomes": [
+    "Keluarga memesan dan mengubah jadwal les sendiri, kapan saja, sesuai aturan lembaga (pemesanan 24 jam sebelumnya, kapasitas per jam, dan jam istirahat harian)",
+    "Catatan perkembangan setiap pertemuan langsung sampai ke ponsel orang tua satu kali, begitu guru menyimpannya",
+    "Jam prabayar dicatat sebagai buku besar yang hanya bisa ditambah, sehingga setiap jam yang ditambahkan, dipakai, atau dikembalikan dapat ditelusuri",
+    "Jadwal harian untuk grup staf dan formulir pembayaran setiap keluarga dibuat dengan satu ketukan, tanpa diketik ulang",
+    "TODO confirm: number of families and students using it, and time saved at the front desk per week",
+    "TODO confirm: drop in scheduling mistakes or unpaid months since launch"
+  ],
+  "features": [
+    { "title": "Pemesanan mandiri", "description": "Jadwal tetap mingguan atau les satuan, 30 menit sampai 2 jam, dengan sisa kursi per jam yang selalu terbaru dan aturan 24 jam yang dijaga oleh server.", "persona": "parent" },
+    { "title": "Sisa jam sekilas", "description": "Jam di akun, jam yang sudah terjadwal dan yang masih bisa dipesan, status pembayaran bulan ini, serta les mendatang lengkap dengan tombol ubah dan batal.", "persona": "parent" },
+    { "title": "Catatan perkembangan dan poin", "description": "Catatan guru dari setiap pertemuan, buku yang sudah selesai, dan poin hadiah yang bisa ditukar dengan hadiah kecil.", "persona": "parent" },
+    { "title": "Daftar siswa per jam", "description": "Siswa hari ini dikelompokkan menurut jam mulai, dengan pilihan hadir, tidak datang, atau izin, catatan wajib untuk yang hadir, dan jam kedatangan.", "persona": "teacher" },
+    { "title": "Aman meski dua orang mencatat bersamaan", "description": "Setiap penyimpanan membawa versi data yang dilihat; jika rekan lain menyimpan lebih dulu, layar menampilkan catatan rekan itu alih-alih menimpanya.", "persona": "teacher" },
+    { "title": "Dasbor administrasi", "description": "Jumlah les hari ini dan jam tersibuk, ditambah pekerjaan yang perlu diselesaikan: les yang belum dicatat, jam yang hampir habis, bulan yang belum dibayar, dan keluarga yang belum menyalakan notifikasi.", "persona": "admin" },
+    { "title": "Pembayaran, cuti sebulan, dan les pengganti", "description": "Catat pembayaran bulanan (8 jam), beri cuti sebulan yang membatalkan les bulan itu dan mengembalikan jamnya, tambahkan les pengganti, serta ubah atau persingkat jadwal les.", "persona": "admin" },
+    { "title": "Stok buku dan perkiraan pemesanan ulang", "description": "Jumlah buku di rak, siapa memakai buku apa, dan berapa yang perlu dipesan sebelum siswa kehabisan, dihitung dari kecepatan belajar setiap kelas.", "persona": "admin" },
+    { "title": "Teks jadwal dan formulir pembayaran sekali ketuk", "description": "Salin jadwal hari itu dalam format grup staf, dan buat formulir pembayaran keluarga sebagai gambar untuk ditempel di percakapan mereka.", "persona": "admin" },
+    { "title": "Hari libur dan jadwal guru", "description": "Libur nasional terisi otomatis, hari libur lembaga sendiri, jam buka dan kapasitas per hari, serta guru yang bertugas di setiap hari.", "persona": "admin" }
+  ],
+  "personas": [
+    { "id": "parent", "label": "Orang tua", "description": "Memesan les untuk satu anak atau lebih dan mengikuti perkembangannya, sebagian besar dari ponsel." },
+    { "id": "teacher", "label": "Guru", "description": "Menjalankan les hari itu serta mencatat presensi dan catatan perkembangan, dari tablet atau ponsel." },
+    { "id": "admin", "label": "Admin", "description": "Mengurus pendaftaran, pembayaran, jadwal, buku, dan rencana harian, dari laptop." }
+  ],
+  "stack": {
+    "frontend": "React 18, TypeScript, Vite; aplikasi web yang dapat dipasang (PWA) dengan notifikasi web push",
+    "backend": "Node.js, TypeScript, Express 4, validasi Zod",
+    "database": "PostgreSQL 16 dengan row-level security dan buku besar yang hanya bisa ditambah",
+    "hosting": "Satu VPS dengan Docker Compose dan Nginx; GitHub Actions memasang pembaruan setiap kali semua pengujian lolos",
+    "other": ["Web Push (VAPID)", "Server-sent events untuk pembaruan langsung", "Kata sandi Argon2id", "Pencadangan terenkripsi setiap malam ke penyimpanan di luar server", "Antarmuka dua bahasa (Indonesia, Inggris)"]
+  },
+  "highlights": [
+    "Dua staf dapat mencatat les yang sama secara bersamaan: setiap penyimpanan membawa versi yang dilihatnya, sehingga penyimpanan yang terlambat ditolak dan ditampilkan, tidak pernah diterapkan diam-diam.",
+    "Jam prabayar dan poin hadiah dicatat sebagai buku besar yang hanya bisa ditambah, dengan penguncian per siswa, sehingga kesalahan dikoreksi dengan entri baru dan setiap saldo dapat dijelaskan.",
+    "Setiap aturan penting (pemesanan 24 jam sebelumnya, kapasitas per jam, jam istirahat harian, cuti sebulan) dijaga di server dalam satu lapisan yang teruji; layar hanya mencerminkannya.",
+    "Permintaan yang dikirim ulang tidak pernah diterapkan dua kali: pemesanan, perubahan stok, dan hadiah membawa kunci idempotensi.",
+    "Row-level security di basis data membuat akun sebuah keluarga hanya dapat membaca data anak-anaknya sendiri, sekalipun ada kesalahan pada salah satu rute API.",
+    "Pembaruan langsung hanya mengirim topik dan setiap layar mengambil ulang datanya, sehingga peristiwa yang usang atau palsu tidak pernah menampilkan data yang salah."
+  ],
+  "screenshots": [
+    { "file": "screenshots/admin-dashboard-desktop.png", "caption": "Hari kerja administrasi sekilas, lengkap dengan pekerjaan yang perlu diselesaikan" },
+    { "file": "screenshots/admin-roster-desktop.png", "caption": "Daftar siswa hari ini per jam, dengan salin jadwal sekali ketuk untuk grup staf" },
+    { "file": "screenshots/admin-students-desktop.png", "caption": "Data siswa dengan jam, pembayaran, buku, dan status notifikasi" },
+    { "file": "screenshots/admin-book-stock-desktop.png", "caption": "Stok buku per kelas, dan siapa memakai buku apa" },
+    { "file": "screenshots/admin-book-analysis-desktop.png", "caption": "Perkiraan pemesanan ulang dari kecepatan belajar setiap kelas" },
+    { "file": "screenshots/admin-assignments-desktop.png", "caption": "Jadwal guru, jam buka, dan kapasitas per hari" },
+    { "file": "screenshots/admin-points-desktop.png", "caption": "Poin hadiah untuk buku yang sudah selesai" },
+    { "file": "screenshots/teacher-roster-desktop.png", "caption": "Daftar siswa guru: catat presensi dan tulis catatan" },
+    { "file": "screenshots/parent-home-desktop.png", "caption": "Beranda orang tua: jam, poin, dan les mendatang" },
+    { "file": "screenshots/start-picker-desktop.png", "caption": "Layar awal demo: pilih peran" },
+    { "file": "screenshots/parent-home-phone.jpg", "caption": "Di ponsel orang tua" },
+    { "file": "screenshots/teacher-roster-phone.jpg", "caption": "Mencatat presensi di ponsel" },
+    { "file": "screenshots/admin-dashboard-phone.jpg", "caption": "Dasbor di ponsel" }
+  ]
+}

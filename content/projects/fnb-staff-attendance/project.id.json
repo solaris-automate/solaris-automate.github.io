@@ -1,0 +1,65 @@
+{
+  "name": "Presensi Karyawan & Pengaturan Shift (F&B)",
+  "client": "Toko roti dan dapur kopi di Surabaya (nama dirahasiakan; demo memakai nama karangan \"Surya Bakery\")",
+  "industry": "Makanan & minuman / toko roti",
+  "role": "TODO confirm: product design and full-stack build (UX and UI, front end, database and business rules, photo storage, Google Sheets report, deployment) and ongoing maintenance",
+  "tagline": "Presensi dengan foto dan GPS, pencatatan istirahat, serta denda otomatis untuk toko roti yang sibuk",
+  "summary": "Aplikasi presensi yang mengutamakan ponsel untuk barista dan staf dapur sebuah toko roti. Karyawan masuk dan pulang dengan foto langsung dan pemeriksaan lokasi, karyawan paruh waktu mencatat waktu istirahatnya, dan pemilik mendapat rekap keterlambatan, jam kerja bersih, dan denda setiap bulan, ditambah Google Sheets yang diperbarui setiap jam.",
+  "problem": "Presensi di toko roti ini bergantung pada kepercayaan dan ingatan. Tidak ada yang bisa membuktikan siapa datang jam berapa, waktu istirahat diam-diam bertambah panjang, dan di akhir bulan pemilik menyusun jam kerja dan denda keterlambatan secara manual dari pesan WhatsApp dan catatan kertas. Karyawan paruh waktu dan karyawan mahasiswa bekerja dengan jam dan shift yang berbeda, sehingga satu lembar presensi kertas tidak cocok untuk semuanya.",
+  "solution": "Satu aplikasi web yang berjalan di ponsel karyawan mana pun. Setiap karyawan memilih namanya, memasukkan PIN 4 digit, lalu melakukan presensi masuk dengan foto yang diambil di dalam aplikasi, dan hanya bisa dilakukan saat ponsel berada dalam radius toko. Karyawan paruh waktu memulai dan mengakhiri istirahat dengan cara yang sama, dan mahasiswa bisa pulang lalu masuk lagi di sela jadwal kuliah. Tampilan pemilik menunjukkan siapa yang bekerja hari ini, rekap bulanan berisi keterlambatan, jam kerja bersih, dan denda per orang (sampai ke foto dan titik GPS setiap hari), pengelolaan karyawan, jam shift, serta jadwal mingguan. Setiap jam, sistem menyalin semua data ke Google Sheets milik pemilik.",
+  "outcomes": [
+    "Setiap presensi masuk, pulang, dan istirahat disertai foto langsung dan posisi GPS, dan server menolak presensi dari luar radius toko",
+    "Keterlambatan terhadap jadwal shift, istirahat yang melewati batas, jam kerja bersih, dan dendanya dihitung oleh sistem, sehingga rekap bulanan tidak perlu lagi dihitung manual",
+    "Google Sheets milik pemilik diperbarui setiap jam, dengan satu halaman bulanan untuk setiap karyawan",
+    "Foto presensi yang berumur lebih dari enam bulan dihapus otomatis, sedangkan catatan presensinya tetap disimpan",
+    "TODO confirm: how many staff use it each day, and since when",
+    "TODO confirm: time saved preparing the monthly recap and payroll",
+    "TODO confirm: any change in late arrivals since lateness and fines became visible"
+  ],
+  "features": [
+    { "title": "Masuk dengan nama dan PIN", "description": "Karyawan memilih namanya dan mengetik PIN 4 digit di papan angka besar, tanpa email atau kata sandi. Salah PIN berulang kali mengunci nama itu selama 15 sampai 60 menit.", "persona": "employee" },
+    { "title": "Presensi dengan foto dan lokasi", "description": "Kamera di dalam aplikasi mengambil foto langsung (tidak bisa mengunggah dari galeri), dan posisi ponsel harus berada dalam radius toko, lalu diperiksa lagi di server.", "persona": "employee" },
+    { "title": "Istirahat untuk karyawan paruh waktu", "description": "Mulai dan akhiri istirahat dengan foto. Menit yang melewati jatah 30 menit dipotong dari jam kerja dan dikenai denda, dan presensi pulang tertahan sampai istirahat ditutup.", "persona": "employee" },
+    { "title": "Hari kerja terpisah", "description": "Pulang lalu masuk lagi di hari yang sama, untuk mahasiswa yang bekerja di sela jadwal kuliah. Setiap sesi dicatat dan dijumlahkan secara terpisah.", "persona": "employee" },
+    { "title": "Cuti dan sakit", "description": "Catat cuti atau sakit beserta keterangan sebagai ganti presensi masuk; hari itu tidak bisa sekaligus dicatat hadir.", "persona": "employee" },
+    { "title": "Jadwal mingguan sekilas", "description": "Shift minggu ini per peran, Senin sampai Jumat, bisa dilihat dari layar masuk.", "persona": "employee" },
+    { "title": "Siapa yang bekerja hari ini", "description": "Karyawan hari ini atau tanggal sebelumnya, dipisah antara barista dan dapur, dengan tanda bagi yang terlambat datang atau terlambat kembali dari istirahat.", "persona": "admin" },
+    { "title": "Rekap bulanan dengan denda", "description": "Per orang: hari hadir, cuti, sakit, dan tidak hadir, jam kerja bersih, keterlambatan, dan denda, yang bisa dibuka sampai ke jam, istirahat, foto, dan titik GPS setiap hari.", "persona": "admin" },
+    { "title": "Pengelolaan karyawan", "description": "Tambah karyawan, ubah peran, jenis kepegawaian, atau PIN, nonaktifkan tanpa kehilangan riwayat, atau hapus permanen.", "persona": "admin" },
+    { "title": "Shift, durasi, dan jadwal", "description": "Atur jam kerja wajib untuk karyawan paruh waktu dan mahasiswa, jatah istirahat, jam mulai setiap shift, dan siapa bertugas di shift mana setiap harinya.", "persona": "admin" },
+    { "title": "Google Sheets setiap jam", "description": "Data karyawan, presensi, dan pengaturan disalin ke lembar kerja pemilik setiap jam, dengan satu halaman bulanan per karyawan dan denda yang ditandai.", "persona": "admin" }
+  ],
+  "personas": [
+    { "id": "employee", "label": "Karyawan", "description": "Barista atau staf dapur, paruh waktu atau karyawan mahasiswa, yang melakukan presensi dari ponselnya sendiri di toko." },
+    { "id": "admin", "label": "Pemilik", "description": "Menjalankan toko roti dan memeriksa presensi, keterlambatan, dan denda, sebagian besar dari laptop." }
+  ],
+  "stack": {
+    "frontend": "React 18, Vite, Tailwind CSS dengan peran warna Material Design 3; aplikasi web yang mengutamakan ponsel, dengan area admin yang dimuat terpisah",
+    "backend": "Fungsi PostgreSQL di Supabase yang memuat semua aturan bisnis, ditambah dua Supabase Edge Functions (Deno) untuk unggah foto dan tautan foto berumur pendek",
+    "database": "PostgreSQL (Supabase) dengan row-level security yang menolak semua akses langsung; setiap baca dan tulis melewati fungsi yang tervalidasi",
+    "hosting": "Cloudflare Pages untuk antarmuka; Supabase untuk basis data, penyimpanan foto privat, dan fungsi",
+    "other": ["PIN yang di-hash dengan bcrypt dan token sesi bertanda tangan HMAC", "Tugas terjadwal pg_cron untuk masa simpan foto dan pembersihan data", "Google Apps Script yang menyinkronkan ke Google Sheets setiap jam", "Fon yang di-host sendiri dan Content-Security-Policy yang ketat"]
+  },
+  "highlights": [
+    "Dua ketukan cepat pada tombol Masuk tidak pernah membuka dua sesi: indeks unik parsial membuat penyimpanan kedua gagal di dalam basis data, sementara sesi yang sudah ditutup tetap memungkinkan shift kedua di hari yang sama.",
+    "Setiap aturan bisnis berada di basis data di balik row-level security yang menolak semua akses, setiap fungsi berhak khusus mengunci search path-nya, dan karyawan dikenali dari token bertanda tangan, bukan dari data yang dikirim layar.",
+    "Lokasi diperiksa dua kali, di ponsel untuk tanggapan instan dan sekali lagi di server dengan jarak haversine, sehingga permintaan palsu dari luar toko ditolak.",
+    "Keterlambatan diukur terhadap shift terjadwal terdekat dan kelebihan istirahat dipotong dari jam kerja, dengan aturan yang sama di aplikasi dan di Google Sheets, sehingga keduanya selalu sama.",
+    "Proses masuk tahan tebakan: PIN bcrypt, penguncian bertingkat (15, 30, 60 menit), dan batas frekuensi penulisan secara keseluruhan maupun per sesi.",
+    "Foto disimpan di penyimpanan privat dan hanya ditampilkan lewat tautan bertanda tangan yang berlaku 60 detik; tugas setiap malam menghapus foto yang berumur lebih dari enam bulan."
+  ],
+  "screenshots": [
+    { "file": "screenshots/admin-recap-desktop.png", "caption": "Rekap bulanan: jam kerja bersih, keterlambatan, dan denda per orang" },
+    { "file": "screenshots/admin-recap-detail-desktop.png", "caption": "Bulan satu karyawan, hari demi hari, dengan jam istirahat, denda, foto, dan GPS" },
+    { "file": "screenshots/admin-today-desktop.png", "caption": "Siapa yang bekerja hari ini, dengan tanda bagi yang terlambat" },
+    { "file": "screenshots/admin-staff-desktop.png", "caption": "Daftar karyawan dengan peran, jenis kepegawaian, dan status" },
+    { "file": "screenshots/admin-shifts-desktop.png", "caption": "Jam kerja wajib, jatah istirahat, jam shift, dan jadwal mingguan" },
+    { "file": "screenshots/employee-login-desktop.png", "caption": "Masuk dengan nama, dengan jadwal mingguan satu ketukan jauhnya" },
+    { "file": "screenshots/employee-schedule-desktop.png", "caption": "Jadwal minggu ini per peran dan shift" },
+    { "file": "screenshots/employee-attendance-desktop.png", "caption": "Sudah presensi masuk dan berada dalam radius toko" },
+    { "file": "screenshots/start-picker-desktop.png", "caption": "Layar awal demo: pilih peran atau langsung ke seorang karyawan" },
+    { "file": "screenshots/employee-break-phone.png", "caption": "Sedang istirahat: presensi pulang menunggu sampai istirahat ditutup" },
+    { "file": "screenshots/employee-camera-phone.png", "caption": "Presensi masuk dengan foto langsung (diperagakan di demo)" },
+    { "file": "screenshots/admin-recap-phone.png", "caption": "Rekap pemilik di ponsel" }
+  ]
+}

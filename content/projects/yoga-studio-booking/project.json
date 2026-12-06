@@ -1,7 +1,7 @@
 {
   "slug": "yoga-studio-booking",
   "name": "Yoga studio booking and back office",
-  "client": "Sanggar Yoga Surabaya",
+  "client": "Sanggar Yoga Surabaya (a pseudonym; the studio's real name is withheld)",
   "industry": "Fitness and wellness (boutique yoga studio)",
   "year": 2026,
   "role": "Design, full-stack build and launch",
@@ -12,11 +12,10 @@
   "problem": "Every booking came in by WhatsApp and was written down by hand. The front desk had to check bank transfers one by one, keep track of who still had credits left on a class package, and chase people who booked and never paid. Classes were sometimes overbooked. The owner only found out how the month went after adding up chats, transfers and a spreadsheet, and coach pay was worked out by hand from the attendance list.",
   "solution": "One web app with three doors. Customers book a class or buy a package from their phone, pay by bank transfer and get a WhatsApp confirmation. The front desk sees one to-do list: payments to verify, classes for today, reminders to send and memberships about to run out. The owner gets a plain-language finance area with profit by month, a cash book, coach pay worked out from real attendance, and an Excel export. The database itself guarantees that a class can never be overbooked and that credits are never spent twice.",
   "outcomes": [
-    "Launched on 13 Nov 2026 with an opening voucher, four weeks after work started (TODO confirm launch date and promo)",
+    "Launched on 13 November 2026 with an opening voucher, four weeks after work started",
     "Booking, payment checks and attendance moved from WhatsApp and paper to one app (TODO confirm)",
     "No double bookings or overbooked classes since launch: the seat limit is enforced by the database (TODO confirm)",
-    "Coach pay and the monthly profit report are produced from the system instead of by hand (TODO confirm)",
-    "39 automated test suites guard booking, credits, payments and finance rules"
+    "Coach pay and the monthly profit report are produced from the system instead of by hand (TODO confirm)"
   ],
   "features": [
     { "title": "Live public timetable", "description": "The website shows this week's classes with the seats left, coach and level, in Indonesian or English.", "persona": "customer" },
@@ -58,7 +57,8 @@
     "Pay-first flow built around local bank transfers: seats are held for a set time, the desk verifies, unpaid holds expire on their own.",
     "Finance that answers both owner questions: money received this month (payment date) and what this month's classes earned (class date), shown to add up.",
     "Coach pay worked out from attendance with owner-set tiers, so payroll takes minutes.",
-    "Security hardening: row-level security on every table, input limits and an audit log of staff actions."
+    "Security hardening: row-level security on every table, input limits and an audit log of staff actions.",
+    "39 automated test suites guard booking, credits, payments and finance rules."
   ],
   "screenshots": [
     { "file": "screenshots/01-home-hero.png", "caption": "Public website: the studio's front page", "persona": "customer" },

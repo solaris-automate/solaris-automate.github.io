@@ -46,7 +46,7 @@ The cash book lists every payment, refund and expense, with filters and an Excel
 
 ## Results
 
-The platform went from first commit to launch in about four weeks and opened to customers with an opening voucher *(TODO confirm launch date and promo)*. Booking, payment checks and attendance moved out of WhatsApp threads and paper into one place *(TODO confirm)*. Because seat limits are enforced by the database, overbooking is no longer possible *(TODO confirm: no overbooked classes since launch)*. The owner now gets the monthly profit report and coach pay from the system instead of building them by hand *(TODO confirm)*.
+The platform went from first commit to launch in about four weeks and opened to customers on 13 November 2026 with an opening voucher. Booking, payment checks and attendance moved out of WhatsApp threads and paper into one place *(TODO confirm)*. Because seat limits are enforced by the database, overbooking is no longer possible *(TODO confirm: no overbooked classes since launch)*. The owner now gets the monthly profit report and coach pay from the system instead of building them by hand *(TODO confirm)*.
 
 The studio didn't have to change how it works: customers still pay by bank transfer and talk to the studio on WhatsApp. The app takes the counting, checking and chasing off the desk's hands, so the people at the desk have more time for the people on the mats.
 

@@ -1,0 +1,11 @@
+---
+// The Solaris logo. The word takes the current text colour, so it works on light and dark grounds.
+import { MARK, WORD, LOGO_W, LOGO_H } from '../lib/logo';
+interface Props {
+  class?: string;
+}
+const { class: cls } = Astro.props;
+const inner = `${MARK}<g fill="currentColor">${WORD}</g>`;
+---
+
+<svg class={cls} viewBox={`0 0 ${LOGO_W} ${LOGO_H}`} aria-hidden="true" focusable="false" set:html={inner} />

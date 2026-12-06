@@ -6,6 +6,7 @@ import { Resvg } from '@resvg/resvg-js';
 import sharp from 'sharp';
 import type { Project } from './projects';
 import { NEUTRAL } from './color';
+import { logoSvg, LOGO_W, LOGO_H } from './logo';
 
 const fontDir = path.join(process.cwd(), 'node_modules', '@fontsource', 'schibsted-grotesk', 'files');
 const font = (w: number) => fs.readFileSync(path.join(fontDir, `schibsted-grotesk-latin-${w}-normal.woff`));
@@ -18,6 +19,16 @@ type Node = { type: string; props: Record<string, any> };
 const h = (type: string, style: Record<string, any>, children?: any, extra: Record<string, any> = {}): Node => ({
   type,
   props: { style: { display: 'flex', ...style }, children, ...extra },
+});
+
+const logo = (ink: string, height: number): Node => ({
+  type: 'img',
+  props: {
+    src: `data:image/svg+xml;base64,${Buffer.from(logoSvg(ink)).toString('base64')}`,
+    height,
+    width: Math.round((height * LOGO_W) / LOGO_H),
+    style: { display: 'flex' },
+  },
 });
 
 async function render(node: Node) {
@@ -49,7 +60,7 @@ export async function projectOg(p: Project) {
         color: p.tint.onFill,
       },
       [
-        h('div', { fontSize: 34, fontWeight: 800, letterSpacing: -1.5 }, 'Solaris'),
+        logo(p.tint.onFill, 44),
         h('div', { flexDirection: 'column', gap: 18 }, [
           h('div', { fontSize: p.name.length > 34 ? 46 : 54, fontWeight: 800, lineHeight: 1.04, letterSpacing: -1.8 }, p.name),
           h('div', { fontSize: 24, fontWeight: 500, lineHeight: 1.3, color: p.tint.onFillMuted }, p.tagline),
@@ -78,8 +89,8 @@ export async function siteOg(projects: Project[], pitch: string) {
   const node = h(
     'div',
     {
-      width: 1200,
-      height: 630,
+      width: 1200 - 144, // satori sizes the content box, so take the padding off
+      height: 630 - 128,
       fontFamily: 'Schibsted Grotesk',
       background: NEUTRAL.light.bg,
       color: NEUTRAL.light.ink,
@@ -88,7 +99,7 @@ export async function siteOg(projects: Project[], pitch: string) {
     },
     [
       h('div', { flexDirection: 'column', justifyContent: 'space-between', width: 640 }, [
-        h('div', { fontSize: 40, fontWeight: 800, letterSpacing: -1.8 }, 'Solaris'),
+        logo(NEUTRAL.light.ink, 56),
         h('div', { fontSize: 66, fontWeight: 800, lineHeight: 1.0, letterSpacing: -2.6 }, pitch),
       ]),
       h(
