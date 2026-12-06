@@ -35,8 +35,8 @@ function push(c: string, toward: string, against: string[], min: number) {
 
 // Site neutrals (keep in sync with src/styles/global.css)
 export const NEUTRAL = {
-  light: { bg: '#f3f3f0', surface: '#ffffff', ink: '#17181a' },
-  dark: { bg: '#111214', surface: '#1b1c1f', ink: '#ececea' },
+  light: { bg: '#f4f5f7', surface: '#ffffff', ink: '#1b2636' },
+  dark: { bg: '#111925', surface: '#192331', ink: '#edf0f4' },
 };
 
 export interface Tint {

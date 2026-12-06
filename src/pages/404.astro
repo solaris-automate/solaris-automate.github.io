@@ -5,18 +5,18 @@ const en = t('en').notFound;
 const id = t('id').notFound;
 ---
 
-<Base lang="en" title={`${en.title} · Solaris`} description={en.body}>
+<Base lang="id" title={`${id.title} · Solaris`} description={id.body}>
   <div class="wrap page">
     <p class="code num" aria-hidden="true">404</p>
-    <h1>{en.h1}</h1>
-    <p class="lead">{en.body}</p>
+    <h1>{id.h1}</h1>
+    <p class="lead">{id.body}</p>
     <p class="actions">
-      <a class="btn" href={href('en')}>{en.home}</a>
-      <a class="text-link" href={href('en', 'work/')}>{en.work}</a>
+      <a class="btn" href={href('id')}>{id.home}</a>
+      <a class="text-link" href={href('id', 'work/')}>{id.work}</a>
     </p>
-    <div lang="id" class="id">
-      <h2>{id.h1}</h2>
-      <p>{id.body} <a href={href('id')}>{id.home}</a></p>
+    <div lang="en" class="id">
+      <h2>{en.h1}</h2>
+      <p>{en.body} <a href={href('en')}>{en.home}</a></p>
     </div>
   </div>
 </Base>

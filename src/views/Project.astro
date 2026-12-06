@@ -36,6 +36,7 @@ const stackRows = (['frontend', 'backend', 'database', 'hosting'] as const).map(
   ogImage={`og/${p.slug}.png`}
   bodyClass="tinted"
   style={tintStyle(p.tint)}
+  glow={[p.tint.fill, p.tint.accent, p.tint.fill]}
 >
   <section class="hero" aria-labelledby="p-h">
     <div class="wrap hero-grid">

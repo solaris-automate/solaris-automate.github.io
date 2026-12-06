@@ -4,7 +4,7 @@ The Solaris portfolio site: every project as a case study with a live demo you c
 Built with [Astro](https://astro.build) (static output, no client framework), published to GitHub Pages
 at <https://solaris-automate.github.io/>.
 
-- English at `/`, Bahasa Indonesia at `/id/`
+- Bahasa Indonesia at `/` (the default), English at `/en/`. Old `/id/...` links redirect to the root.
 - Case studies at `/work/<slug>/`, demos at `/demos/<slug>/`
 - No tracking, no cookies, no third-party requests
 

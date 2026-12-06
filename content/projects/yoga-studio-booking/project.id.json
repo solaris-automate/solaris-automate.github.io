@@ -1,0 +1,74 @@
+{
+  "name": "Studio yoga: pemesanan kelas dan administrasi",
+  "client": "Sanggar Yoga Surabaya (nama samaran; nama asli studio dirahasiakan)",
+  "industry": "Kebugaran dan kesehatan (studio yoga butik)",
+  "role": "Desain, pembuatan menyeluruh, dan peluncuran",
+  "tagline": "Pemesanan kelas, meja depan, dan keuangan pemilik untuk studio yoga kecil, dalam satu aplikasi web.",
+  "summary": "Platform web lengkap untuk studio yoga satu ruangan di Surabaya: situs publik dua bahasa dengan jadwal yang selalu terbaru, pemesanan daring dan paket kelas untuk pelanggan, konsol meja depan untuk pembayaran, presensi, dan pengingat, serta area keuangan privat tempat pemilik melihat laba, kas, dan honor pelatih. Aplikasi ini menggantikan percakapan WhatsApp, daftar hadir kertas, dan lembar kerja.",
+  "problem": "Setiap pemesanan masuk lewat WhatsApp dan dicatat dengan tangan. Meja depan harus memeriksa transfer bank satu per satu, mencatat siapa yang masih punya sisa kredit di paket kelasnya, dan menagih orang yang memesan tetapi tidak pernah membayar. Kelas kadang kelebihan peserta. Pemilik baru tahu hasil sebulan setelah menjumlahkan percakapan, transfer, dan lembar kerja, dan honor pelatih dihitung manual dari daftar hadir.",
+  "solution": "Satu aplikasi web dengan tiga pintu. Pelanggan memesan kelas atau membeli paket dari ponselnya, membayar lewat transfer bank, dan menerima konfirmasi lewat WhatsApp. Meja depan melihat satu daftar tugas: pembayaran yang perlu diverifikasi, kelas hari ini, pengingat yang perlu dikirim, dan keanggotaan yang hampir habis. Pemilik mendapat area keuangan dengan bahasa sederhana: laba per bulan, buku kas, honor pelatih yang dihitung dari kehadiran sebenarnya, dan ekspor ke Excel. Basis data itu sendiri menjamin bahwa kelas tidak pernah kelebihan peserta dan kredit tidak pernah terpakai dua kali.",
+  "outcomes": [
+    "Launched on 13 Nov 2026 with an opening voucher, four weeks after work started (TODO confirm launch date and promo)",
+    "Booking, payment checks and attendance moved from WhatsApp and paper to one app (TODO confirm)",
+    "No double bookings or overbooked classes since launch: the seat limit is enforced by the database (TODO confirm)",
+    "Coach pay and the monthly profit report are produced from the system instead of by hand (TODO confirm)",
+    "39 rangkaian pengujian otomatis menjaga aturan pemesanan, kredit, pembayaran, dan keuangan"
+  ],
+  "features": [
+    { "title": "Jadwal publik yang selalu terbaru", "description": "Situs menampilkan kelas minggu ini beserta sisa tempat, pelatih, dan tingkatannya, dalam bahasa Indonesia atau bahasa Inggris.", "persona": "customer" },
+    { "title": "Pesan dalam beberapa ketukan", "description": "Pesan satu kelas (drop-in) atau pakai kredit dari paket kelas, dan tambahkan teman dalam pemesanan yang sama.", "persona": "customer" },
+    { "title": "Paket kelas dengan kredit", "description": "Beli paket kelas; akun menampilkan sisa kredit, tanggal kedaluwarsa, dan setiap kelas yang sudah dipesan.", "persona": "customer" },
+    { "title": "Bayar dulu, dikonfirmasi meja depan", "description": "Pelanggan membayar lewat transfer bank lalu mengetuk \"Saya sudah bayar\"; tempatnya ditahan sampai meja depan mengonfirmasi atau masa tahannya habis.", "persona": "customer" },
+    { "title": "Permintaan kelas privat", "description": "Minta sesi empat mata dengan pelatih dan waktu pilihan; studio mengonfirmasi dan mengirim rincian pembayaran.", "persona": "customer" },
+    { "title": "Satu daftar tugas untuk hari ini", "description": "Ringkasan meja depan berisi pembayaran yang perlu diverifikasi, permintaan kelas privat, keanggotaan yang hampir habis, dan pengingat untuk besok.", "persona": "frontdesk" },
+    { "title": "Antrean verifikasi pembayaran", "description": "Setujui atau tolak transfer di satu tempat; pemesanan dan paket yang disetujui langsung aktif.", "persona": "frontdesk" },
+    { "title": "Jadwal, presensi, dan pembatalan", "description": "Buat jadwal mingguan, catat siapa yang datang, batalkan kelas, lalu pindahkan atau kembalikan dana orang yang sudah memesan.", "persona": "frontdesk" },
+    { "title": "Pesan WhatsApp siap kirim", "description": "Pengingat, konfirmasi, dan rincian pembayaran terbuka sebagai pesan WhatsApp yang sudah tertulis; tidak perlu layanan pesan berbayar.", "persona": "frontdesk" },
+    { "title": "Data dan pencarian pelanggan", "description": "Cari siapa pun berdasarkan nama, nomor WhatsApp, atau kode pemesanan, lihat paket dan riwayatnya, dan sesuaikan kredit disertai alasan.", "persona": "frontdesk" },
+    { "title": "Laba bulanan sekilas", "description": "Pemasukan, biaya, dan laba per bulan, berdasarkan tanggal pembayaran atau tanggal kelas, lengkap dengan angka di balik setiap total.", "persona": "owner" },
+    { "title": "Buku kas", "description": "Setiap pembayaran, pengembalian dana, dan pengeluaran dalam satu daftar dengan saringan, catatan untuk uang yang dibayar di muka, dan ekspor ke Excel.", "persona": "owner" },
+    { "title": "Honor pelatih dari kehadiran sebenarnya", "description": "Honor per kelas bertambah sesuai jumlah peserta yang datang, memakai tingkatan yang diatur pemilik; bonus dan koreksi ikut dicatat.", "persona": "owner" },
+    { "title": "Pengaturan studio", "description": "Harga, paket, voucer, spanduk promo, rekening bank, dan aturan pemesanan bisa diubah tanpa bantuan pengembang.", "persona": "owner" }
+  ],
+  "personas": [
+    { "id": "customer", "label": "Pelanggan", "description": "Peserta tetap yang memesan kelas dari ponselnya, memakai kredit paket, dan membayar lewat transfer bank." },
+    { "id": "frontdesk", "label": "Meja depan", "description": "Admin studio yang memverifikasi pembayaran, mengatur jadwal, mencatat presensi, dan mengirim pengingat lewat WhatsApp." },
+    { "id": "owner", "label": "Pemilik", "description": "Menjalankan studio: semua yang bisa dilakukan meja depan, ditambah laba, kas, dan honor pelatih di area keuangan." }
+  ],
+  "stack": {
+    "frontend": "TypeScript, React 18 (area anggota, admin, keuangan) dan situs publik ringan dengan TypeScript murni, dibangun dengan Vite",
+    "backend": "Supabase: fungsi Postgres (RPC) untuk semua aturan pemesanan, kredit, dan pembayaran, ditambah Cloudflare Worker untuk operasi khusus staf",
+    "database": "PostgreSQL dengan row-level security, exclusion constraint, dan tugas terjadwal (pg_cron)",
+    "hosting": "Cloudflare Pages, dipasang otomatis oleh GitHub Actions",
+    "other": [
+      "Templat pesan WhatsApp click-to-chat (wa.me)",
+      "SheetJS untuk ekspor Excel",
+      "Google Apps Script untuk pencadangan di luar server",
+      "Cloudflare Turnstile untuk mencegah pendaftaran oleh bot",
+      "Node test runner dengan PGlite untuk pengujian basis data"
+    ]
+  },
+  "highlights": [
+    "Kelebihan peserta mustahil terjadi sejak rancangannya: jumlah tempat dan pemakaian kredit diperiksa di dalam basis data, tetap aman meski dua orang memesan tempat terakhir pada saat yang sama.",
+    "Buku besar kredit untuk paket kelas: setiap kredit yang dipesan, dipakai, dikembalikan, atau disesuaikan dicatat beserta alasannya.",
+    "Alur bayar-dulu yang dibangun untuk transfer bank lokal: tempat ditahan untuk waktu tertentu, meja depan memverifikasi, dan tahanan yang tidak dibayar berakhir dengan sendirinya.",
+    "Keuangan yang menjawab dua pertanyaan pemilik: uang yang diterima bulan ini (tanggal pembayaran) dan pendapatan dari kelas bulan ini (tanggal kelas), ditampilkan sampai angkanya cocok.",
+    "Honor pelatih dihitung dari kehadiran dengan tingkatan yang diatur pemilik, sehingga penggajian selesai dalam hitungan menit.",
+    "Pengamanan: row-level security di setiap tabel, batasan masukan, dan log audit atas tindakan staf."
+  ],
+  "screenshots": [
+    { "file": "screenshots/01-home-hero.png", "caption": "Situs publik: halaman depan studio" },
+    { "file": "screenshots/02-public-schedule.png", "caption": "Jadwal dengan sisa tempat yang selalu terbaru, di situs publik" },
+    { "file": "screenshots/03-customer-home.png", "caption": "Area anggota: kelas berikutnya, sisa kredit, dan masa berlaku paket" },
+    { "file": "screenshots/04-customer-book.png", "caption": "Memesan kelas dengan kredit paket" },
+    { "file": "screenshots/05-desk-overview.png", "caption": "Meja depan: daftar tugas hari ini" },
+    { "file": "screenshots/06-desk-verify.png", "caption": "Meja depan: transfer bank yang menunggu verifikasi" },
+    { "file": "screenshots/07-desk-schedule.png", "caption": "Meja depan: kelas dan pemesanan minggu ini" },
+    { "file": "screenshots/08-owner-overview.png", "caption": "Pemilik: pemasukan, biaya, dan laba bulanan" },
+    { "file": "screenshots/09-owner-cash.png", "caption": "Pemilik: buku kas" },
+    { "file": "screenshots/10-owner-payroll.png", "caption": "Pemilik: honor pelatih dari data kehadiran" },
+    { "file": "screenshots/m1-customer-home.png", "caption": "Area anggota di ponsel" },
+    { "file": "screenshots/m2-customer-book.png", "caption": "Memesan kelas di ponsel" },
+    { "file": "screenshots/m3-desk-overview.png", "caption": "Ringkasan meja depan di ponsel" }
+  ]
+}

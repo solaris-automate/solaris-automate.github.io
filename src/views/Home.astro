@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Screen from '../components/Screen.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import Icon from '../components/Icon.astro';
+import Promises from '../components/Promises.astro';
 import { getProjects } from '../lib/projects';
 import { tintStyle } from '../lib/color';
 import { t, href, EMAIL, type Lang } from '../i18n/ui';
@@ -88,6 +89,10 @@ const isWide = (i: number) => i % 3 === 0;
         }
       </div>
     </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="promises-h">
+    <Promises lang={lang} />
   </section>
 
   <section class="section wrap closer" aria-labelledby="contact-h">

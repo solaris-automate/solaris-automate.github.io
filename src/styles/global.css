@@ -1,15 +1,15 @@
 @import '@fontsource-variable/schibsted-grotesk/wght.css';
 
-/* Neutrals: keep in sync with NEUTRAL in src/lib/color.ts */
+/* Neutrals, cooled toward the logo navy (#131D2B): keep in sync with NEUTRAL in src/lib/color.ts */
 :root {
   color-scheme: light dark;
-  --bg: #f3f3f0;
+  --bg: #f4f5f7;
   --surface: #ffffff;
-  --ink: #17181a;
-  --ink-2: #53565b;
-  --line: #d9dad5;
-  --line-strong: #b9bbb5;
-  --focus: #17181a;
+  --ink: #1b2636;
+  --ink-2: #4f5868;
+  --line: #d7dbe2;
+  --line-strong: #b3bac6;
+  --focus: #1b2636;
 
   --font: 'Schibsted Grotesk Variable', 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
 
@@ -35,6 +35,8 @@
   --r-l: 28px;
   --shadow: 0 1px 2px rgb(10 12 14 / 0.08), 0 18px 40px -18px rgb(10 12 14 / 0.35);
 
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
   --wrap: 76rem;
   --gutter: clamp(1rem, 0.6rem + 2vw, 2.5rem);
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
@@ -46,13 +48,14 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #111214;
-    --surface: #1b1c1f;
-    --ink: #ececea;
-    --ink-2: #a9abaf;
-    --line: #2d2f33;
-    --line-strong: #46494e;
-    --focus: #ececea;
+    --bg: #111925;
+    --surface: #192331;
+    --ink: #edf0f4;
+    --ink-2: #a6afbd;
+    --line: #283345;
+    --line-strong: #425066;
+    --focus: #edf0f4;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     --shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 18px 40px -18px rgb(0 0 0 / 0.7);
   }
 }
@@ -84,8 +87,11 @@ html {
   }
 }
 body {
+  position: relative;
+  isolation: isolate;
   margin: 0;
-  background: var(--bg);
+  /* A fine grain so the plain ground reads as a surface, not an empty screen */
+  background: var(--grain), var(--bg);
   color: var(--ink);
   font-family: var(--font);
   font-size: var(--step-0);

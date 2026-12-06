@@ -1,4 +1,5 @@
 // @ts-check
+import fs from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
@@ -24,8 +25,34 @@ function trimCaseStudy() {
       }
       if (!skipping) out.push(node);
     }
-    tree.children = out;
+    tree.children = out.map(scrubTodo).filter((n) => !(n.type === 'paragraph' && !textOf(n).trim()));
   };
+
+  // Unconfirmed claims stay hidden, as everywhere else on the site: drop "TODO confirm" notes,
+  // whole paragraphs, list items or inline "(TODO confirm …)" asides.
+  function scrubTodo(node) {
+    if (!node.children) return node;
+    const kids = [];
+    for (const c of node.children) {
+      if (['paragraph', 'listItem', 'emphasis', 'strong'].includes(c.type) && /TODO\s*confirm/i.test(textOf(c))) {
+        const prev = kids[kids.length - 1];
+        if (prev?.type === 'text') prev.value = prev.value.replace(/\s+$/, '');
+        continue;
+      }
+      if (c.type === 'text' && /TODO\s*confirm/i.test(c.value)) continue;
+      kids.push(scrubTodo(c));
+    }
+    node.children = kids;
+    return node;
+  }
+}
+
+// Indonesian moved from /id/ to the root. Keep the old addresses working.
+function legacyIdRedirects() {
+  const dir = new URL('./content/projects/', import.meta.url);
+  const slugs = fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name) : [];
+  const pages = ['', 'work/', 'about/', 'contact/', ...slugs.map((s) => `work/${s}/`)];
+  return Object.fromEntries(pages.map((p) => [`/id/${p}`, `${base.replace(/\/?$/, '/')}${p}`]));
 }
 
 export default defineConfig({
@@ -34,16 +61,17 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'always' },
   i18n: {
-    locales: ['en', 'id'],
-    defaultLocale: 'en',
+    locales: ['id', 'en'],
+    defaultLocale: 'id',
     routing: { prefixDefaultLocale: false },
   },
+  redirects: legacyIdRedirects(),
   markdown: { remarkPlugins: [trimCaseStudy] },
   image: { responsiveStyles: false },
   integrations: [
     sitemap({
       filter: (page) => !/\/404\/?$/.test(page),
-      i18n: { defaultLocale: 'en', locales: { en: 'en', id: 'id' } },
+      i18n: { defaultLocale: 'id', locales: { id: 'id', en: 'en' } },
     }),
   ],
 });

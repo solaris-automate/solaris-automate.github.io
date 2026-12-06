@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
+import Promises from '../components/Promises.astro';
 import { getProjects } from '../lib/projects';
 import { tintStyle } from '../lib/color';
 import { t, href, type Lang } from '../i18n/ui';
@@ -32,6 +33,10 @@ const projects = getProjects(lang);
         ))
       }
     </dl>
+
+    <section class="promise-block" aria-labelledby="promises">
+      <Promises lang={lang} full />
+    </section>
 
     <ul class="swatches" aria-label={t(lang).nav.work}>
       {
@@ -94,6 +99,9 @@ const projects = getProjects(lang);
     margin: 0;
     color: var(--ink-2);
     max-width: 46ch;
+  }
+  .promise-block {
+    margin-bottom: var(--s-7);
   }
   .swatches {
     display: grid;
