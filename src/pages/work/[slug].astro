@@ -1,0 +1,10 @@
+---
+import Project from '../../views/Project.astro';
+import { getProjects } from '../../lib/projects';
+
+export function getStaticPaths() {
+  return getProjects('en').map((p) => ({ params: { slug: p.slug } }));
+}
+---
+
+<Project lang="en" slug={Astro.params.slug} />

@@ -1,0 +1,82 @@
+{
+  "slug": "fnb-staff-attendance",
+  "name": "Staff Attendance & Shift Manager (F&B)",
+  "client": "A bakery and coffee kitchen in Surabaya (name withheld; the demo uses the invented name \"Surya Bakery\")",
+  "industry": "Food & beverage / bakery",
+  "year": 2026,
+  "role": "TODO confirm: product design and full-stack build (UX and UI, front end, database and business rules, photo storage, Google Sheets report, deployment) and ongoing maintenance",
+  "durationWeeks": "TODO confirm",
+  "liveUrl": null,
+  "tagline": "Photo and GPS-checked clock-ins, break tracking and automatic fines for a busy bakery",
+  "summary": "A phone-first attendance app for a bakery's baristas and kitchen staff. Staff clock in and out with a live photo and a location check, part-timers log their breaks, and the owner gets lateness, net hours and fines worked out for the month, plus an hourly Google Sheet.",
+  "problem": "Attendance at the bakery depended on trust and memory. Nobody could prove who arrived when, breaks quietly ran long, and at the end of each month the owner pieced together hours and lateness fines by hand from chat messages and notes. Part-timers and student employees work different hours and different shifts, so a single paper sheet did not fit.",
+  "solution": "One web app that runs on any staff phone. Each employee picks their name, enters a 4-digit PIN and clocks in with a photo taken in the app, but only when the phone is inside the shop's radius. Part-timers start and end breaks the same way, and students can clock out and back in around classes. The owner's side shows who is working today, a monthly recap with lateness, net hours and fines per person (down to each day's photos and GPS point), staff management, shift times and the weekly rota. An hourly job copies everything into the owner's Google Sheet.",
+  "outcomes": [
+    "Every clock-in, clock-out and break carries a live photo and a GPS position, and the server refuses any that come from outside the shop's radius",
+    "Lateness against the scheduled shift, over-long breaks, net hours and the resulting fines are calculated by the system, so the monthly recap no longer needs manual counting",
+    "The owner's Google Sheet is refreshed every hour, with a monthly page per employee",
+    "Attendance photos older than six months are removed automatically while the attendance records are kept",
+    "TODO confirm: how many staff use it each day, and since when",
+    "TODO confirm: time saved preparing the monthly recap and payroll",
+    "TODO confirm: any change in late arrivals since lateness and fines became visible"
+  ],
+  "features": [
+    { "title": "Name and PIN sign-in", "description": "Staff pick their name and type a 4-digit PIN on a large keypad, with no email or password. Repeated wrong PINs lock that name for 15 to 60 minutes.", "persona": "employee" },
+    { "title": "Clock in with photo and location", "description": "The in-app camera takes a live photo (no gallery uploads) and the phone's position must be inside the shop's radius, checked again on the server.", "persona": "employee" },
+    { "title": "Breaks for part-timers", "description": "Start and end a break with a photo. Minutes over the 30-minute allowance are taken off paid hours and fined, and clocking out is blocked until the break is closed.", "persona": "employee" },
+    { "title": "Split days", "description": "Clock out and back in on the same day, for students working around classes. Each session is recorded and summed separately.", "persona": "employee" },
+    { "title": "Leave and sick days", "description": "Record leave or sickness with a note instead of clocking in; the day then can't also be marked present.", "persona": "employee" },
+    { "title": "Weekly rota at a glance", "description": "The week's shifts by role, Monday to Friday, readable from the sign-in screen.", "persona": "employee" },
+    { "title": "Who's working today", "description": "Today's or any past date's staff, split into barista and kitchen, with a note of anyone late or back late from a break.", "persona": "admin" },
+    { "title": "Monthly recap with fines", "description": "Per person: days present, leave, sick and absent, net hours, lateness, and fines, opening into each day's times, breaks, photos and GPS point.", "persona": "admin" },
+    { "title": "Staff management", "description": "Add staff, change role, employment type or PIN, deactivate without losing history, or remove permanently.", "persona": "admin" },
+    { "title": "Shifts, durations and rota", "description": "Set the required hours for part-time and student staff, the break allowance, each shift's start time, and who works which shift each weekday.", "persona": "admin" },
+    { "title": "Hourly Google Sheet", "description": "Staff, attendance and settings copied to the owner's spreadsheet every hour, with a monthly page per employee and fines highlighted.", "persona": "admin" }
+  ],
+  "personas": [
+    { "id": "employee", "label": "Staff member", "description": "A barista or kitchen hand, part-time or a student employee, clocking in on their own phone at the shop." },
+    { "id": "admin", "label": "Owner", "description": "Runs the bakery and reviews attendance, lateness and fines, mostly on a laptop." }
+  ],
+  "stack": {
+    "frontend": "React 18, Vite, Tailwind CSS with Material Design 3 colour roles; mobile-first web app with a code-split admin area",
+    "backend": "PostgreSQL functions on Supabase holding every business rule, plus two Supabase Edge Functions (Deno) for photo upload and short-lived photo links",
+    "database": "PostgreSQL (Supabase) with row-level security set to deny all direct access; every read and write goes through validated functions",
+    "hosting": "Cloudflare Pages for the front end; Supabase for database, private photo storage and functions",
+    "other": ["bcrypt-hashed PINs and HMAC-signed session tokens", "pg_cron jobs for photo retention and housekeeping", "Google Apps Script hourly sync to Google Sheets", "Self-hosted fonts and a strict Content-Security-Policy"]
+  },
+  "highlights": [
+    "Two quick taps on Clock In can never open two sessions: a partial unique index makes the second insert fail inside the database, while closed sessions still allow a second shift the same day.",
+    "Every business rule lives in the database behind deny-all row-level security, every privileged function pins its search path, and the employee is identified from a signed token, never from what the screen sends.",
+    "Location is checked twice, on the phone for instant feedback and again on the server with a haversine distance, so a request crafted outside the shop is refused.",
+    "Lateness is measured against the nearest scheduled shift and over-long breaks come off paid time, using the same rules in the app and the hourly Sheet, so the two always agree.",
+    "Sign-in resists guessing: bcrypt PINs, tiered lockouts (15, 30, 60 minutes) and write rate limits both overall and per session.",
+    "Photos live in a private bucket and are only shown through 60-second signed links; a nightly job deletes photos older than six months."
+  ],
+  "screenshots": [
+    { "file": "screenshots/admin-recap-desktop.png", "caption": "Monthly recap: net hours, lateness and fines per person", "persona": "admin" },
+    { "file": "screenshots/admin-recap-detail-desktop.png", "caption": "One person's month, day by day, with break times, fines, photos and GPS", "persona": "admin" },
+    { "file": "screenshots/admin-today-desktop.png", "caption": "Who is working today, with late arrivals flagged", "persona": "admin" },
+    { "file": "screenshots/admin-staff-desktop.png", "caption": "Staff list with role, employment type and status", "persona": "admin" },
+    { "file": "screenshots/admin-shifts-desktop.png", "caption": "Required hours, break allowance, shift times and the weekly rota", "persona": "admin" },
+    { "file": "screenshots/employee-login-desktop.png", "caption": "Sign-in by name, with the weekly rota one tap away", "persona": "employee" },
+    { "file": "screenshots/employee-schedule-desktop.png", "caption": "The week's rota by role and shift", "persona": "employee" },
+    { "file": "screenshots/employee-attendance-desktop.png", "caption": "Clocked in and inside the shop's radius", "persona": "employee" },
+    { "file": "screenshots/start-picker-desktop.png", "caption": "The demo's start screen: pick a role or jump to a staff member", "persona": null },
+    { "file": "screenshots/employee-break-phone.png", "caption": "On a break: clock-out waits until the break is closed", "persona": "employee" },
+    { "file": "screenshots/employee-camera-phone.png", "caption": "Clocking in with a live photo (illustrated in the demo)", "persona": "employee" },
+    { "file": "screenshots/admin-recap-phone.png", "caption": "The owner's recap on a phone", "persona": "admin" }
+  ],
+  "demo": {
+    "type": "recreated",
+    "entry": "demo/index.html",
+    "personas": [
+      { "id": "admin", "query": "?as=admin" },
+      { "id": "employee", "query": "?as=employee" }
+    ],
+    "deepLinks": "?as=admin#hari-ini | #karyawan | #rekap | #shift; ?as=employee&who=<id> opens a staff member directly (ids in demo/fixtures/meta.json)",
+    "basePath": "relative: works from any folder, e.g. /demos/fnb-staff-attendance/"
+  },
+  "colors": { "primary": "#8B5A2B", "accent": "#2E8B57", "background": "#FDFBF7", "text": "#221307" },
+  "fonts": ["Plus Jakarta Sans"],
+  "logo": null
+}

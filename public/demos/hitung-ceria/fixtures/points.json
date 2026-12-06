@@ -1,0 +1,2721 @@
+[
+ {
+  "id": "pt-1063",
+  "student_id": "stu-0160",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1064",
+  "student_id": "stu-0160",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1065",
+  "student_id": "stu-0160",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1066",
+  "student_id": "stu-0160",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1067",
+  "student_id": "stu-0160",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "TIM03",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1068",
+  "student_id": "stu-0160",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MNY02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1069",
+  "student_id": "stu-0160",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "LEN02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1070",
+  "student_id": "stu-0160",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Pensil warna",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1071",
+  "student_id": "stu-0161",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1072",
+  "student_id": "stu-0161",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1073",
+  "student_id": "stu-0161",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1074",
+  "student_id": "stu-0161",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1075",
+  "student_id": "stu-0161",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1076",
+  "student_id": "stu-0163",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD04",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1077",
+  "student_id": "stu-0165",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1078",
+  "student_id": "stu-0165",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1079",
+  "student_id": "stu-0165",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1080",
+  "student_id": "stu-0165",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1081",
+  "student_id": "stu-0165",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1082",
+  "student_id": "stu-0165",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "RAT01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1083",
+  "student_id": "stu-0165",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Gantungan kunci",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1084",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM01",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1085",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM02",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1086",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD01",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1087",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD02",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1088",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB01",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1089",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB02",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1090",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SHP01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1091",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MSR01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1092",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD03",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1093",
+  "student_id": "stu-0167",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB03",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1094",
+  "student_id": "stu-0169",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1095",
+  "student_id": "stu-0169",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1096",
+  "student_id": "stu-0171",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1097",
+  "student_id": "stu-0171",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1098",
+  "student_id": "stu-0171",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1099",
+  "student_id": "stu-0173",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1100",
+  "student_id": "stu-0173",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1101",
+  "student_id": "stu-0173",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1102",
+  "student_id": "stu-0174",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1103",
+  "student_id": "stu-0174",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1104",
+  "student_id": "stu-0174",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1105",
+  "student_id": "stu-0174",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC02",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1106",
+  "student_id": "stu-0174",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "TIM03",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1107",
+  "student_id": "stu-0174",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MNY02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1108",
+  "student_id": "stu-0176",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL06",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1109",
+  "student_id": "stu-0176",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV05",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1110",
+  "student_id": "stu-0176",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC03",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1111",
+  "student_id": "stu-0176",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1112",
+  "student_id": "stu-0176",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1113",
+  "student_id": "stu-0178",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL06",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1114",
+  "student_id": "stu-0178",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV05",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1115",
+  "student_id": "stu-0178",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC03",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1116",
+  "student_id": "stu-0178",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1117",
+  "student_id": "stu-0180",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1118",
+  "student_id": "stu-0180",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1119",
+  "student_id": "stu-0180",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1120",
+  "student_id": "stu-0180",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1121",
+  "student_id": "stu-0180",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1122",
+  "student_id": "stu-0180",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1123",
+  "student_id": "stu-0180",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 2",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1124",
+  "student_id": "stu-0180",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Stiker bintang",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1125",
+  "student_id": "stu-0182",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1126",
+  "student_id": "stu-0182",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1127",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL06",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1128",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV05",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1129",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC03",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1130",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC01",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1131",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA01",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1132",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PER01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1133",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ANG02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1134",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FAC01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1135",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC04",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1136",
+  "student_id": "stu-0184",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1137",
+  "student_id": "stu-0184",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Pensil warna",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1138",
+  "student_id": "stu-0186",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1139",
+  "student_id": "stu-0187",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1140",
+  "student_id": "stu-0187",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1141",
+  "student_id": "stu-0187",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1142",
+  "student_id": "stu-0187",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1143",
+  "student_id": "stu-0187",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1144",
+  "student_id": "stu-0187",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Pensil warna",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1145",
+  "student_id": "stu-0189",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1146",
+  "student_id": "stu-0189",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1147",
+  "student_id": "stu-0189",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1148",
+  "student_id": "stu-0189",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1149",
+  "student_id": "stu-0189",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1150",
+  "student_id": "stu-0191",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1151",
+  "student_id": "stu-0191",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1152",
+  "student_id": "stu-0191",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1153",
+  "student_id": "stu-0191",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1154",
+  "student_id": "stu-0191",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1155",
+  "student_id": "stu-0191",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1156",
+  "student_id": "stu-0191",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 2",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1157",
+  "student_id": "stu-0193",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1158",
+  "student_id": "stu-0193",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1159",
+  "student_id": "stu-0193",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1160",
+  "student_id": "stu-0195",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1161",
+  "student_id": "stu-0195",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1162",
+  "student_id": "stu-0195",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1163",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1164",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1165",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1166",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1167",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1168",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "RAT01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1169",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SPD01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1170",
+  "student_id": "stu-0197",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC06",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1171",
+  "student_id": "stu-0197",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Gantungan kunci",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1172",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1173",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1174",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1175",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL01",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1176",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA02",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1177",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "RAT01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1178",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SPD01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1179",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC06",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1180",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC04",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1181",
+  "student_id": "stu-0199",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "GEO01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1182",
+  "student_id": "stu-0199",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Gantungan kunci",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1183",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-09-15T09:00:00Z"
+ },
+ {
+  "id": "pt-1184",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1185",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1186",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1187",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1188",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1189",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 2",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1190",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 1",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1191",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 2",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1192",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Numbers to 20 1",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1193",
+  "student_id": "stu-0200",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Numbers to 20 2",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1194",
+  "student_id": "stu-0202",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1195",
+  "student_id": "stu-0202",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1196",
+  "student_id": "stu-0202",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1197",
+  "student_id": "stu-0202",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1198",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-09-08T09:00:00Z"
+ },
+ {
+  "id": "pt-1199",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-09-15T09:00:00Z"
+ },
+ {
+  "id": "pt-1200",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1201",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1202",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1203",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1204",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 2",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1205",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 1",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1206",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 2",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1207",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Numbers to 20 1",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1208",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Numbers to 20 2",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1209",
+  "student_id": "stu-0204",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Numbers to 20 3",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1210",
+  "student_id": "stu-0204",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Pensil warna",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1211",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1212",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1213",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1214",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC02",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1215",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "TIM03",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1216",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MNY02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1217",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "LEN02",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1218",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "WGT01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1219",
+  "student_id": "stu-0206",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ANG01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1220",
+  "student_id": "stu-0208",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL06",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1221",
+  "student_id": "stu-0208",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV05",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1222",
+  "student_id": "stu-0208",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC03",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1223",
+  "student_id": "stu-0208",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1224",
+  "student_id": "stu-0208",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1225",
+  "student_id": "stu-0208",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Buku tulis",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1226",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1227",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1228",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1229",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1230",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1231",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1232",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 2",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1233",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 1",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1234",
+  "student_id": "stu-0210",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 2",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1235",
+  "student_id": "stu-0210",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Gantungan kunci",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1236",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1237",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1238",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1239",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC02",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1240",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "TIM03",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1241",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MNY02",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1242",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "LEN02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1243",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "WGT01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1244",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ANG01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1245",
+  "student_id": "stu-0212",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL05",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1246",
+  "student_id": "stu-0212",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Stiker bintang",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1247",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1248",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1249",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1250",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1251",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1252",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1253",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 2",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1254",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 1",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1255",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 2",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1256",
+  "student_id": "stu-0213",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Numbers to 20 1",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1257",
+  "student_id": "stu-0215",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1258",
+  "student_id": "stu-0215",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1259",
+  "student_id": "stu-0217",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1260",
+  "student_id": "stu-0217",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1261",
+  "student_id": "stu-0217",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1262",
+  "student_id": "stu-0217",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1263",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-09-22T09:00:00Z"
+ },
+ {
+  "id": "pt-1264",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1265",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1266",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL01",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1267",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA02",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1268",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "RAT01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1269",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SPD01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1270",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC06",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1271",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC04",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1272",
+  "student_id": "stu-0219",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "GEO01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1273",
+  "student_id": "stu-0221",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD04",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1274",
+  "student_id": "stu-0221",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB04",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1275",
+  "student_id": "stu-0221",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1276",
+  "student_id": "stu-0221",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL02",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1277",
+  "student_id": "stu-0221",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "TIM02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1278",
+  "student_id": "stu-0221",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MNY01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1279",
+  "student_id": "stu-0223",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD04",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1280",
+  "student_id": "stu-0225",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1281",
+  "student_id": "stu-0225",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1282",
+  "student_id": "stu-0225",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1283",
+  "student_id": "stu-0226",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1284",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1285",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1286",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV03",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1287",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC02",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1288",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "TIM03",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1289",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MNY02",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1290",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "LEN02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1291",
+  "student_id": "stu-0228",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "WGT01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1292",
+  "student_id": "stu-0228",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Buku tulis",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1293",
+  "student_id": "stu-0230",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1294",
+  "student_id": "stu-0230",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1295",
+  "student_id": "stu-0230",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1296",
+  "student_id": "stu-0232",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD04",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1297",
+  "student_id": "stu-0232",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB04",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1298",
+  "student_id": "stu-0232",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1299",
+  "student_id": "stu-0232",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1300",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL06",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1301",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV05",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1302",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC03",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1303",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC01",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1304",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1305",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PER01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1306",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ANG02",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1307",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FAC01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1308",
+  "student_id": "stu-0234",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC04",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1309",
+  "student_id": "stu-0236",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1310",
+  "student_id": "stu-0236",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1311",
+  "student_id": "stu-0236",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1312",
+  "student_id": "stu-0236",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1313",
+  "student_id": "stu-0236",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1314",
+  "student_id": "stu-0236",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1315",
+  "student_id": "stu-0238",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM01",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1316",
+  "student_id": "stu-0238",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM02",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1317",
+  "student_id": "stu-0238",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1318",
+  "student_id": "stu-0238",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1319",
+  "student_id": "stu-0238",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1320",
+  "student_id": "stu-0238",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1321",
+  "student_id": "stu-0238",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SHP01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1322",
+  "student_id": "stu-0238",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Stiker bintang",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1323",
+  "student_id": "stu-0239",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1324",
+  "student_id": "stu-0239",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1325",
+  "student_id": "stu-0241",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1326",
+  "student_id": "stu-0241",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "NUM02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1327",
+  "student_id": "stu-0243",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL06",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1328",
+  "student_id": "stu-0243",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV05",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1329",
+  "student_id": "stu-0245",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "RAT02",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1330",
+  "student_id": "stu-0245",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT03",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1331",
+  "student_id": "stu-0245",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "CIR01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1332",
+  "student_id": "stu-0245",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL02",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1333",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ADD04",
+  "created_at": "2026-09-29T09:00:00Z"
+ },
+ {
+  "id": "pt-1334",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SUB04",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1335",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL01",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1336",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL02",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1337",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "TIM02",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1338",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MNY01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1339",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "LEN01",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1340",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SHP02",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1341",
+  "student_id": "stu-0247",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL03",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1342",
+  "student_id": "stu-0247",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Buku tulis",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1343",
+  "student_id": "stu-0249",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL06",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1344",
+  "student_id": "stu-0249",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DIV05",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1345",
+  "student_id": "stu-0249",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC03",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1346",
+  "student_id": "stu-0249",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1347",
+  "student_id": "stu-0249",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1348",
+  "student_id": "stu-0249",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Pensil warna",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1349",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 1",
+  "created_at": "2026-10-06T09:00:00Z"
+ },
+ {
+  "id": "pt-1350",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 2",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1351",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Fun Counting 3",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1352",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 1",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1353",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Big & Small 2",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1354",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 1",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1355",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Shapes Around Us 2",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1356",
+  "student_id": "stu-0251",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "Pattern Play 1",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1357",
+  "student_id": "stu-0251",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Buku tulis",
+  "created_at": "2026-11-25T10:00:00Z"
+ },
+ {
+  "id": "pt-1358",
+  "student_id": "stu-0252",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "MUL04",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1359",
+  "student_id": "stu-0254",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "FRC05",
+  "created_at": "2026-10-13T09:00:00Z"
+ },
+ {
+  "id": "pt-1360",
+  "student_id": "stu-0254",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "DEC03",
+  "created_at": "2026-10-20T09:00:00Z"
+ },
+ {
+  "id": "pt-1361",
+  "student_id": "stu-0254",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "PCT01",
+  "created_at": "2026-10-27T09:00:00Z"
+ },
+ {
+  "id": "pt-1362",
+  "student_id": "stu-0254",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "VOL01",
+  "created_at": "2026-11-03T09:00:00Z"
+ },
+ {
+  "id": "pt-1363",
+  "student_id": "stu-0254",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "ARA02",
+  "created_at": "2026-11-10T09:00:00Z"
+ },
+ {
+  "id": "pt-1364",
+  "student_id": "stu-0254",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "RAT01",
+  "created_at": "2026-11-17T09:00:00Z"
+ },
+ {
+  "id": "pt-1365",
+  "student_id": "stu-0254",
+  "kind": "earn",
+  "delta_points": 3,
+  "reward_label": null,
+  "book_code": "SPD01",
+  "created_at": "2026-11-24T09:00:00Z"
+ },
+ {
+  "id": "pt-1366",
+  "student_id": "stu-0254",
+  "kind": "redeem",
+  "delta_points": -10,
+  "reward_label": "Gantungan kunci",
+  "created_at": "2026-11-25T10:00:00Z"
+ }
+]

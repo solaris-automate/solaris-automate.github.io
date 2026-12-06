@@ -1,0 +1,195 @@
+---
+import '../styles/global.css';
+import fontUrl from '@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2?url';
+import { t, href, switchLang, EMAIL, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  ogImage?: string; // path under the site, e.g. "og/site.png"
+  bodyClass?: string;
+  style?: string;
+  themeColor?: string;
+}
+const { lang, title, description, ogImage = 'og/site.png', bodyClass, style, themeColor } = Astro.props;
+const s = t(lang);
+const other: Lang = lang === 'en' ? 'id' : 'en';
+const site = Astro.site!;
+const canonical = new URL(Astro.url.pathname, site).href;
+const alt = (l: Lang) => new URL(switchLang(Astro.url.pathname, l), site).href;
+const og = new URL(import.meta.env.BASE_URL.replace(/\/?$/, '/') + ogImage, site).href;
+const path = Astro.url.pathname;
+const navItems = [
+  { key: 'work', url: href(lang, 'work/') },
+  { key: 'about', url: href(lang, 'about/') },
+  { key: 'contact', url: href(lang, 'contact/') },
+] as const;
+const isCurrent = (u: string) => (path.startsWith(u) ? 'page' : undefined);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="en" href={alt('en')} />
+    <link rel="alternate" hreflang="id" href={alt('id')} />
+    <link rel="alternate" hreflang="x-default" href={alt('en')} />
+    <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href={`${import.meta.env.BASE_URL.replace(/\/?$/, '/')}favicon.svg`} type="image/svg+xml" />
+    <link rel="sitemap" href={`${import.meta.env.BASE_URL.replace(/\/?$/, '/')}sitemap-index.xml`} />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content={themeColor ?? '#f3f3f0'} />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111214" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Solaris" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={lang === 'id' ? 'id_ID' : 'en_US'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <slot name="head" />
+  </head>
+  <body class={bodyClass} style={style}>
+    <a class="skip" href="#main">{s.skip}</a>
+    <header class="site-header wrap">
+      <a class="wordmark" href={href(lang)} aria-label={s.nav.home}>Solaris</a>
+      <nav aria-label="Main">
+        <ul>
+          {
+            navItems.map((n) => (
+              <li>
+                <a href={n.url} aria-current={isCurrent(n.url)}>
+                  {s.nav[n.key]}
+                </a>
+              </li>
+            ))
+          }
+          <li>
+            <a class="lang" href={switchLang(path, other)} hreflang={other} lang={other}>
+              <span aria-hidden="true">{s.otherLangShort}</span>
+              <span class="visually-hidden">{s.otherLang}</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p class="footer-mark">Solaris</p>
+        <p>{s.footer.line}</p>
+        <p><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
+        <p class="footer-meta">
+          <span>© {new Date().getFullYear()} Solaris</span>
+          <span>{s.footer.privacy}</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .skip {
+    position: absolute;
+    left: var(--s-3);
+    top: -100px;
+    z-index: 10;
+    padding: var(--s-2) var(--s-3);
+    background: var(--ink);
+    color: var(--bg);
+    border-radius: var(--r-s);
+    font-weight: 600;
+  }
+  .skip:focus {
+    top: var(--s-3);
+  }
+  main:focus {
+    outline: none;
+  }
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-3);
+    padding-block: var(--s-3);
+  }
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 1.4rem;
+    font-weight: 820;
+    letter-spacing: -0.045em;
+    text-decoration: none;
+  }
+  nav ul {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.1rem, 1.5vw, 1.25rem);
+    list-style: none;
+  }
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 0.45rem;
+    font-weight: 560;
+    text-decoration: none;
+    color: var(--ink-2);
+  }
+  nav a:hover,
+  nav a[aria-current] {
+    color: var(--ink);
+  }
+  nav a[aria-current] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+  nav .lang {
+    min-width: 44px;
+    justify-content: center;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 999px;
+    color: var(--ink);
+    font-size: var(--step--1);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin-left: 0.25rem;
+  }
+  .site-footer {
+    border-top: 1px solid var(--line);
+    padding-block: var(--s-5) var(--s-6);
+    color: var(--ink-2);
+    font-size: var(--step--1);
+  }
+  .footer-inner {
+    display: grid;
+    gap: var(--s-1);
+  }
+  .footer-mark {
+    color: var(--ink);
+    font-size: 1.1rem;
+    font-weight: 820;
+    letter-spacing: -0.045em;
+  }
+  .footer-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-3);
+    margin-top: var(--s-2);
+  }
+  @media (max-width: 400px) {
+    .wordmark {
+      font-size: 1.2rem;
+    }
+  }
+</style>

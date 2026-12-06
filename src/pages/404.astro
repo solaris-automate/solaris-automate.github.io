@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import { t, href } from '../i18n/ui';
+const en = t('en').notFound;
+const id = t('id').notFound;
+---
+
+<Base lang="en" title={`${en.title} · Solaris`} description={en.body}>
+  <div class="wrap page">
+    <p class="code num" aria-hidden="true">404</p>
+    <h1>{en.h1}</h1>
+    <p class="lead">{en.body}</p>
+    <p class="actions">
+      <a class="btn" href={href('en')}>{en.home}</a>
+      <a class="text-link" href={href('en', 'work/')}>{en.work}</a>
+    </p>
+    <div lang="id" class="id">
+      <h2>{id.h1}</h2>
+      <p>{id.body} <a href={href('id')}>{id.home}</a></p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page {
+    padding-block: var(--s-6) var(--s-7);
+  }
+  .code {
+    font-size: var(--step-4);
+    font-weight: 820;
+    letter-spacing: -0.05em;
+    color: var(--line-strong);
+    line-height: 1;
+  }
+  h1 {
+    font-size: var(--step-3);
+    margin: var(--s-3) 0;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-2) var(--s-4);
+    margin-top: var(--s-5);
+  }
+  .id {
+    margin-top: var(--s-6);
+    padding-top: var(--s-4);
+    border-top: 1px solid var(--line);
+    color: var(--ink-2);
+  }
+  .id h2 {
+    font-size: var(--step-1);
+    color: var(--ink);
+    margin-bottom: var(--s-1);
+  }
+</style>

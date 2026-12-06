@@ -1,0 +1,14 @@
+{
+ "today": "2026-11-26",
+ "timezone": "Asia/Jakarta",
+ "clock": "11:40",
+ "dataFrom": "2026-10-01",
+ "note": "Invented data for a portfolio demo. Seeded generator, no real records.",
+ "personas": {
+  "working": "a48edb48-dda6-442a-b6a0-a63989d4d2dc",
+  "onBreak": "51ce0461-ef8d-466e-8add-d6f4b519dad4",
+  "secondSession": "c4202c6b-df0a-46bd-a0ef-a9bc54e7fe02",
+  "notYet": "d597a984-0c23-42d9-bb5b-0cbd25e81ced",
+  "onLeave": "d887ac8d-c54a-40c0-b7d5-756cb18810d8"
+ }
+}

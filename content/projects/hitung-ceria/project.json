@@ -1,0 +1,83 @@
+﻿{
+  "slug": "hitung-ceria",
+  "name": "Hitung Ceria: tutoring centre scheduling app",
+  "client": "A children's math tutoring centre in Surabaya (name withheld)",
+  "industry": "Education / after-school tutoring",
+  "year": 2026,
+  "role": "End to end: product planning with the owner, UX and UI, front end, API, database, hosting, backups and ongoing support",
+  "durationWeeks": 12,
+  "liveUrl": null,
+  "tagline": "Lesson booking, attendance and progress notes for a busy tutoring centre, on any phone",
+  "summary": "A web app that replaced WhatsApp threads and paper registers at a children's math tutoring centre. Parents book and move lessons themselves, teachers mark attendance and write a progress note per lesson, and the front desk sees payments, hours, books and the day's schedule in one place.",
+  "problem": "Scheduling ran through chat messages and a paper register. The front desk retyped the day's schedule by hand, tracked each family's prepaid hours in a spreadsheet, and parents only heard about progress when they asked. Double bookings, forgotten hours and end-of-month payment confusion were common.",
+  "solution": "One installable web app with three views. Parents see their child's hours, book a fixed weekly time or single lessons (at least 24 hours ahead), cancel or move them, and get a notification when a teacher writes a note. Teachers get the day's roster, grouped by time block, and mark attendance with a short note. Admins run payments, a month off, makeup lessons, closures, book stock and reorders, reward points and payment forms, from a dashboard that lists what needs doing today.",
+  "outcomes": [
+    "Families book and change lessons themselves, around the clock, within the centre's rules (24-hour lead time, per-hour capacity, a daily break)",
+    "Each lesson's progress note reaches the parent's phone once, when the teacher saves it",
+    "Prepaid hours are kept as an append-only ledger, so every hour added, used or returned can be traced",
+    "The daily schedule for the staff chat and each family's payment form are produced with one tap instead of retyped",
+    "TODO confirm: number of families and students using it, and time saved at the front desk per week",
+    "TODO confirm: drop in scheduling mistakes or unpaid months since launch"
+  ],
+  "features": [
+    { "title": "Self-service booking", "description": "A fixed weekly schedule or single lessons, 30 minutes to 2 hours, with live seat counts per hour and the 24-hour rule enforced on the server.", "persona": "parent" },
+    { "title": "Hours at a glance", "description": "Hours on the account, already scheduled and still bookable, whether this month is paid, and upcoming lessons with change and cancel.", "persona": "parent" },
+    { "title": "Progress notes and points", "description": "Every lesson's note from the teacher, books finished, and reward points to spend on small prizes.", "persona": "parent" },
+    { "title": "Roster by time block", "description": "Today's students grouped by start time, with present, no-show or excused, a required note for present, and arrival times.", "persona": "teacher" },
+    { "title": "Safe with two people marking", "description": "Each save carries the version it saw; if a colleague saved first, the screen shows their mark instead of overwriting it.", "persona": "teacher" },
+    { "title": "Front desk dashboard", "description": "Today's load and busiest hour, plus what needs doing: unmarked lessons, low hours, unpaid months, families without notifications.", "persona": "admin" },
+    { "title": "Payments, month off and makeups", "description": "Record a month's payment (8 hours), give a month off that cancels its lessons and returns the hours, add makeup lessons, adjust or shorten lessons.", "persona": "admin" },
+    { "title": "Book stock and reorder forecast", "description": "Copies on the shelf per book, who is on which book, and how many to order before students run out, from each class's pace.", "persona": "admin" },
+    { "title": "One-tap schedule text and payment form", "description": "Copy the day's schedule in the staff chat's format, and build the family's payment form as a picture to paste into their chat.", "persona": "admin" },
+    { "title": "Closures and teacher rota", "description": "National holidays imported automatically, the centre's own closures, opening hours and capacity per weekday, and which teacher works which day.", "persona": "admin" }
+  ],
+  "personas": [
+    { "id": "parent", "label": "Parent", "description": "Books lessons for one or more children and follows their progress, mostly on a phone." },
+    { "id": "teacher", "label": "Teacher", "description": "Runs the day's lessons and records attendance and notes, on a tablet or phone." },
+    { "id": "admin", "label": "Front desk admin", "description": "Runs registration, payments, scheduling, books and the daily plan, on a laptop." }
+  ],
+  "stack": {
+    "frontend": "React 18, TypeScript, Vite; installable web app (PWA) with web push",
+    "backend": "Node.js, TypeScript, Express 4, Zod validation",
+    "database": "PostgreSQL 16 with row-level security and append-only ledgers",
+    "hosting": "A single VPS with Docker Compose and Nginx; GitHub Actions CI deploys on push once checks pass",
+    "other": ["Web Push (VAPID)", "Server-sent events for live updates", "Argon2id passwords", "Nightly encrypted backups to off-site storage", "Bilingual UI (Indonesian, English)"]
+  },
+  "highlights": [
+    "Two staff can mark the same lesson at once: each save carries the version it saw, so a late save is turned away and shown, never silently applied.",
+    "Prepaid hours and reward points are append-only ledgers with a per-student lock, so a mistake is corrected by a new entry and every balance can be explained.",
+    "Every rule that matters (24-hour lead time, per-hour capacity, the daily break, month off) is enforced on the server in one tested domain layer; the screens only mirror it.",
+    "A retried request never applies twice: bookings, stock changes and rewards carry an idempotency key.",
+    "Database row-level security means a family's login can only ever read its own children, even if an API route had a bug.",
+    "Live updates send only a topic and every screen refetches, so a stale or forged event can never show wrong data."
+  ],
+  "screenshots": [
+    { "file": "screenshots/admin-dashboard-desktop.png", "caption": "The front desk's day at a glance, with what needs doing", "persona": "admin" },
+    { "file": "screenshots/admin-roster-desktop.png", "caption": "Today's roster by time block, with one-tap copy of the schedule for the staff chat", "persona": "admin" },
+    { "file": "screenshots/admin-students-desktop.png", "caption": "Students with hours, payments, books and notification status", "persona": "admin" },
+    { "file": "screenshots/admin-book-stock-desktop.png", "caption": "Book stock per class, and who is on each book", "persona": "admin" },
+    { "file": "screenshots/admin-book-analysis-desktop.png", "caption": "Reorder forecast from each class's pace", "persona": "admin" },
+    { "file": "screenshots/admin-assignments-desktop.png", "caption": "Teacher rota, opening hours and capacity per weekday", "persona": "admin" },
+    { "file": "screenshots/admin-points-desktop.png", "caption": "Reward points for books finished", "persona": "admin" },
+    { "file": "screenshots/teacher-roster-desktop.png", "caption": "The teacher's roster: mark attendance and write a note", "persona": "teacher" },
+    { "file": "screenshots/parent-home-desktop.png", "caption": "A parent's home: hours, points and upcoming lessons", "persona": "parent" },
+    { "file": "screenshots/start-picker-desktop.png", "caption": "The demo's start screen: pick a role", "persona": null },
+    { "file": "screenshots/parent-home-phone.jpg", "caption": "On a parent's phone", "persona": "parent" },
+    { "file": "screenshots/teacher-roster-phone.jpg", "caption": "Marking attendance on a phone", "persona": "teacher" },
+    { "file": "screenshots/admin-dashboard-phone.jpg", "caption": "The dashboard on a phone", "persona": "admin" }
+  ],
+  "demo": {
+    "type": "bundle",
+    "entry": "demo/index.html",
+    "personas": [
+      { "id": "admin", "query": "?as=admin" },
+      { "id": "teacher", "query": "?as=teacher" },
+      { "id": "parent", "query": "?as=parent" }
+    ],
+    "languageQuery": "&lang=en or &lang=id",
+    "basePath": "relative: works from any folder, e.g. /demos/hitung-ceria/"
+  },
+  "colors": { "primary": "#1877c2", "accent": "#0f9f96", "background": "#eef4f8", "text": "#16212b" },
+  "fonts": ["Poppins (headings)", "Plus Jakarta Sans (text)", "IBM Plex Mono (numbers and times)"],
+  "logo": null
+}

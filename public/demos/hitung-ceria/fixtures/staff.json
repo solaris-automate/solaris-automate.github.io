@@ -1,0 +1,53 @@
+[
+ {
+  "id": "staff-admin",
+  "email": "rina@hitungceria.demo",
+  "full_name": "Rina Kusumawati",
+  "role": "admin",
+  "status": "active",
+  "weekdays": []
+ },
+ {
+  "id": "staff-sari",
+  "email": "sari@hitungceria.demo",
+  "full_name": "Bu Sari Wulandari",
+  "role": "teacher",
+  "status": "active",
+  "weekdays": [
+   1,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "staff-yoga",
+  "email": "yoga@hitungceria.demo",
+  "full_name": "Pak Yoga Pratama",
+  "role": "teacher",
+  "status": "active",
+  "weekdays": [
+   2,
+   4,
+   6
+  ]
+ },
+ {
+  "id": "staff-maya",
+  "email": "maya@hitungceria.demo",
+  "full_name": "Bu Maya Lestari",
+  "role": "teacher",
+  "status": "active",
+  "weekdays": [
+   1,
+   4
+  ]
+ },
+ {
+  "id": "staff-dimas",
+  "email": "dimas@hitungceria.demo",
+  "full_name": "Pak Dimas Saputra",
+  "role": "teacher",
+  "status": "inactive",
+  "weekdays": []
+ }
+]

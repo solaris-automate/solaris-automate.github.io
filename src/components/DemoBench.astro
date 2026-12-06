@@ -1,0 +1,462 @@
+---
+// The live demo, drenched in the project's colour. Without JavaScript every role
+// button is a plain link that opens the demo in a new tab; with it, the demo loads
+// here in a desktop or phone frame.
+import Screen from './Screen.astro';
+import Icon from './Icon.astro';
+import { demoHref, type Project } from '../lib/projects';
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  p: Project;
+  lang: Lang;
+}
+const { p, lang } = Astro.props;
+const s = t(lang).demo;
+const poster = p.desktopShots.find((x) => !x.persona) ?? p.cover;
+const phonePoster = p.phoneCover;
+const first = p.demo.personas[0];
+const strings = {
+  loading: p.demo.personas.map((x) => s.loading(x.label)),
+  ready: p.demo.personas.map((x) => s.ready(x.label)),
+  title: p.demo.personas.map((x) => s.frameTitle(p.name, x.label)),
+  closed: s.closed,
+};
+---
+
+<section id="demo" class="bench" aria-labelledby="demo-h" data-bench data-strings={JSON.stringify(strings)}>
+  <div class="wrap">
+    <div class="bench-head">
+      <h2 id="demo-h">{s.h}</h2>
+      <p class="note">{s.note}</p>
+    </div>
+
+    <div class="personas" role="group" aria-label={s.h}>
+      {
+        p.demo.personas.map((x, i) => (
+          <a class="persona" href={demoHref(p, x, lang)} target="_blank" rel="noopener" data-persona={i}>
+            <span class="persona-name">{s.as(x.label)}</span>
+            <span class="persona-desc">{x.description}</span>
+          </a>
+        ))
+      }
+    </div>
+    {p.demo.pickerOnly && <p class="picker-note">{s.pickerNote}</p>}
+
+    <div class="toolbar" data-toolbar hidden>
+      <div class="seg" role="group" aria-label={s.device}>
+        <button type="button" data-device="desktop" aria-pressed="true"><Icon name="monitor" size={18} />{s.desktop}</button>
+        <button type="button" data-device="phone" aria-pressed="false"><Icon name="phone" size={18} />{s.phone}</button>
+      </div>
+      <a class="tool" href={demoHref(p, first, lang)} target="_blank" rel="noopener" data-full>
+        <Icon name="external" size={18} />{s.fullscreen}
+      </a>
+      <button type="button" class="tool" data-close hidden><Icon name="x" size={18} />{s.close}</button>
+    </div>
+
+    <div class="stage" data-stage data-device="desktop">
+      <div class="device" data-frame>
+        <div class="bar" aria-hidden="true"><span>{p.demo.url}</span></div>
+        <div class="viewport" data-viewport>
+          <div class="poster" data-poster>
+            <Screen shot={poster} alt="" class="poster-desktop" sizes="(min-width: 1200px) 72rem, 92vw" />
+            {phonePoster && <Screen shot={phonePoster} alt="" class="poster-phone" sizes="24rem" />}
+            <p class="idle"><Icon name="play" size={18} />{s.idle}</p>
+          </div>
+          <p class="loading" data-loading hidden></p>
+        </div>
+      </div>
+    </div>
+    <p class="visually-hidden" role="status" data-status></p>
+    <p class="lang-note">{s.language}</p>
+
+    <div class="try">
+      {
+        p.demo.personas
+          .filter((x) => x.features.length)
+          .map((x) => (
+            <div class="try-col" data-try={p.demo.personas.indexOf(x)}>
+              <h3>{s.tryH(x.label)}</h3>
+              <ul>
+                {x.features.map((f) => (
+                  <li>
+                    <strong>{f.title}.</strong> {f.description}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+      }
+    </div>
+  </div>
+</section>
+
+<script>
+  type Dev = 'desktop' | 'phone';
+  const SIZE: Record<Dev, { w: number; h: number }> = { desktop: { w: 1280, h: 800 }, phone: { w: 390, h: 844 } };
+
+  for (const bench of document.querySelectorAll<HTMLElement>('[data-bench]')) {
+    const str = JSON.parse(bench.dataset.strings!);
+    const stage = bench.querySelector<HTMLElement>('[data-stage]')!;
+    const frame = bench.querySelector<HTMLElement>('[data-frame]')!;
+    const viewport = bench.querySelector<HTMLElement>('[data-viewport]')!;
+    const poster = bench.querySelector<HTMLElement>('[data-poster]')!;
+    const loading = bench.querySelector<HTMLElement>('[data-loading]')!;
+    const status = bench.querySelector<HTMLElement>('[data-status]')!;
+    const toolbar = bench.querySelector<HTMLElement>('[data-toolbar]')!;
+    const full = bench.querySelector<HTMLAnchorElement>('[data-full]')!;
+    const close = bench.querySelector<HTMLButtonElement>('[data-close]')!;
+    const personas = [...bench.querySelectorAll<HTMLAnchorElement>('[data-persona]')];
+    const devBtns = [...bench.querySelectorAll<HTMLButtonElement>('[data-device]')].filter((b) => b.tagName === 'BUTTON');
+    const tries = [...bench.querySelectorAll<HTMLElement>('[data-try]')];
+    let device: Dev = window.matchMedia('(max-width: 759px)').matches ? 'phone' : 'desktop';
+    let iframe: HTMLIFrameElement | null = null;
+
+    const layout = () => {
+      const { w, h } = SIZE[device];
+      const border = device === 'phone' ? 20 : 0; // the phone bezel, see .stage[data-device='phone'] .device
+      const avail = stage.clientWidth - border;
+      const maxH = Math.max(420, window.innerHeight * 0.86) - 32;
+      const scale = Math.min(1, avail / w, device === 'phone' ? maxH / h : 1);
+      frame.style.width = `${Math.floor(w * scale) + border}px`;
+      viewport.style.height = `${Math.floor(h * scale)}px`;
+      if (iframe) {
+        iframe.style.width = `${w}px`;
+        iframe.style.height = `${h}px`;
+        iframe.style.transform = `scale(${scale})`;
+      }
+    };
+
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const setDevice = (d: Dev, animate = true) => {
+      const fromW = frame.offsetWidth;
+      const fromH = viewport.offsetHeight;
+      device = d;
+      stage.dataset.device = d;
+      devBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.device === d)));
+      layout();
+      if (!animate || still.matches) return;
+      // Morph: the frame's real width and height ease from the old size to the new one, so
+      // the bezel and the screen inside never stretch. The stage contains the layout work.
+      const opts = { duration: 420, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' };
+      frame.animate([{ width: `${fromW}px` }, { width: frame.style.width }], opts);
+      viewport.animate([{ height: `${fromH}px` }, { height: viewport.style.height }], opts);
+    };
+
+    const open = (i: number) => {
+      const a = personas[i];
+      personas.forEach((p, j) => p.setAttribute('aria-pressed', String(i === j)));
+      tries.forEach((c) => c.classList.toggle('active', c.dataset.try === String(i)));
+      full.href = a.href;
+      close.hidden = false;
+      iframe?.remove();
+      iframe = document.createElement('iframe');
+      iframe.title = str.title[i];
+      iframe.src = a.href;
+      iframe.setAttribute('allow', 'clipboard-write');
+      iframe.referrerPolicy = 'no-referrer';
+      poster.hidden = true;
+      loading.hidden = false;
+      loading.textContent = str.loading[i];
+      status.textContent = str.loading[i];
+      iframe.addEventListener('load', () => {
+        loading.hidden = true;
+        status.textContent = str.ready[i];
+      });
+      viewport.append(iframe);
+      layout();
+      const r = stage.getBoundingClientRect();
+      if (r.top < 0 || r.top > window.innerHeight * 0.6) stage.scrollIntoView({ block: 'start' });
+    };
+
+    const shut = () => {
+      iframe?.remove();
+      iframe = null;
+      poster.hidden = false;
+      loading.hidden = true;
+      close.hidden = true;
+      personas.forEach((p) => p.setAttribute('aria-pressed', 'false'));
+      tries.forEach((c) => c.classList.remove('active'));
+      status.textContent = str.closed;
+      personas[0]?.focus();
+    };
+
+    personas.forEach((a, i) => {
+      a.setAttribute('role', 'button');
+      a.setAttribute('aria-pressed', 'false');
+      a.removeAttribute('target');
+      a.addEventListener('click', (e) => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; // let "open in new tab" work
+        e.preventDefault();
+        open(i);
+      });
+      a.addEventListener('keydown', (e) => {
+        if (e.key === ' ') {
+          e.preventDefault();
+          open(i);
+        }
+      });
+    });
+    devBtns.forEach((b) => b.addEventListener('click', () => setDevice(b.dataset.device as Dev)));
+    close.addEventListener('click', shut);
+    toolbar.hidden = false;
+    setDevice(device, false);
+    new ResizeObserver(layout).observe(stage);
+  }
+</script>
+
+<style>
+  .bench {
+    --focus: var(--p-on);
+    background: var(--p-fill);
+    color: var(--p-on);
+    padding-block: var(--s-7);
+    scroll-margin-top: 0;
+  }
+  .bench ::selection {
+    background: var(--p-on);
+    color: var(--p-fill);
+  }
+  .bench-head {
+    display: grid;
+    gap: var(--s-3);
+    margin-bottom: var(--s-5);
+  }
+  h2 {
+    font-size: var(--step-4);
+    letter-spacing: -0.04em;
+  }
+  .note {
+    font-size: var(--step-1);
+    line-height: 1.45;
+    max-width: 46ch;
+    color: var(--p-on-2);
+  }
+  @media (min-width: 960px) {
+    .bench-head {
+      grid-template-columns: 1.2fr 1fr;
+      align-items: end;
+      gap: var(--s-6);
+    }
+  }
+  .personas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--s-2);
+  }
+  .persona {
+    display: grid;
+    gap: 0.2rem;
+    min-height: 56px;
+    padding: var(--s-3) var(--s-4);
+    border: 2px solid var(--p-on);
+    border-radius: var(--r-m);
+    text-decoration: none;
+    color: var(--p-on);
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .persona-name {
+    font-size: var(--step-1);
+    font-weight: 720;
+    letter-spacing: -0.01em;
+  }
+  .persona-desc {
+    font-size: var(--step--1);
+    line-height: 1.4;
+    color: var(--p-on-2);
+  }
+  .persona:hover,
+  .persona[aria-pressed='true'] {
+    background: var(--p-on);
+    color: var(--p-fill);
+  }
+  .persona:hover .persona-desc,
+  .persona[aria-pressed='true'] .persona-desc {
+    color: var(--p-fill);
+  }
+  .picker-note {
+    margin-top: var(--s-2);
+    font-size: var(--step--1);
+    color: var(--p-on-2);
+  }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-2) var(--s-4);
+    margin-top: var(--s-5);
+  }
+  .toolbar[hidden] {
+    display: none;
+  }
+  .seg {
+    display: inline-flex;
+    padding: 3px;
+    border: 1.5px solid var(--p-on-2);
+    border-radius: 999px;
+  }
+  .seg button,
+  .tool {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--p-on);
+    font: inherit;
+    font-weight: 600;
+    font-size: var(--step--1);
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .seg button[aria-pressed='true'] {
+    background: var(--p-on);
+    color: var(--p-fill);
+  }
+  .tool:hover {
+    text-decoration: underline;
+  }
+  .tool[hidden] {
+    display: none;
+  }
+
+  .stage {
+    contain: layout;
+    margin-top: var(--s-3);
+    display: flex;
+    justify-content: center;
+    scroll-margin-top: var(--s-3);
+  }
+  .device {
+    width: 100%;
+    max-width: 100%;
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: var(--r-m);
+    overflow: hidden;
+    box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.55);
+  }
+  .bar {
+    display: flex;
+    align-items: center;
+    height: 32px;
+    padding-inline: var(--s-3);
+    border-bottom: 1px solid var(--line);
+    font-size: 0.75rem;
+    color: var(--ink-2);
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  .stage[data-device='phone'] .device {
+    border: 10px solid #17181a;
+    border-radius: 44px;
+  }
+  .stage[data-device='phone'] .bar {
+    display: none;
+  }
+  .viewport {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 1280 / 800;
+  }
+  .stage[data-device='phone'] .viewport {
+    aspect-ratio: 390 / 844;
+  }
+  .viewport :global(iframe) {
+    position: absolute;
+    inset: 0 auto auto 0;
+    border: 0;
+    transform-origin: 0 0;
+    background: #fff;
+  }
+  .poster {
+    position: absolute;
+    inset: 0;
+  }
+  .poster[hidden] {
+    display: none;
+  }
+  .poster :global(.frame) {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    height: 100%;
+  }
+  .poster :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+  .poster :global(.poster-phone),
+  .stage[data-device='phone'] .poster :global(.poster-desktop) {
+    display: none;
+  }
+  .stage[data-device='phone'] .poster :global(.poster-phone) {
+    display: block;
+  }
+  .idle,
+  .loading {
+    position: absolute;
+    left: 50%;
+    bottom: var(--s-4);
+    transform: translateX(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    width: max-content;
+    max-width: calc(100% - 2rem);
+    padding: 0.7rem 1.1rem;
+    border-radius: 999px;
+    background: var(--p-fill);
+    color: var(--p-on);
+    font-weight: 620;
+    font-size: var(--step--1);
+    box-shadow: var(--shadow);
+  }
+  .loading {
+    top: 50%;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+  }
+  .loading[hidden] {
+    display: none;
+  }
+  .lang-note {
+    margin-top: var(--s-3);
+    text-align: center;
+    font-size: var(--step--1);
+    color: var(--p-on-2);
+  }
+
+  .try {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: var(--s-5);
+    margin-top: var(--s-6);
+  }
+  .try h3 {
+    font-size: var(--step-1);
+    margin-bottom: var(--s-2);
+  }
+  .try ul {
+    display: grid;
+    gap: var(--s-2);
+    list-style: none;
+    font-size: var(--step--1);
+    color: var(--p-on-2);
+  }
+  .try strong {
+    color: var(--p-on);
+    font-weight: 650;
+  }
+  .try-col.active h3 {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.25em;
+  }
+</style>

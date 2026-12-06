@@ -1,0 +1,215 @@
+---
+import Base from '../layouts/Base.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getProjects } from '../lib/projects';
+import { t, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t(lang);
+const projects = getProjects(lang);
+const count = (vals: string[]) => {
+  const m = new Map<string, number>();
+  vals.forEach((v) => m.set(v, (m.get(v) ?? 0) + 1));
+  return [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([v]) => v);
+};
+const industries = count(projects.map((p) => p.industryGroup));
+const stacks = count(projects.flatMap((p) => p.stackTags));
+const groups = [
+  { key: 'industry', label: s.work.industry, values: industries },
+  { key: 'stack', label: s.work.stack, values: stacks },
+];
+---
+
+<Base lang={lang} title={`${s.work.title} · Solaris`} description={s.work.description}>
+  <div class="wrap head">
+    <h1>{s.work.h1}</h1>
+    <p class="lead measure">{s.work.lead}</p>
+  </div>
+
+  <div class="wrap">
+    <form class="filters" data-filters hidden aria-labelledby="filter-h" onsubmit="return false">
+      <h2 id="filter-h" class="visually-hidden">{s.work.filterH}</h2>
+      {
+        groups.map((g) => (
+          <fieldset>
+            <legend>{g.label}</legend>
+            <div class="options">
+              <label class="opt">
+                <input type="radio" name={g.key} value="" checked />
+                <span>{s.work.all}</span>
+              </label>
+              {g.values.map((v) => (
+                <label class="opt">
+                  <input type="radio" name={g.key} value={v} />
+                  <span>{v}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        ))
+      }
+      <p class="status" role="status" data-status>{s.work.showing(projects.length, projects.length)}</p>
+    </form>
+
+    <div class="grid" data-grid>
+      {projects.map((p) => <ProjectCard p={p} lang={lang} headingLevel="h2" />)}
+    </div>
+    <div class="empty" data-empty hidden>
+      <p>{s.work.none}</p>
+      <button type="button" class="btn ghost" data-clear>{s.work.clear}</button>
+    </div>
+  </div>
+</Base>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-filters]');
+  if (form) {
+    const cards = [...document.querySelectorAll<HTMLElement>('[data-grid] > .card')];
+    const status = form.querySelector<HTMLElement>('[data-status]')!;
+    const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+    const lang = document.documentElement.lang;
+    const say = (n: number, total: number) =>
+      lang === 'id'
+        ? n === total
+          ? `Menampilkan semua ${total} proyek`
+          : `Menampilkan ${n} dari ${total} proyek`
+        : n === total
+          ? `Showing all ${total} projects`
+          : `Showing ${n} of ${total} projects`;
+    const apply = () => {
+      const fd = new FormData(form);
+      const ind = String(fd.get('industry') ?? '');
+      const st = String(fd.get('stack') ?? '');
+      let shown = 0;
+      for (const c of cards) {
+        const ok = (!ind || c.dataset.industry === ind) && (!st || (c.dataset.stack ?? '').split('|').includes(st));
+        c.hidden = !ok;
+        if (ok) shown++;
+      }
+      status.textContent = say(shown, cards.length);
+      empty.hidden = shown > 0;
+      const params = new URLSearchParams();
+      if (ind) params.set('industry', ind);
+      if (st) params.set('stack', st);
+      history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+    };
+    // Restore filters from the address, so a filtered view can be shared.
+    const q = new URLSearchParams(location.search);
+    for (const key of ['industry', 'stack']) {
+      const v = q.get(key);
+      const input = v && form.querySelector<HTMLInputElement>(`input[name="${key}"][value="${CSS.escape(v)}"]`);
+      if (input) input.checked = true;
+    }
+    form.hidden = false;
+    form.addEventListener('change', apply);
+    document.querySelector('[data-clear]')!.addEventListener('click', () => {
+      form.reset();
+      apply();
+      form.querySelector<HTMLInputElement>('input')?.focus();
+    });
+    if (q.size) apply();
+  }
+</script>
+
+<style>
+  .head {
+    padding-block: clamp(1.5rem, 4vw, 3.5rem) var(--s-5);
+  }
+  h1 {
+    font-size: var(--step-4);
+    letter-spacing: -0.04em;
+    margin-bottom: var(--s-3);
+  }
+  .filters {
+    display: grid;
+    gap: var(--s-3);
+    padding-block: var(--s-3) var(--s-4);
+    margin-bottom: var(--s-4);
+    border-block: 1px solid var(--line);
+  }
+  .filters[hidden] {
+    display: none;
+  }
+  fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--s-1);
+  }
+  legend {
+    padding: 0;
+    margin-bottom: var(--s-1);
+    font-size: var(--step--1);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .opt {
+    position: relative;
+  }
+  .opt input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    margin: 0;
+    cursor: pointer;
+  }
+  .opt span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 1.5px solid var(--line-strong);
+    border-radius: 999px;
+    font-size: var(--step--1);
+    font-weight: 560;
+    color: var(--ink);
+    transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .opt:hover span {
+    border-color: var(--ink);
+  }
+  .opt input:checked + span {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--bg);
+  }
+  .opt input:focus-visible + span {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+  .status {
+    font-size: var(--step--1);
+    color: var(--ink-2);
+  }
+  .grid {
+    display: grid;
+    gap: clamp(1rem, 2.5vw, 2rem);
+    padding-bottom: var(--s-7);
+  }
+  @media (min-width: 760px) {
+    .grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  .grid > :global([hidden]) {
+    display: none;
+  }
+  .empty {
+    display: grid;
+    justify-items: start;
+    gap: var(--s-3);
+    padding-block: var(--s-5) var(--s-7);
+  }
+  .empty[hidden] {
+    display: none;
+  }
+</style>

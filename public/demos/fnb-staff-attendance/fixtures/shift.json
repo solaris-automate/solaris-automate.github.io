@@ -1,0 +1,26 @@
+[
+ {
+  "id": 1,
+  "role": "Barista",
+  "jam_mulai": 420,
+  "label": "Shift Pagi"
+ },
+ {
+  "id": 2,
+  "role": "Barista",
+  "jam_mulai": 600,
+  "label": "Shift Siang"
+ },
+ {
+  "id": 3,
+  "role": "Kitchen",
+  "jam_mulai": 390,
+  "label": "Shift Pagi"
+ },
+ {
+  "id": 4,
+  "role": "Kitchen",
+  "jam_mulai": 660,
+  "label": "Shift Siang"
+ }
+]

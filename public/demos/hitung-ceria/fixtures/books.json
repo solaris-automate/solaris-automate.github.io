@@ -1,0 +1,1266 @@
+[
+ {
+  "id": "book-0001",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 1,
+  "code": "Fun Counting 1",
+  "stock": 5
+ },
+ {
+  "id": "book-0002",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 2,
+  "code": "Fun Counting 2",
+  "stock": 6
+ },
+ {
+  "id": "book-0003",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 3,
+  "code": "Fun Counting 3",
+  "stock": 6
+ },
+ {
+  "id": "book-0004",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 4,
+  "code": "Big & Small 1",
+  "stock": 6
+ },
+ {
+  "id": "book-0005",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 5,
+  "code": "Big & Small 2",
+  "stock": 3
+ },
+ {
+  "id": "book-0006",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 6,
+  "code": "Shapes Around Us 1",
+  "stock": 2
+ },
+ {
+  "id": "book-0007",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 7,
+  "code": "Shapes Around Us 2",
+  "stock": 5
+ },
+ {
+  "id": "book-0008",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 8,
+  "code": "Pattern Play 1",
+  "stock": 6
+ },
+ {
+  "id": "book-0009",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 9,
+  "code": "Pattern Play 2",
+  "stock": 5
+ },
+ {
+  "id": "book-0010",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 10,
+  "code": "Numbers to 20 1",
+  "stock": 3
+ },
+ {
+  "id": "book-0011",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 11,
+  "code": "Numbers to 20 2",
+  "stock": 6
+ },
+ {
+  "id": "book-0012",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 12,
+  "code": "Numbers to 20 3",
+  "stock": 6
+ },
+ {
+  "id": "book-0013",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 13,
+  "code": "Left & Right 1",
+  "stock": 4
+ },
+ {
+  "id": "book-0014",
+  "grade": "TKB",
+  "language": "id",
+  "seq": 14,
+  "code": "Left & Right 2",
+  "stock": 7
+ },
+ {
+  "id": "book-0015",
+  "grade": "G1",
+  "language": "id",
+  "seq": 1,
+  "code": "NUM01",
+  "stock": 3
+ },
+ {
+  "id": "book-0016",
+  "grade": "G1",
+  "language": "id",
+  "seq": 2,
+  "code": "NUM02",
+  "stock": 6
+ },
+ {
+  "id": "book-0017",
+  "grade": "G1",
+  "language": "id",
+  "seq": 3,
+  "code": "ADD01",
+  "stock": 3
+ },
+ {
+  "id": "book-0018",
+  "grade": "G1",
+  "language": "id",
+  "seq": 4,
+  "code": "ADD02",
+  "stock": 6
+ },
+ {
+  "id": "book-0019",
+  "grade": "G1",
+  "language": "id",
+  "seq": 5,
+  "code": "SUB01",
+  "stock": 0
+ },
+ {
+  "id": "book-0020",
+  "grade": "G1",
+  "language": "id",
+  "seq": 6,
+  "code": "SUB02",
+  "stock": 6
+ },
+ {
+  "id": "book-0021",
+  "grade": "G1",
+  "language": "id",
+  "seq": 7,
+  "code": "SHP01",
+  "stock": 6
+ },
+ {
+  "id": "book-0022",
+  "grade": "G1",
+  "language": "id",
+  "seq": 8,
+  "code": "MSR01",
+  "stock": 3
+ },
+ {
+  "id": "book-0023",
+  "grade": "G1",
+  "language": "id",
+  "seq": 9,
+  "code": "ADD03",
+  "stock": 4
+ },
+ {
+  "id": "book-0024",
+  "grade": "G1",
+  "language": "id",
+  "seq": 10,
+  "code": "SUB03",
+  "stock": 2
+ },
+ {
+  "id": "book-0025",
+  "grade": "G1",
+  "language": "id",
+  "seq": 11,
+  "code": "NUM03",
+  "stock": 1
+ },
+ {
+  "id": "book-0026",
+  "grade": "G1",
+  "language": "id",
+  "seq": 12,
+  "code": "TIM01",
+  "stock": 5
+ },
+ {
+  "id": "book-0027",
+  "grade": "G1",
+  "language": "en",
+  "seq": 1,
+  "code": "NUM01",
+  "stock": 2
+ },
+ {
+  "id": "book-0028",
+  "grade": "G1",
+  "language": "en",
+  "seq": 2,
+  "code": "NUM02",
+  "stock": 1
+ },
+ {
+  "id": "book-0029",
+  "grade": "G1",
+  "language": "en",
+  "seq": 3,
+  "code": "ADD01",
+  "stock": 3
+ },
+ {
+  "id": "book-0030",
+  "grade": "G1",
+  "language": "en",
+  "seq": 4,
+  "code": "ADD02",
+  "stock": 2
+ },
+ {
+  "id": "book-0031",
+  "grade": "G1",
+  "language": "en",
+  "seq": 5,
+  "code": "SUB01",
+  "stock": 0
+ },
+ {
+  "id": "book-0032",
+  "grade": "G1",
+  "language": "en",
+  "seq": 6,
+  "code": "SUB02",
+  "stock": 3
+ },
+ {
+  "id": "book-0033",
+  "grade": "G1",
+  "language": "en",
+  "seq": 7,
+  "code": "SHP01",
+  "stock": 3
+ },
+ {
+  "id": "book-0034",
+  "grade": "G1",
+  "language": "en",
+  "seq": 8,
+  "code": "MSR01",
+  "stock": 2
+ },
+ {
+  "id": "book-0035",
+  "grade": "G1",
+  "language": "en",
+  "seq": 9,
+  "code": "ADD03",
+  "stock": 0
+ },
+ {
+  "id": "book-0036",
+  "grade": "G1",
+  "language": "en",
+  "seq": 10,
+  "code": "SUB03",
+  "stock": 1
+ },
+ {
+  "id": "book-0037",
+  "grade": "G1",
+  "language": "en",
+  "seq": 11,
+  "code": "NUM03",
+  "stock": 3
+ },
+ {
+  "id": "book-0038",
+  "grade": "G1",
+  "language": "en",
+  "seq": 12,
+  "code": "TIM01",
+  "stock": 1
+ },
+ {
+  "id": "book-0039",
+  "grade": "G2",
+  "language": "id",
+  "seq": 1,
+  "code": "ADD04",
+  "stock": 4
+ },
+ {
+  "id": "book-0040",
+  "grade": "G2",
+  "language": "id",
+  "seq": 2,
+  "code": "SUB04",
+  "stock": 5
+ },
+ {
+  "id": "book-0041",
+  "grade": "G2",
+  "language": "id",
+  "seq": 3,
+  "code": "MUL01",
+  "stock": 3
+ },
+ {
+  "id": "book-0042",
+  "grade": "G2",
+  "language": "id",
+  "seq": 4,
+  "code": "MUL02",
+  "stock": 5
+ },
+ {
+  "id": "book-0043",
+  "grade": "G2",
+  "language": "id",
+  "seq": 5,
+  "code": "TIM02",
+  "stock": 2
+ },
+ {
+  "id": "book-0044",
+  "grade": "G2",
+  "language": "id",
+  "seq": 6,
+  "code": "MNY01",
+  "stock": 6
+ },
+ {
+  "id": "book-0045",
+  "grade": "G2",
+  "language": "id",
+  "seq": 7,
+  "code": "LEN01",
+  "stock": 4
+ },
+ {
+  "id": "book-0046",
+  "grade": "G2",
+  "language": "id",
+  "seq": 8,
+  "code": "SHP02",
+  "stock": 1
+ },
+ {
+  "id": "book-0047",
+  "grade": "G2",
+  "language": "id",
+  "seq": 9,
+  "code": "MUL03",
+  "stock": 5
+ },
+ {
+  "id": "book-0048",
+  "grade": "G2",
+  "language": "id",
+  "seq": 10,
+  "code": "DIV01",
+  "stock": 3
+ },
+ {
+  "id": "book-0049",
+  "grade": "G2",
+  "language": "id",
+  "seq": 11,
+  "code": "FRC01",
+  "stock": 4
+ },
+ {
+  "id": "book-0050",
+  "grade": "G2",
+  "language": "id",
+  "seq": 12,
+  "code": "DAT01",
+  "stock": 6
+ },
+ {
+  "id": "book-0051",
+  "grade": "G2",
+  "language": "en",
+  "seq": 1,
+  "code": "ADD04",
+  "stock": 3
+ },
+ {
+  "id": "book-0052",
+  "grade": "G2",
+  "language": "en",
+  "seq": 2,
+  "code": "SUB04",
+  "stock": 1
+ },
+ {
+  "id": "book-0053",
+  "grade": "G2",
+  "language": "en",
+  "seq": 3,
+  "code": "MUL01",
+  "stock": 2
+ },
+ {
+  "id": "book-0054",
+  "grade": "G2",
+  "language": "en",
+  "seq": 4,
+  "code": "MUL02",
+  "stock": 3
+ },
+ {
+  "id": "book-0055",
+  "grade": "G2",
+  "language": "en",
+  "seq": 5,
+  "code": "TIM02",
+  "stock": 3
+ },
+ {
+  "id": "book-0056",
+  "grade": "G2",
+  "language": "en",
+  "seq": 6,
+  "code": "MNY01",
+  "stock": 1
+ },
+ {
+  "id": "book-0057",
+  "grade": "G2",
+  "language": "en",
+  "seq": 7,
+  "code": "LEN01",
+  "stock": 2
+ },
+ {
+  "id": "book-0058",
+  "grade": "G2",
+  "language": "en",
+  "seq": 8,
+  "code": "SHP02",
+  "stock": 2
+ },
+ {
+  "id": "book-0059",
+  "grade": "G2",
+  "language": "en",
+  "seq": 9,
+  "code": "MUL03",
+  "stock": 3
+ },
+ {
+  "id": "book-0060",
+  "grade": "G2",
+  "language": "en",
+  "seq": 10,
+  "code": "DIV01",
+  "stock": 2
+ },
+ {
+  "id": "book-0061",
+  "grade": "G2",
+  "language": "en",
+  "seq": 11,
+  "code": "FRC01",
+  "stock": 0
+ },
+ {
+  "id": "book-0062",
+  "grade": "G2",
+  "language": "en",
+  "seq": 12,
+  "code": "DAT01",
+  "stock": 1
+ },
+ {
+  "id": "book-0063",
+  "grade": "G3",
+  "language": "id",
+  "seq": 1,
+  "code": "MUL04",
+  "stock": 2
+ },
+ {
+  "id": "book-0064",
+  "grade": "G3",
+  "language": "id",
+  "seq": 2,
+  "code": "DIV02",
+  "stock": 2
+ },
+ {
+  "id": "book-0065",
+  "grade": "G3",
+  "language": "id",
+  "seq": 3,
+  "code": "DIV03",
+  "stock": 0
+ },
+ {
+  "id": "book-0066",
+  "grade": "G3",
+  "language": "id",
+  "seq": 4,
+  "code": "FRC02",
+  "stock": 0
+ },
+ {
+  "id": "book-0067",
+  "grade": "G3",
+  "language": "id",
+  "seq": 5,
+  "code": "TIM03",
+  "stock": 2
+ },
+ {
+  "id": "book-0068",
+  "grade": "G3",
+  "language": "id",
+  "seq": 6,
+  "code": "MNY02",
+  "stock": 5
+ },
+ {
+  "id": "book-0069",
+  "grade": "G3",
+  "language": "id",
+  "seq": 7,
+  "code": "LEN02",
+  "stock": 6
+ },
+ {
+  "id": "book-0070",
+  "grade": "G3",
+  "language": "id",
+  "seq": 8,
+  "code": "WGT01",
+  "stock": 5
+ },
+ {
+  "id": "book-0071",
+  "grade": "G3",
+  "language": "id",
+  "seq": 9,
+  "code": "ANG01",
+  "stock": 6
+ },
+ {
+  "id": "book-0072",
+  "grade": "G3",
+  "language": "id",
+  "seq": 10,
+  "code": "MUL05",
+  "stock": 3
+ },
+ {
+  "id": "book-0073",
+  "grade": "G3",
+  "language": "id",
+  "seq": 11,
+  "code": "DIV04",
+  "stock": 1
+ },
+ {
+  "id": "book-0074",
+  "grade": "G3",
+  "language": "id",
+  "seq": 12,
+  "code": "DAT02",
+  "stock": 3
+ },
+ {
+  "id": "book-0075",
+  "grade": "G3",
+  "language": "en",
+  "seq": 1,
+  "code": "MUL04",
+  "stock": 3
+ },
+ {
+  "id": "book-0076",
+  "grade": "G3",
+  "language": "en",
+  "seq": 2,
+  "code": "DIV02",
+  "stock": 2
+ },
+ {
+  "id": "book-0077",
+  "grade": "G3",
+  "language": "en",
+  "seq": 3,
+  "code": "DIV03",
+  "stock": 2
+ },
+ {
+  "id": "book-0078",
+  "grade": "G3",
+  "language": "en",
+  "seq": 4,
+  "code": "FRC02",
+  "stock": 3
+ },
+ {
+  "id": "book-0079",
+  "grade": "G3",
+  "language": "en",
+  "seq": 5,
+  "code": "TIM03",
+  "stock": 2
+ },
+ {
+  "id": "book-0080",
+  "grade": "G3",
+  "language": "en",
+  "seq": 6,
+  "code": "MNY02",
+  "stock": 3
+ },
+ {
+  "id": "book-0081",
+  "grade": "G3",
+  "language": "en",
+  "seq": 7,
+  "code": "LEN02",
+  "stock": 1
+ },
+ {
+  "id": "book-0082",
+  "grade": "G3",
+  "language": "en",
+  "seq": 8,
+  "code": "WGT01",
+  "stock": 3
+ },
+ {
+  "id": "book-0083",
+  "grade": "G3",
+  "language": "en",
+  "seq": 9,
+  "code": "ANG01",
+  "stock": 0
+ },
+ {
+  "id": "book-0084",
+  "grade": "G3",
+  "language": "en",
+  "seq": 10,
+  "code": "MUL05",
+  "stock": 1
+ },
+ {
+  "id": "book-0085",
+  "grade": "G3",
+  "language": "en",
+  "seq": 11,
+  "code": "DIV04",
+  "stock": 1
+ },
+ {
+  "id": "book-0086",
+  "grade": "G3",
+  "language": "en",
+  "seq": 12,
+  "code": "DAT02",
+  "stock": 0
+ },
+ {
+  "id": "book-0087",
+  "grade": "G4",
+  "language": "id",
+  "seq": 1,
+  "code": "MUL06",
+  "stock": 3
+ },
+ {
+  "id": "book-0088",
+  "grade": "G4",
+  "language": "id",
+  "seq": 2,
+  "code": "DIV05",
+  "stock": 1
+ },
+ {
+  "id": "book-0089",
+  "grade": "G4",
+  "language": "id",
+  "seq": 3,
+  "code": "FRC03",
+  "stock": 4
+ },
+ {
+  "id": "book-0090",
+  "grade": "G4",
+  "language": "id",
+  "seq": 4,
+  "code": "DEC01",
+  "stock": 5
+ },
+ {
+  "id": "book-0091",
+  "grade": "G4",
+  "language": "id",
+  "seq": 5,
+  "code": "ARA01",
+  "stock": 0
+ },
+ {
+  "id": "book-0092",
+  "grade": "G4",
+  "language": "id",
+  "seq": 6,
+  "code": "PER01",
+  "stock": 6
+ },
+ {
+  "id": "book-0093",
+  "grade": "G4",
+  "language": "id",
+  "seq": 7,
+  "code": "ANG02",
+  "stock": 2
+ },
+ {
+  "id": "book-0094",
+  "grade": "G4",
+  "language": "id",
+  "seq": 8,
+  "code": "FAC01",
+  "stock": 4
+ },
+ {
+  "id": "book-0095",
+  "grade": "G4",
+  "language": "id",
+  "seq": 9,
+  "code": "FRC04",
+  "stock": 5
+ },
+ {
+  "id": "book-0096",
+  "grade": "G4",
+  "language": "id",
+  "seq": 10,
+  "code": "DEC02",
+  "stock": 0
+ },
+ {
+  "id": "book-0097",
+  "grade": "G4",
+  "language": "id",
+  "seq": 11,
+  "code": "DAT03",
+  "stock": 4
+ },
+ {
+  "id": "book-0098",
+  "grade": "G4",
+  "language": "id",
+  "seq": 12,
+  "code": "RND01",
+  "stock": 1
+ },
+ {
+  "id": "book-0099",
+  "grade": "G4",
+  "language": "en",
+  "seq": 1,
+  "code": "MUL06",
+  "stock": 0
+ },
+ {
+  "id": "book-0100",
+  "grade": "G4",
+  "language": "en",
+  "seq": 2,
+  "code": "DIV05",
+  "stock": 3
+ },
+ {
+  "id": "book-0101",
+  "grade": "G4",
+  "language": "en",
+  "seq": 3,
+  "code": "FRC03",
+  "stock": 1
+ },
+ {
+  "id": "book-0102",
+  "grade": "G4",
+  "language": "en",
+  "seq": 4,
+  "code": "DEC01",
+  "stock": 1
+ },
+ {
+  "id": "book-0103",
+  "grade": "G4",
+  "language": "en",
+  "seq": 5,
+  "code": "ARA01",
+  "stock": 1
+ },
+ {
+  "id": "book-0104",
+  "grade": "G4",
+  "language": "en",
+  "seq": 6,
+  "code": "PER01",
+  "stock": 1
+ },
+ {
+  "id": "book-0105",
+  "grade": "G4",
+  "language": "en",
+  "seq": 7,
+  "code": "ANG02",
+  "stock": 0
+ },
+ {
+  "id": "book-0106",
+  "grade": "G4",
+  "language": "en",
+  "seq": 8,
+  "code": "FAC01",
+  "stock": 2
+ },
+ {
+  "id": "book-0107",
+  "grade": "G4",
+  "language": "en",
+  "seq": 9,
+  "code": "FRC04",
+  "stock": 0
+ },
+ {
+  "id": "book-0108",
+  "grade": "G4",
+  "language": "en",
+  "seq": 10,
+  "code": "DEC02",
+  "stock": 0
+ },
+ {
+  "id": "book-0109",
+  "grade": "G4",
+  "language": "en",
+  "seq": 11,
+  "code": "DAT03",
+  "stock": 3
+ },
+ {
+  "id": "book-0110",
+  "grade": "G4",
+  "language": "en",
+  "seq": 12,
+  "code": "RND01",
+  "stock": 0
+ },
+ {
+  "id": "book-0111",
+  "grade": "G5",
+  "language": "id",
+  "seq": 1,
+  "code": "FRC05",
+  "stock": 6
+ },
+ {
+  "id": "book-0112",
+  "grade": "G5",
+  "language": "id",
+  "seq": 2,
+  "code": "DEC03",
+  "stock": 4
+ },
+ {
+  "id": "book-0113",
+  "grade": "G5",
+  "language": "id",
+  "seq": 3,
+  "code": "PCT01",
+  "stock": 4
+ },
+ {
+  "id": "book-0114",
+  "grade": "G5",
+  "language": "id",
+  "seq": 4,
+  "code": "VOL01",
+  "stock": 3
+ },
+ {
+  "id": "book-0115",
+  "grade": "G5",
+  "language": "id",
+  "seq": 5,
+  "code": "ARA02",
+  "stock": 3
+ },
+ {
+  "id": "book-0116",
+  "grade": "G5",
+  "language": "id",
+  "seq": 6,
+  "code": "RAT01",
+  "stock": 1
+ },
+ {
+  "id": "book-0117",
+  "grade": "G5",
+  "language": "id",
+  "seq": 7,
+  "code": "SPD01",
+  "stock": 6
+ },
+ {
+  "id": "book-0118",
+  "grade": "G5",
+  "language": "id",
+  "seq": 8,
+  "code": "FRC06",
+  "stock": 1
+ },
+ {
+  "id": "book-0119",
+  "grade": "G5",
+  "language": "id",
+  "seq": 9,
+  "code": "DEC04",
+  "stock": 1
+ },
+ {
+  "id": "book-0120",
+  "grade": "G5",
+  "language": "id",
+  "seq": 10,
+  "code": "GEO01",
+  "stock": 1
+ },
+ {
+  "id": "book-0121",
+  "grade": "G5",
+  "language": "id",
+  "seq": 11,
+  "code": "DAT04",
+  "stock": 0
+ },
+ {
+  "id": "book-0122",
+  "grade": "G5",
+  "language": "id",
+  "seq": 12,
+  "code": "PCT02",
+  "stock": 5
+ },
+ {
+  "id": "book-0123",
+  "grade": "G5",
+  "language": "en",
+  "seq": 1,
+  "code": "FRC05",
+  "stock": 1
+ },
+ {
+  "id": "book-0124",
+  "grade": "G5",
+  "language": "en",
+  "seq": 2,
+  "code": "DEC03",
+  "stock": 2
+ },
+ {
+  "id": "book-0125",
+  "grade": "G5",
+  "language": "en",
+  "seq": 3,
+  "code": "PCT01",
+  "stock": 1
+ },
+ {
+  "id": "book-0126",
+  "grade": "G5",
+  "language": "en",
+  "seq": 4,
+  "code": "VOL01",
+  "stock": 0
+ },
+ {
+  "id": "book-0127",
+  "grade": "G5",
+  "language": "en",
+  "seq": 5,
+  "code": "ARA02",
+  "stock": 2
+ },
+ {
+  "id": "book-0128",
+  "grade": "G5",
+  "language": "en",
+  "seq": 6,
+  "code": "RAT01",
+  "stock": 1
+ },
+ {
+  "id": "book-0129",
+  "grade": "G5",
+  "language": "en",
+  "seq": 7,
+  "code": "SPD01",
+  "stock": 0
+ },
+ {
+  "id": "book-0130",
+  "grade": "G5",
+  "language": "en",
+  "seq": 8,
+  "code": "FRC06",
+  "stock": 3
+ },
+ {
+  "id": "book-0131",
+  "grade": "G5",
+  "language": "en",
+  "seq": 9,
+  "code": "DEC04",
+  "stock": 2
+ },
+ {
+  "id": "book-0132",
+  "grade": "G5",
+  "language": "en",
+  "seq": 10,
+  "code": "GEO01",
+  "stock": 0
+ },
+ {
+  "id": "book-0133",
+  "grade": "G5",
+  "language": "en",
+  "seq": 11,
+  "code": "DAT04",
+  "stock": 0
+ },
+ {
+  "id": "book-0134",
+  "grade": "G5",
+  "language": "en",
+  "seq": 12,
+  "code": "PCT02",
+  "stock": 1
+ },
+ {
+  "id": "book-0135",
+  "grade": "G6",
+  "language": "id",
+  "seq": 1,
+  "code": "RAT02",
+  "stock": 2
+ },
+ {
+  "id": "book-0136",
+  "grade": "G6",
+  "language": "id",
+  "seq": 2,
+  "code": "PCT03",
+  "stock": 1
+ },
+ {
+  "id": "book-0137",
+  "grade": "G6",
+  "language": "id",
+  "seq": 3,
+  "code": "CIR01",
+  "stock": 2
+ },
+ {
+  "id": "book-0138",
+  "grade": "G6",
+  "language": "id",
+  "seq": 4,
+  "code": "VOL02",
+  "stock": 0
+ },
+ {
+  "id": "book-0139",
+  "grade": "G6",
+  "language": "id",
+  "seq": 5,
+  "code": "EQN01",
+  "stock": 0
+ },
+ {
+  "id": "book-0140",
+  "grade": "G6",
+  "language": "id",
+  "seq": 6,
+  "code": "EQN02",
+  "stock": 2
+ },
+ {
+  "id": "book-0141",
+  "grade": "G6",
+  "language": "id",
+  "seq": 7,
+  "code": "SPD02",
+  "stock": 5
+ },
+ {
+  "id": "book-0142",
+  "grade": "G6",
+  "language": "id",
+  "seq": 8,
+  "code": "GEO02",
+  "stock": 1
+ },
+ {
+  "id": "book-0143",
+  "grade": "G6",
+  "language": "id",
+  "seq": 9,
+  "code": "PRB01",
+  "stock": 5
+ },
+ {
+  "id": "book-0144",
+  "grade": "G6",
+  "language": "id",
+  "seq": 10,
+  "code": "DAT05",
+  "stock": 3
+ },
+ {
+  "id": "book-0145",
+  "grade": "G6",
+  "language": "id",
+  "seq": 11,
+  "code": "EQN03",
+  "stock": 6
+ },
+ {
+  "id": "book-0146",
+  "grade": "G6",
+  "language": "id",
+  "seq": 12,
+  "code": "NEG01",
+  "stock": 5
+ },
+ {
+  "id": "book-0147",
+  "grade": "G6",
+  "language": "en",
+  "seq": 1,
+  "code": "RAT02",
+  "stock": 0
+ },
+ {
+  "id": "book-0148",
+  "grade": "G6",
+  "language": "en",
+  "seq": 2,
+  "code": "PCT03",
+  "stock": 1
+ },
+ {
+  "id": "book-0149",
+  "grade": "G6",
+  "language": "en",
+  "seq": 3,
+  "code": "CIR01",
+  "stock": 2
+ },
+ {
+  "id": "book-0150",
+  "grade": "G6",
+  "language": "en",
+  "seq": 4,
+  "code": "VOL02",
+  "stock": 0
+ },
+ {
+  "id": "book-0151",
+  "grade": "G6",
+  "language": "en",
+  "seq": 5,
+  "code": "EQN01",
+  "stock": 3
+ },
+ {
+  "id": "book-0152",
+  "grade": "G6",
+  "language": "en",
+  "seq": 6,
+  "code": "EQN02",
+  "stock": 1
+ },
+ {
+  "id": "book-0153",
+  "grade": "G6",
+  "language": "en",
+  "seq": 7,
+  "code": "SPD02",
+  "stock": 2
+ },
+ {
+  "id": "book-0154",
+  "grade": "G6",
+  "language": "en",
+  "seq": 8,
+  "code": "GEO02",
+  "stock": 2
+ },
+ {
+  "id": "book-0155",
+  "grade": "G6",
+  "language": "en",
+  "seq": 9,
+  "code": "PRB01",
+  "stock": 0
+ },
+ {
+  "id": "book-0156",
+  "grade": "G6",
+  "language": "en",
+  "seq": 10,
+  "code": "DAT05",
+  "stock": 0
+ },
+ {
+  "id": "book-0157",
+  "grade": "G6",
+  "language": "en",
+  "seq": 11,
+  "code": "EQN03",
+  "stock": 3
+ },
+ {
+  "id": "book-0158",
+  "grade": "G6",
+  "language": "en",
+  "seq": 12,
+  "code": "NEG01",
+  "stock": 3
+ }
+]

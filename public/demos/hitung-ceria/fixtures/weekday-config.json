@@ -1,0 +1,38 @@
+[
+ {
+  "weekday": 1,
+  "hour_capacity": 8,
+  "open_time": "10:00:00",
+  "close_time": "18:00:00"
+ },
+ {
+  "weekday": 2,
+  "hour_capacity": 8,
+  "open_time": "10:00:00",
+  "close_time": "18:00:00"
+ },
+ {
+  "weekday": 3,
+  "hour_capacity": 8,
+  "open_time": "10:00:00",
+  "close_time": "18:00:00"
+ },
+ {
+  "weekday": 4,
+  "hour_capacity": 8,
+  "open_time": "10:00:00",
+  "close_time": "18:00:00"
+ },
+ {
+  "weekday": 5,
+  "hour_capacity": 8,
+  "open_time": "10:00:00",
+  "close_time": "18:00:00"
+ },
+ {
+  "weekday": 6,
+  "hour_capacity": 8,
+  "open_time": "09:00:00",
+  "close_time": "14:00:00"
+ }
+]
