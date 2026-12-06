@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { t, EMAIL, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t(lang).contact;
+const mailto = `mailto:${EMAIL}?subject=${encodeURIComponent(s.subject)}`;
+---
+
+<Base lang={lang} title={`${s.title} · Solaris`} description={s.description}>
+  <div class="wrap page">
+    <h1>{s.h1}</h1>
+    <p class="lead">{s.lead}</p>
+    <a class="mail" href={mailto}><Icon name="mail" size={32} /><span>{EMAIL}</span></a>
+    <p class="either">{s.either}</p>
+
+    <h2>{s.helpsH}</h2>
+    <ul class="helps">
+      {s.helps.map((h) => <li>{h}</li>)}
+    </ul>
+  </div>
+</Base>
+
+<style>
+  .page {
+    padding-block: clamp(1.5rem, 4vw, 3.5rem) var(--s-7);
+  }
+  h1 {
+    font-size: var(--step-4);
+    letter-spacing: -0.04em;
+    margin-bottom: var(--s-3);
+  }
+  .mail {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    min-height: 64px;
+    margin-top: var(--s-5);
+    font-size: clamp(1.2rem, 0.7rem + 3vw, 3rem);
+    font-weight: 740;
+    letter-spacing: -0.03em;
+    overflow-wrap: anywhere;
+  }
+  .either {
+    color: var(--ink-2);
+    margin-top: var(--s-1);
+  }
+  h2 {
+    font-size: var(--step-2);
+    margin: var(--s-6) 0 var(--s-3);
+  }
+  .helps {
+    display: grid;
+    gap: var(--s-2);
+    max-width: 60ch;
+    padding-left: 1.25rem;
+    font-size: var(--step-1);
+    line-height: 1.45;
+  }
+</style>

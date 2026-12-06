@@ -1,0 +1,26 @@
+{
+  "name": "solaris-portfolio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync-exports.mjs",
+    "validate": "node scripts/validate.mjs",
+    "dev": "astro dev",
+    "build": "node scripts/validate.mjs && astro build",
+    "preview": "astro preview",
+    "scan": "node scripts/scan.mjs"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^7.4.14",
+    "satori": "^0.64.3",
+    "sharp": "^0.35.6",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@fontsource/schibsted-grotesk": "^5.3.0"
+  }
+}

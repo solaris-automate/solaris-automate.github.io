@@ -1,0 +1,276 @@
+// Every word the site itself says, in both languages. Project text comes from the exports.
+export const LANGS = ['en', 'id'] as const;
+export type Lang = (typeof LANGS)[number];
+
+export const EMAIL = 'solaris.automate@gmail.com';
+
+const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+/** Site URL for a path like "work/" in the given language. */
+export const href = (lang: Lang, p = '') => `${BASE}${lang === 'id' ? 'id/' : ''}${p.replace(/^\//, '')}`;
+
+/** The same page in the other language. */
+export function switchLang(pathname: string, to: Lang) {
+  const rest = pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '');
+  const bare = rest.replace(/^id(\/|$)/, '');
+  return href(to, bare);
+}
+
+export const ui = {
+  en: {
+    langName: 'English',
+    otherLang: 'Bahasa Indonesia',
+    otherLangShort: 'ID',
+    skip: 'Skip to content',
+    nav: { work: 'Work', about: 'About', contact: 'Contact', home: 'Solaris home' },
+    footer: {
+      line: 'Custom web apps and automation for Indonesian businesses.',
+      privacy: 'No cookies, no tracking.',
+    },
+    home: {
+      title: 'Solaris: software that runs your business',
+      description:
+        'Solaris builds custom web apps and automation for Indonesian businesses: bookings, staff, payments and reports, on any phone. Try every project as a live demo.',
+      h1: 'We build the software that runs your business.',
+      lead: 'Bookings, staff, payments and reports, on any phone. Every project here has a live demo you can try as the owner, the staff or the customer.',
+      cta: 'See the work',
+      email: 'Email us',
+      workH: 'Selected work',
+      workAll: 'All projects',
+      servicesH: 'What we build',
+      services: [
+        {
+          title: 'Custom web apps',
+          body: 'Booking, attendance, payments and back-office apps that your team and your customers use on their own phones, shaped around how your business already runs. Installed nowhere, updated for everyone at once.',
+          proofLabel: 'Like these',
+        },
+        {
+          title: 'Business automation',
+          body: 'The repetitive jobs done for you: attendance copied to the owner’s Google Sheet every hour, reminders written and ready to send, lateness fines and coach pay worked out from real records.',
+          proofLabel: 'Seen in',
+        },
+      ],
+      contactH: 'Tell us how your business runs today.',
+      contactBody:
+        'Which chats, papers and spreadsheets does your team juggle? Describe it in a short email, in Bahasa Indonesia or English.',
+    },
+    work: {
+      title: 'Work',
+      description: 'Every Solaris project, with a case study and a live demo: booking, attendance, scheduling and finance apps for Indonesian businesses.',
+      h1: 'Work',
+      lead: 'Each project is a real app built for a real business. The clients stay anonymous; the demos run on invented data.',
+      filterH: 'Filter projects',
+      industry: 'Industry',
+      stack: 'Built with',
+      all: 'All',
+      showing: (n: number, total: number) => (n === total ? `Showing all ${total} projects` : `Showing ${n} of ${total} projects`),
+      none: 'No project matches both filters.',
+      clear: 'Clear filters',
+    },
+    card: { read: 'Read the case study', demo: 'Try the demo' },
+    project: {
+      back: 'All work',
+      client: 'Client',
+      industry: 'Industry',
+      year: 'Year',
+      role: 'Our role',
+      duration: 'Built in',
+      weeks: (n: number) => `${n} weeks`,
+      tryDemo: 'Try the live demo',
+      problemH: 'The problem',
+      solutionH: 'What we built',
+      outcomesH: 'Results',
+      galleryH: 'Screens',
+      desktop: 'Desktop',
+      phone: 'Phone',
+      highlightsH: 'Built to hold up',
+      stackH: 'Stack',
+      stackRows: { frontend: 'Front end', backend: 'Back end', database: 'Database', hosting: 'Hosting', other: 'Also' },
+      storyH: 'The full story',
+      storyOpen: (min: number) => `Read the full case study (${min} min)`,
+      englishOnly: '',
+      next: 'Next project',
+      openImage: 'Open full size',
+    },
+    demo: {
+      h: 'Try the live demo',
+      note: 'It runs in your browser on invented sample data. Click anything: whatever you change resets when you reload.',
+      as: (label: string) => `Try it as ${label}`,
+      pickerNote: 'Each button opens the demo on its own start screen. Tap the same role there to begin.',
+      device: 'View',
+      desktop: 'Desktop',
+      phone: 'Phone',
+      fullscreen: 'Open full screen',
+      close: 'Close demo',
+      idle: 'Pick a role above to start the demo here.',
+      loading: (label: string) => `Loading the demo as ${label}…`,
+      ready: (label: string) => `Demo ready, as ${label}.`,
+      closed: 'Demo closed.',
+      frameTitle: (name: string, label: string) => `Live demo of ${name}, as ${label}`,
+      tryH: (label: string) => `Things to try as ${label}`,
+      language: 'Screens inside the demo use the real app’s own language, which is often Bahasa Indonesia.',
+    },
+    about: {
+      title: 'About Solaris',
+      description: 'Solaris builds custom web apps and business automation for Indonesian businesses, end to end.',
+      h1: 'About Solaris',
+      lead: 'Solaris builds custom web apps and automation for Indonesian businesses that have outgrown WhatsApp threads, paper registers and spreadsheets.',
+      body: [
+        'We work end to end: planning with the owner, design, the build, launch and support afterwards. You talk to the people who write the software.',
+        'Every project starts from the way your business already runs: the chat where bookings arrive, the paper where attendance is signed, the spreadsheet where the month is added up. The app replaces those, not your habits.',
+      ],
+      principlesH: 'How we build',
+      principles: [
+        { t: 'On the phones you already have', b: 'Staff and customers open a web address. Nothing to install, nothing to update.' },
+        { t: 'Rules the system keeps', b: 'No double bookings, no clock-ins from outside the shop, no credit spent twice. The software enforces it, so nobody has to remember.' },
+        { t: 'Numbers you can trace', b: 'Hours, credits, fines and pay are worked out from the records, and every total can be opened to see where it came from.' },
+        { t: 'Private by default', b: 'Clients are never named here, and every demo on this site runs on invented data.' },
+      ],
+      cta: 'See the work',
+    },
+    contact: {
+      title: 'Contact Solaris',
+      description: 'Email Solaris about the app or automation your business needs.',
+      h1: 'Contact',
+      lead: 'The quickest way to reach us is email.',
+      helpsH: 'What helps us reply',
+      helps: [
+        'What your business does, and roughly how many people work there.',
+        'How bookings, attendance, payments or reports work today: chats, paper, spreadsheets.',
+        'Who would use the app: you, your staff, your customers.',
+      ],
+      subject: 'A project for my business',
+      either: 'Write in Bahasa Indonesia or English.',
+    },
+    notFound: { title: 'Page not found', h1: 'This page doesn’t exist.', body: 'The link may be old, or the address mistyped.', home: 'Go to the home page', work: 'See the work' },
+  },
+  id: {
+    langName: 'Bahasa Indonesia',
+    otherLang: 'English',
+    otherLangShort: 'EN',
+    skip: 'Langsung ke isi',
+    nav: { work: 'Karya', about: 'Tentang', contact: 'Kontak', home: 'Beranda Solaris' },
+    footer: {
+      line: 'Aplikasi web dan otomatisasi khusus untuk usaha di Indonesia.',
+      privacy: 'Tanpa cookie, tanpa pelacakan.',
+    },
+    home: {
+      title: 'Solaris: software yang menjalankan usaha Anda',
+      description:
+        'Solaris membuat aplikasi web dan otomatisasi khusus untuk usaha di Indonesia: pemesanan, staf, pembayaran dan laporan, di HP apa pun. Coba setiap proyek sebagai demo langsung.',
+      h1: 'Kami membuat software yang menjalankan usaha Anda.',
+      lead: 'Pemesanan, staf, pembayaran dan laporan, di HP apa pun. Setiap proyek di sini punya demo langsung yang bisa Anda coba sebagai pemilik, staf, atau pelanggan.',
+      cta: 'Lihat karya kami',
+      email: 'Kirim email',
+      workH: 'Karya pilihan',
+      workAll: 'Semua proyek',
+      servicesH: 'Yang kami buat',
+      services: [
+        {
+          title: 'Aplikasi web khusus',
+          body: 'Aplikasi pemesanan, absensi, pembayaran dan administrasi yang dipakai tim dan pelanggan Anda dari HP masing-masing, disusun mengikuti cara usaha Anda berjalan. Tidak perlu dipasang, dan pembaruannya langsung sampai ke semua orang.',
+          proofLabel: 'Contohnya',
+        },
+        {
+          title: 'Otomatisasi usaha',
+          body: 'Pekerjaan berulang dikerjakan sistem: absensi disalin ke Google Sheet pemilik setiap jam, pengingat sudah tertulis dan siap dikirim, denda keterlambatan dan honor pelatih dihitung dari catatan yang sebenarnya.',
+          proofLabel: 'Ada di',
+        },
+      ],
+      contactH: 'Ceritakan bagaimana usaha Anda berjalan hari ini.',
+      contactBody:
+        'Chat, kertas, dan spreadsheet apa saja yang dipakai tim Anda? Ceritakan lewat email singkat, dalam Bahasa Indonesia atau Inggris.',
+    },
+    work: {
+      title: 'Karya',
+      description: 'Semua proyek Solaris, lengkap dengan studi kasus dan demo langsung: aplikasi pemesanan, absensi, jadwal dan keuangan untuk usaha di Indonesia.',
+      h1: 'Karya',
+      lead: 'Setiap proyek adalah aplikasi nyata untuk usaha nyata. Nama klien dirahasiakan; demonya memakai data contoh.',
+      filterH: 'Saring proyek',
+      industry: 'Bidang usaha',
+      stack: 'Dibuat dengan',
+      all: 'Semua',
+      showing: (n: number, total: number) => (n === total ? `Menampilkan semua ${total} proyek` : `Menampilkan ${n} dari ${total} proyek`),
+      none: 'Tidak ada proyek yang cocok dengan kedua saringan.',
+      clear: 'Hapus saringan',
+    },
+    card: { read: 'Baca studi kasus', demo: 'Coba demonya' },
+    project: {
+      back: 'Semua karya',
+      client: 'Klien',
+      industry: 'Bidang usaha',
+      year: 'Tahun',
+      role: 'Peran kami',
+      duration: 'Dikerjakan',
+      weeks: (n: number) => `${n} minggu`,
+      tryDemo: 'Coba demo langsung',
+      problemH: 'Masalahnya',
+      solutionH: 'Yang kami buat',
+      outcomesH: 'Hasil',
+      galleryH: 'Tampilan',
+      desktop: 'Desktop',
+      phone: 'HP',
+      highlightsH: 'Dibuat agar andal',
+      stackH: 'Teknologi',
+      stackRows: { frontend: 'Tampilan', backend: 'Server', database: 'Basis data', hosting: 'Hosting', other: 'Lainnya' },
+      storyH: 'Cerita lengkapnya',
+      storyOpen: (min: number) => `Baca studi kasus lengkap (${min} menit)`,
+      englishOnly: 'Studi kasus ini tersedia dalam bahasa Inggris.',
+      next: 'Proyek berikutnya',
+      openImage: 'Buka ukuran penuh',
+    },
+    demo: {
+      h: 'Coba demo langsung',
+      note: 'Demo berjalan di browser Anda dengan data contoh. Silakan klik apa saja: semua perubahan kembali seperti semula saat halaman dimuat ulang.',
+      as: (label: string) => `Coba sebagai ${label}`,
+      pickerNote: 'Setiap tombol membuka layar awal demo. Ketuk peran yang sama di sana untuk mulai.',
+      device: 'Tampilan',
+      desktop: 'Desktop',
+      phone: 'HP',
+      fullscreen: 'Buka layar penuh',
+      close: 'Tutup demo',
+      idle: 'Pilih peran di atas untuk memulai demo di sini.',
+      loading: (label: string) => `Memuat demo sebagai ${label}…`,
+      ready: (label: string) => `Demo siap, sebagai ${label}.`,
+      closed: 'Demo ditutup.',
+      frameTitle: (name: string, label: string) => `Demo langsung ${name}, sebagai ${label}`,
+      tryH: (label: string) => `Yang bisa dicoba sebagai ${label}`,
+      language: 'Layar di dalam demo memakai bahasa aplikasi aslinya.',
+    },
+    about: {
+      title: 'Tentang Solaris',
+      description: 'Solaris membuat aplikasi web dan otomatisasi khusus untuk usaha di Indonesia, dari awal sampai selesai.',
+      h1: 'Tentang Solaris',
+      lead: 'Solaris membuat aplikasi web dan otomatisasi khusus untuk usaha di Indonesia yang sudah kewalahan dengan grup WhatsApp, buku catatan, dan spreadsheet.',
+      body: [
+        'Kami mengerjakan semuanya: merencanakan bersama pemilik, desain, pembuatan, peluncuran, dan dukungan sesudahnya. Anda berbicara langsung dengan orang yang menulis software-nya.',
+        'Setiap proyek dimulai dari cara usaha Anda berjalan sekarang: chat tempat pesanan masuk, kertas tempat absensi ditandatangani, spreadsheet tempat hasil bulanan dihitung. Aplikasinya menggantikan itu semua, bukan kebiasaan Anda.',
+      ],
+      principlesH: 'Cara kami membuat',
+      principles: [
+        { t: 'Di HP yang sudah Anda punya', b: 'Staf dan pelanggan cukup membuka alamat web. Tidak perlu memasang atau memperbarui aplikasi.' },
+        { t: 'Aturan dijaga sistem', b: 'Tidak ada pesanan ganda, tidak ada absen dari luar toko, tidak ada kredit terpakai dua kali. Software yang menjaganya, jadi tidak ada yang perlu mengingat.' },
+        { t: 'Angka yang bisa ditelusuri', b: 'Jam, kredit, denda dan honor dihitung dari catatan, dan setiap total bisa dibuka untuk melihat asalnya.' },
+        { t: 'Privasi sejak awal', b: 'Nama klien tidak pernah disebut di sini, dan setiap demo di situs ini memakai data contoh.' },
+      ],
+      cta: 'Lihat karya kami',
+    },
+    contact: {
+      title: 'Hubungi Solaris',
+      description: 'Kirim email ke Solaris tentang aplikasi atau otomatisasi yang dibutuhkan usaha Anda.',
+      h1: 'Kontak',
+      lead: 'Cara tercepat menghubungi kami adalah lewat email.',
+      helpsH: 'Yang membantu kami menjawab',
+      helps: [
+        'Usaha Anda bergerak di bidang apa, dan kira-kira berapa orang yang bekerja di sana.',
+        'Bagaimana pemesanan, absensi, pembayaran, atau laporan berjalan sekarang: chat, kertas, spreadsheet.',
+        'Siapa yang akan memakai aplikasinya: Anda, staf, atau pelanggan.',
+      ],
+      subject: 'Proyek untuk usaha saya',
+      either: 'Silakan menulis dalam Bahasa Indonesia atau Inggris.',
+    },
+    notFound: { title: 'Halaman tidak ditemukan', h1: 'Halaman ini tidak ada.', body: 'Tautannya mungkin sudah lama, atau alamatnya salah ketik.', home: 'Ke beranda', work: 'Lihat karya kami' },
+  },
+} as const;
+
+export const t = (lang: Lang) => ui[lang];

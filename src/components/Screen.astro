@@ -1,0 +1,28 @@
+---
+// One product screenshot in its frame. Alt text is the export's caption.
+import { Picture } from 'astro:assets';
+import type { Shot } from '../lib/projects';
+
+interface Props {
+  shot: Shot;
+  sizes: string;
+  eager?: boolean;
+  class?: string;
+  alt?: string;
+}
+const { shot, sizes, eager = false, class: cls, alt } = Astro.props;
+const widths = shot.device === 'phone' ? [240, 360, 480, 720] : [480, 720, 960, 1280, 1600];
+---
+
+<div class:list={['frame', shot.device === 'phone' && 'phone', cls]}>
+  <Picture
+    src={shot.src}
+    alt={alt ?? shot.caption}
+    widths={widths.filter((w) => w <= shot.src.width)}
+    sizes={sizes}
+    formats={['avif', 'webp']}
+    loading={eager ? 'eager' : 'lazy'}
+    fetchpriority={eager ? 'high' : 'auto'}
+    decoding={eager ? 'sync' : 'async'}
+  />
+</div>

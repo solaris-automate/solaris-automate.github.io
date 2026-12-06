@@ -1,0 +1,169 @@
+---
+import Screen from './Screen.astro';
+import Icon from './Icon.astro';
+import { tintStyle } from '../lib/color';
+import { t, href, type Lang } from '../i18n/ui';
+import type { Project } from '../lib/projects';
+
+interface Props {
+  p: Project;
+  lang: Lang;
+  wide?: boolean;
+  headingLevel?: 'h2' | 'h3';
+}
+const { p, lang, wide = false, headingLevel: H = 'h3' } = Astro.props;
+const s = t(lang);
+const url = href(lang, `work/${p.slug}/`);
+---
+
+<article
+  class:list={['card', 'tinted', { wide }]}
+  style={tintStyle(p.tint)}
+  data-industry={p.industryGroup}
+  data-stack={p.stackTags.join('|')}
+>
+  <div class="card-media">
+    <Screen shot={p.cover} alt="" sizes={wide ? '(min-width: 960px) 52rem, 92vw' : '(min-width: 960px) 36rem, 92vw'} />
+    {p.phoneCover && wide && <Screen shot={p.phoneCover} alt="" class="card-phone" sizes="10rem" />}
+  </div>
+  <div class="card-body">
+    <H class="card-title">
+      <a href={url} class="card-link">{p.name}</a>
+    </H>
+    <p class="card-tagline">{p.tagline}.</p>
+    <p class="card-industry">{p.industry}</p>
+    <ul class="chips" aria-label={s.work.stack}>
+      {p.stackTags.slice(0, 5).map((tag) => <li class="chip">{tag}</li>)}
+    </ul>
+    <p class="card-actions">
+      <span class="card-read" aria-hidden="true">{s.card.read} <Icon name="arrow-right" size={18} /></span>
+      <a class="card-demo" href={`${url}#demo`}>{s.card.demo}<span class="visually-hidden">: {p.name}</span></a>
+    </p>
+  </div>
+</article>
+
+<style>
+  .card {
+    position: relative;
+    display: grid;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--r-l);
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  .card:hover {
+    border-color: var(--line-strong);
+  }
+  .card:has(.card-link:focus-visible) {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+  }
+  .card-media {
+    position: relative;
+    padding: clamp(1rem, 3vw, 2.25rem) clamp(1rem, 3vw, 2.25rem) 0;
+    background: var(--p-fill);
+    overflow: hidden;
+  }
+  .card-media > :global(.frame:first-child) {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom: 0;
+    transition: transform 0.5s var(--ease);
+    transform-origin: 50% 100%;
+  }
+  .card:hover .card-media > :global(.frame:first-child) {
+    transform: translateY(-4px);
+  }
+  .card-media :global(.card-phone) {
+    position: absolute;
+    right: clamp(1rem, 4vw, 3rem);
+    bottom: -12%;
+    width: clamp(6rem, 14vw, 9.5rem);
+  }
+  .card-body {
+    display: grid;
+    align-content: start;
+    gap: var(--s-2);
+    padding: var(--s-4) clamp(1.25rem, 3vw, 2.25rem) var(--s-4);
+  }
+  .card-industry {
+    color: var(--ink-2);
+    font-size: var(--step--1);
+  }
+  .card-title {
+    font-size: var(--step-2);
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+  }
+  .card-link {
+    text-decoration: none;
+  }
+  .card-link:focus-visible {
+    outline: none;
+  }
+  /* The whole card opens the case study */
+  .card-link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  .card-tagline {
+    color: var(--ink-2);
+    max-width: 52ch;
+  }
+  .chips {
+    margin-top: var(--s-1);
+  }
+  .card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-1) var(--s-4);
+    margin-top: var(--s-2);
+  }
+  .card-read {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    min-height: 44px;
+    font-weight: 650;
+    color: var(--p-ink);
+  }
+  .card:hover .card-read {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+  .card-demo {
+    position: relative;
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  @media (min-width: 960px) {
+    .card.wide {
+      grid-template-columns: 1.55fr 1fr;
+    }
+    .card.wide .card-media {
+      padding-top: clamp(2rem, 4vw, 3.5rem);
+      display: flex;
+      align-items: end;
+    }
+    .card.wide .card-body {
+      align-content: center;
+      padding: var(--s-5);
+    }
+    .card.wide .card-title {
+      font-size: var(--step-3);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card-media > :global(.frame:first-child) {
+      transition: none;
+    }
+  }
+</style>

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "68e6e55d-ac89-4fa0-b3a6-cb514b754d7e",
+  "nama": "Ayu Wulandari",
+  "role": "Barista",
+  "jenis_employment": "Student Employee",
+  "no_hp": "081200014801",
+  "tanggal_masuk": "2026-01-12",
+  "status": "aktif"
+ },
+ {
+  "id": "b427a5d1-6b5d-4621-b908-8394de911ed0",
+  "nama": "Bagus Santoso",
+  "role": "Barista",
+  "jenis_employment": "Part Time",
+  "no_hp": "081200021590",
+  "tanggal_masuk": "2026-02-16",
+  "status": "aktif"
+ },
+ {
+  "id": "a48edb48-dda6-442a-b6a0-a63989d4d2dc",
+  "nama": "Dewi Lestari",
+  "role": "Head Barista",
+  "jenis_employment": "Part Time",
+  "no_hp": "081200049413",
+  "tanggal_masuk": "2025-03-10",
+  "status": "aktif"
+ },
+ {
+  "id": "f5b27c54-d01a-4bc1-8230-cf2277843289",
+  "nama": "Fajar Hidayat",
+  "role": "Head Kitchen",
+  "jenis_employment": "Part Time",
+  "no_hp": "081200077148",
+  "tanggal_masuk": "2024-11-04",
+  "status": "aktif"
+ },
+ {
+  "id": "d597a984-0c23-42d9-bb5b-0cbd25e81ced",
+  "nama": "Kevin Wijaya",
+  "role": "Kitchen",
+  "jenis_employment": "Student Employee",
+  "no_hp": "081200014114",
+  "tanggal_masuk": "2026-03-02",
+  "status": "aktif"
+ },
+ {
+  "id": "375eab9e-1008-4d04-8ae1-221343853df9",
+  "nama": "Melati Kusuma",
+  "role": "Kitchen",
+  "jenis_employment": "Student Employee",
+  "no_hp": "081200047249",
+  "tanggal_masuk": "2026-09-07",
+  "status": "aktif"
+ },
+ {
+  "id": "c4202c6b-df0a-46bd-a0ef-a9bc54e7fe02",
+  "nama": "Nadia Anggraini",
+  "role": "Barista",
+  "jenis_employment": "Student Employee",
+  "no_hp": "081200050612",
+  "tanggal_masuk": "2026-07-20",
+  "status": "aktif"
+ },
+ {
+  "id": "51ce0461-ef8d-466e-8add-d6f4b519dad4",
+  "nama": "Rizky Pratama",
+  "role": "Barista",
+  "jenis_employment": "Part Time",
+  "no_hp": "081200087326",
+  "tanggal_masuk": "2025-08-04",
+  "status": "aktif"
+ },
+ {
+  "id": "d887ac8d-c54a-40c0-b7d5-756cb18810d8",
+  "nama": "Siti Rahmawati",
+  "role": "Kitchen",
+  "jenis_employment": "Part Time",
+  "no_hp": "081200068389",
+  "tanggal_masuk": "2025-05-19",
+  "status": "aktif"
+ },
+ {
+  "id": "642c2ebe-338f-42be-9755-fd2cdbc42dab",
+  "nama": "Yoga Saputra",
+  "role": "Kitchen",
+  "jenis_employment": "Part Time",
+  "no_hp": "081200020070",
+  "tanggal_masuk": "2025-01-06",
+  "status": "nonaktif"
+ }
+]

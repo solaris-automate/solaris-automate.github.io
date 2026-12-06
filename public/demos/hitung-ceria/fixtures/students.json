@@ -1,0 +1,1294 @@
+[
+ {
+  "id": "stu-0160",
+  "family_id": "fam-0159",
+  "student_number": "1001",
+  "full_name": "Alya Santoso",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "WGT01",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03",
+   "FRC02",
+   "TIM03",
+   "MNY02",
+   "LEN02"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0161",
+  "family_id": "fam-0159",
+  "student_number": "1002",
+  "full_name": "Bima Santoso",
+  "grade": "TKB",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "Shapes Around Us 1",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0163",
+  "family_id": "fam-0162",
+  "student_number": "1003",
+  "full_name": "Citra Wijaya",
+  "grade": "G2",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "SUB04",
+  "finished": [
+   "ADD04"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0165",
+  "family_id": "fam-0164",
+  "student_number": "1004",
+  "full_name": "Daffa Halim",
+  "grade": "G5",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "SPD01",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01",
+   "VOL01",
+   "ARA02",
+   "RAT01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0167",
+  "family_id": "fam-0166",
+  "student_number": "1005",
+  "full_name": "Elsa Pranata",
+  "grade": "G1",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "NUM03",
+  "finished": [
+   "NUM01",
+   "NUM02",
+   "ADD01",
+   "ADD02",
+   "SUB01",
+   "SUB02",
+   "SHP01",
+   "MSR01",
+   "ADD03",
+   "SUB03"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0169",
+  "family_id": "fam-0168",
+  "student_number": "1006",
+  "full_name": "Farel Gunawan",
+  "grade": "G5",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "PCT01",
+  "finished": [
+   "FRC05",
+   "DEC03"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0171",
+  "family_id": "fam-0170",
+  "student_number": "1007",
+  "full_name": "Gita Setiawan",
+  "grade": "G3",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "FRC02",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0173",
+  "family_id": "fam-0172",
+  "student_number": "1008",
+  "full_name": "Hafiz Hartono",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "FRC02",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0174",
+  "family_id": "fam-0172",
+  "student_number": "1009",
+  "full_name": "Intan Hartono",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "LEN02",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03",
+   "FRC02",
+   "TIM03",
+   "MNY02"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0176",
+  "family_id": "fam-0175",
+  "student_number": "1010",
+  "full_name": "Jovan Kurniawan",
+  "grade": "G4",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "PER01",
+  "finished": [
+   "MUL06",
+   "DIV05",
+   "FRC03",
+   "DEC01",
+   "ARA01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0178",
+  "family_id": "fam-0177",
+  "student_number": "1011",
+  "full_name": "Kayla Susanto",
+  "grade": "G4",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "ARA01",
+  "finished": [
+   "MUL06",
+   "DIV05",
+   "FRC03",
+   "DEC01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0180",
+  "family_id": "fam-0179",
+  "student_number": "1012",
+  "full_name": "Lintang Tanuwijaya",
+  "grade": "TKA",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "Pattern Play 1",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1",
+   "Shapes Around Us 2"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0182",
+  "family_id": "fam-0181",
+  "student_number": "1013",
+  "full_name": "Mikha Nugroho",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DIV03",
+  "finished": [
+   "MUL04",
+   "DIV02"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0184",
+  "family_id": "fam-0183",
+  "student_number": "1014",
+  "full_name": "Nadia Lim",
+  "grade": "G4",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DAT03",
+  "finished": [
+   "MUL06",
+   "DIV05",
+   "FRC03",
+   "DEC01",
+   "ARA01",
+   "PER01",
+   "ANG02",
+   "FAC01",
+   "FRC04",
+   "DEC02"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0186",
+  "family_id": "fam-0185",
+  "student_number": "1015",
+  "full_name": "Oscar Hidayat",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DIV02",
+  "finished": [
+   "MUL04"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0187",
+  "family_id": "fam-0185",
+  "student_number": "1016",
+  "full_name": "Putri Hidayat",
+  "grade": "TKA",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "Shapes Around Us 1",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0189",
+  "family_id": "fam-0188",
+  "student_number": "1017",
+  "full_name": "Raka Saputra",
+  "grade": "G1",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "SUB02",
+  "finished": [
+   "NUM01",
+   "NUM02",
+   "ADD01",
+   "ADD02",
+   "SUB01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0191",
+  "family_id": "fam-0190",
+  "student_number": "1018",
+  "full_name": "Salsa Wibowo",
+  "grade": "PG",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "Pattern Play 1",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1",
+   "Shapes Around Us 2"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0193",
+  "family_id": "fam-0192",
+  "student_number": "1019",
+  "full_name": "Tegar Chandra",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "FRC02",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0195",
+  "family_id": "fam-0194",
+  "student_number": "1020",
+  "full_name": "Una Purnomo",
+  "grade": "G1",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "ADD02",
+  "finished": [
+   "NUM01",
+   "NUM02",
+   "ADD01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0197",
+  "family_id": "fam-0196",
+  "student_number": "1021",
+  "full_name": "Vino Salim",
+  "grade": "G5",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "DEC04",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01",
+   "VOL01",
+   "ARA02",
+   "RAT01",
+   "SPD01",
+   "FRC06"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": 1,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0199",
+  "family_id": "fam-0198",
+  "student_number": "1022",
+  "full_name": "Wulan Utomo",
+  "grade": "G5",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DAT04",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01",
+   "VOL01",
+   "ARA02",
+   "RAT01",
+   "SPD01",
+   "FRC06",
+   "DEC04",
+   "GEO01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0200",
+  "family_id": "fam-0198",
+  "student_number": "1023",
+  "full_name": "Yasmin Utomo",
+  "grade": "TKA",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "Numbers to 20 3",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1",
+   "Shapes Around Us 2",
+   "Pattern Play 1",
+   "Pattern Play 2",
+   "Numbers to 20 1",
+   "Numbers to 20 2"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0202",
+  "family_id": "fam-0201",
+  "student_number": "1024",
+  "full_name": "Zidan Darmawan",
+  "grade": "G5",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "ARA02",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01",
+   "VOL01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0204",
+  "family_id": "fam-0203",
+  "student_number": "1025",
+  "full_name": "Aurel Santoso",
+  "grade": "TKA",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "Left & Right 1",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1",
+   "Shapes Around Us 2",
+   "Pattern Play 1",
+   "Pattern Play 2",
+   "Numbers to 20 1",
+   "Numbers to 20 2",
+   "Numbers to 20 3"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0206",
+  "family_id": "fam-0205",
+  "student_number": "1026",
+  "full_name": "Bryan Wijaya",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "MUL05",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03",
+   "FRC02",
+   "TIM03",
+   "MNY02",
+   "LEN02",
+   "WGT01",
+   "ANG01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0208",
+  "family_id": "fam-0207",
+  "student_number": "1027",
+  "full_name": "Clara Halim",
+  "grade": "G4",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "PER01",
+  "finished": [
+   "MUL06",
+   "DIV05",
+   "FRC03",
+   "DEC01",
+   "ARA01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0210",
+  "family_id": "fam-0209",
+  "student_number": "1028",
+  "full_name": "Dewa Pranata",
+  "grade": "TKB",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "Numbers to 20 1",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1",
+   "Shapes Around Us 2",
+   "Pattern Play 1",
+   "Pattern Play 2"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0212",
+  "family_id": "fam-0211",
+  "student_number": "1029",
+  "full_name": "Evelyn Gunawan",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "DIV04",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03",
+   "FRC02",
+   "TIM03",
+   "MNY02",
+   "LEN02",
+   "WGT01",
+   "ANG01",
+   "MUL05"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0213",
+  "family_id": "fam-0211",
+  "student_number": "1030",
+  "full_name": "Fikri Gunawan",
+  "grade": "TKA",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "Numbers to 20 2",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1",
+   "Shapes Around Us 2",
+   "Pattern Play 1",
+   "Pattern Play 2",
+   "Numbers to 20 1"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0215",
+  "family_id": "fam-0214",
+  "student_number": "1031",
+  "full_name": "Grace Setiawan",
+  "grade": "PG",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "Fun Counting 3",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0217",
+  "family_id": "fam-0216",
+  "student_number": "1032",
+  "full_name": "Hugo Hartono",
+  "grade": "G5",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "ARA02",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01",
+   "VOL01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0219",
+  "family_id": "fam-0218",
+  "student_number": "1033",
+  "full_name": "Ivana Kurniawan",
+  "grade": "G5",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DAT04",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01",
+   "VOL01",
+   "ARA02",
+   "RAT01",
+   "SPD01",
+   "FRC06",
+   "DEC04",
+   "GEO01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0221",
+  "family_id": "fam-0220",
+  "student_number": "1034",
+  "full_name": "Jason Susanto",
+  "grade": "G2",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "LEN01",
+  "finished": [
+   "ADD04",
+   "SUB04",
+   "MUL01",
+   "MUL02",
+   "TIM02",
+   "MNY01"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0223",
+  "family_id": "fam-0222",
+  "student_number": "1035",
+  "full_name": "Keisha Tanuwijaya",
+  "grade": "G2",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "SUB04",
+  "finished": [
+   "ADD04"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0225",
+  "family_id": "fam-0224",
+  "student_number": "1036",
+  "full_name": "Leon Nugroho",
+  "grade": "G5",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "VOL01",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0226",
+  "family_id": "fam-0224",
+  "student_number": "1037",
+  "full_name": "Mira Nugroho",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DIV02",
+  "finished": [
+   "MUL04"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0228",
+  "family_id": "fam-0227",
+  "student_number": "1038",
+  "full_name": "Naufal Lim",
+  "grade": "G3",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "ANG01",
+  "finished": [
+   "MUL04",
+   "DIV02",
+   "DIV03",
+   "FRC02",
+   "TIM03",
+   "MNY02",
+   "LEN02",
+   "WGT01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0230",
+  "family_id": "fam-0229",
+  "student_number": "1039",
+  "full_name": "Olivia Hidayat",
+  "grade": "G1",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "ADD02",
+  "finished": [
+   "NUM01",
+   "NUM02",
+   "ADD01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0232",
+  "family_id": "fam-0231",
+  "student_number": "1040",
+  "full_name": "Rafael Saputra",
+  "grade": "G2",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "TIM02",
+  "finished": [
+   "ADD04",
+   "SUB04",
+   "MUL01",
+   "MUL02"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0234",
+  "family_id": "fam-0233",
+  "student_number": "1041",
+  "full_name": "Alya Wibowo",
+  "grade": "G4",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DEC02",
+  "finished": [
+   "MUL06",
+   "DIV05",
+   "FRC03",
+   "DEC01",
+   "ARA01",
+   "PER01",
+   "ANG02",
+   "FAC01",
+   "FRC04"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0236",
+  "family_id": "fam-0235",
+  "student_number": "1042",
+  "full_name": "Bima Chandra",
+  "grade": "PG",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "Shapes Around Us 2",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0238",
+  "family_id": "fam-0237",
+  "student_number": "1043",
+  "full_name": "Citra Purnomo",
+  "grade": "G1",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "MSR01",
+  "finished": [
+   "NUM01",
+   "NUM02",
+   "ADD01",
+   "ADD02",
+   "SUB01",
+   "SUB02",
+   "SHP01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0239",
+  "family_id": "fam-0237",
+  "student_number": "1044",
+  "full_name": "Daffa Purnomo",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "DIV03",
+  "finished": [
+   "MUL04",
+   "DIV02"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0241",
+  "family_id": "fam-0240",
+  "student_number": "1045",
+  "full_name": "Elsa Salim",
+  "grade": "G1",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "ADD01",
+  "finished": [
+   "NUM01",
+   "NUM02"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 1
+ },
+ {
+  "id": "stu-0243",
+  "family_id": "fam-0242",
+  "student_number": "1046",
+  "full_name": "Farel Utomo",
+  "grade": "G4",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "FRC03",
+  "finished": [
+   "MUL06",
+   "DIV05"
+  ],
+  "paid": [
+   -1,
+   0,
+   1
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0245",
+  "family_id": "fam-0244",
+  "student_number": "1047",
+  "full_name": "Gita Darmawan",
+  "grade": "G6",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "EQN01",
+  "finished": [
+   "RAT02",
+   "PCT03",
+   "CIR01",
+   "VOL02"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0247",
+  "family_id": "fam-0246",
+  "student_number": "1048",
+  "full_name": "Hafiz Santoso",
+  "grade": "G2",
+  "language": "en",
+  "status": "active",
+  "push_on": true,
+  "current_book": "DIV01",
+  "finished": [
+   "ADD04",
+   "SUB04",
+   "MUL01",
+   "MUL02",
+   "TIM02",
+   "MNY01",
+   "LEN01",
+   "SHP02",
+   "MUL03"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0249",
+  "family_id": "fam-0248",
+  "student_number": "1049",
+  "full_name": "Intan Wijaya",
+  "grade": "G4",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "PER01",
+  "finished": [
+   "MUL06",
+   "DIV05",
+   "FRC03",
+   "DEC01",
+   "ARA01"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0251",
+  "family_id": "fam-0250",
+  "student_number": "1050",
+  "full_name": "Jovan Halim",
+  "grade": "TKB",
+  "language": "id",
+  "status": "active",
+  "push_on": true,
+  "current_book": "Pattern Play 2",
+  "finished": [
+   "Fun Counting 1",
+   "Fun Counting 2",
+   "Fun Counting 3",
+   "Big & Small 1",
+   "Big & Small 2",
+   "Shapes Around Us 1",
+   "Shapes Around Us 2",
+   "Pattern Play 1"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 2
+ },
+ {
+  "id": "stu-0252",
+  "family_id": "fam-0250",
+  "student_number": "1051",
+  "full_name": "Kayla Halim",
+  "grade": "G3",
+  "language": "id",
+  "status": "active",
+  "push_on": false,
+  "current_book": "DIV02",
+  "finished": [
+   "MUL04"
+  ],
+  "paid": [
+   -1,
+   0
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ },
+ {
+  "id": "stu-0254",
+  "family_id": "fam-0253",
+  "student_number": "1052",
+  "full_name": "Lintang Pranata",
+  "grade": "G5",
+  "language": "id",
+  "status": "inactive",
+  "push_on": true,
+  "current_book": "FRC06",
+  "finished": [
+   "FRC05",
+   "DEC03",
+   "PCT01",
+   "VOL01",
+   "ARA02",
+   "RAT01",
+   "SPD01"
+  ],
+  "paid": [
+   -2
+  ],
+  "leave_month_offset": null,
+  "extra_hours": 0
+ }
+]

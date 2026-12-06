@@ -1,0 +1,45 @@
+[
+ {
+  "id": "note-1367",
+  "title": "Belanja ATK minggu ini",
+  "done": false,
+  "created_by": "Rina Kusumawati",
+  "updated_by": "Bu Sari Wulandari",
+  "items": [
+   {
+    "id": "item-1370",
+    "text": "Kertas HVS 2 rim",
+    "done": true
+   },
+   {
+    "id": "item-1371",
+    "text": "Spidol papan tulis",
+    "done": false
+   },
+   {
+    "id": "item-1372",
+    "text": "Stiker hadiah",
+    "done": false
+   }
+  ],
+  "updated_at": "2026-12-03T08:30:00Z"
+ },
+ {
+  "id": "note-1368",
+  "title": "Telepon orang tua yang belum bayar",
+  "done": false,
+  "created_by": "Rina Kusumawati",
+  "updated_by": "Rina Kusumawati",
+  "items": [],
+  "updated_at": "2026-12-03T08:30:00Z"
+ },
+ {
+  "id": "note-1369",
+  "title": "Siapkan rapor bulanan",
+  "done": true,
+  "created_by": "Pak Yoga Pratama",
+  "updated_by": "Pak Yoga Pratama",
+  "items": [],
+  "updated_at": "2026-12-03T08:30:00Z"
+ }
+]

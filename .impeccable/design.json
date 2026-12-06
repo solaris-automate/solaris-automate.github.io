@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T08:44:14.877Z",
+  "title": "Design System: Solaris",
+  "extensions": {
+    "colorMeta": {
+      "paper-grey": {
+        "role": "neutral",
+        "displayName": "Paper Grey",
+        "canonical": "#f3f3f0",
+        "oklch": "oklch(96.3% 0.004 106.5)",
+        "tonalRamp": [
+          "#0b0b09",
+          "#242422",
+          "#40403d",
+          "#5e5e5b",
+          "#80807e",
+          "#a5a5a2",
+          "#cbcbc8",
+          "#efefec"
+        ]
+      },
+      "sheet-white": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "near-black-ink": {
+        "role": "neutral",
+        "displayName": "Near-Black Ink",
+        "canonical": "#17181a",
+        "oklch": "oklch(20.9% 0.004 264.5)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232426",
+          "#3f4042",
+          "#5c5e60",
+          "#7f8083",
+          "#a3a4a7",
+          "#c9cacd",
+          "#edeef1"
+        ]
+      },
+      "graphite-ink": {
+        "role": "neutral",
+        "displayName": "Graphite Ink",
+        "canonical": "#53565b",
+        "oklch": "oklch(45.2% 0.009 260.7)",
+        "tonalRamp": [
+          "#090b0f",
+          "#222428",
+          "#3d4045",
+          "#5b5e63",
+          "#7d8086",
+          "#a1a5aa",
+          "#c7cbd0",
+          "#ebeff5"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d9dad5",
+        "oklch": "oklch(88.6% 0.007 115.7)",
+        "tonalRamp": [
+          "#0b0c08",
+          "#242421",
+          "#3f403c",
+          "#5d5e5a",
+          "#80817c",
+          "#a4a5a0",
+          "#cacbc6",
+          "#eeefea"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "#b9bbb5",
+        "oklch": "oklch(78.9% 0.009 121.7)",
+        "tonalRamp": [
+          "#0a0c08",
+          "#232520",
+          "#3f403b",
+          "#5d5e59",
+          "#7f817b",
+          "#a3a5a0",
+          "#c9cbc5",
+          "#edefe9"
+        ]
+      },
+      "night-table": {
+        "role": "neutral",
+        "displayName": "Night Table",
+        "canonical": "#111214",
+        "oklch": "oklch(18.2% 0.004 264.5)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#232426",
+          "#3e4042",
+          "#5c5e60",
+          "#7f8083",
+          "#a3a4a7",
+          "#c9cacd",
+          "#edeef1"
+        ]
+      },
+      "charcoal-sheet": {
+        "role": "neutral",
+        "displayName": "Charcoal Sheet",
+        "canonical": "#1b1c1f",
+        "oklch": "oklch(22.7% 0.006 271.1)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#232427",
+          "#3e4043",
+          "#5c5d61",
+          "#7f8084",
+          "#a3a4a8",
+          "#c9cace",
+          "#edeef3"
+        ]
+      },
+      "chalk-ink": {
+        "role": "neutral",
+        "displayName": "Chalk Ink",
+        "canonical": "#ececea",
+        "oklch": "oklch(94.3% 0.003 106.5)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#242423",
+          "#40403e",
+          "#5e5e5c",
+          "#80807e",
+          "#a5a5a3",
+          "#cacac9",
+          "#eeeeec"
+        ]
+      },
+      "ash-ink": {
+        "role": "neutral",
+        "displayName": "Ash Ink",
+        "canonical": "#a9abaf",
+        "oklch": "oklch(74.1% 0.006 264.5)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#222427",
+          "#3e4043",
+          "#5c5e61",
+          "#7e8084",
+          "#a3a5a8",
+          "#c8cacf",
+          "#eceef3"
+        ]
+      },
+      "night-hairline": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "#2d2f33",
+        "oklch": "oklch(30.5% 0.008 264.5)",
+        "tonalRamp": [
+          "#090b0e",
+          "#222428",
+          "#3e4044",
+          "#5b5e62",
+          "#7e8085",
+          "#a2a5aa",
+          "#c8cad0",
+          "#eceef4"
+        ]
+      },
+      "night-hairline-strong": {
+        "role": "neutral",
+        "displayName": "Night Hairline Strong",
+        "canonical": "#46494e",
+        "oklch": "oklch(40.4% 0.009 260.7)",
+        "tonalRamp": [
+          "#090b0f",
+          "#212429",
+          "#3d4045",
+          "#5b5e63",
+          "#7d8086",
+          "#a1a5ab",
+          "#c7cbd1",
+          "#ebeff5"
+        ]
+      },
+      "night-bezel": {
+        "role": "neutral",
+        "displayName": "Night Bezel",
+        "canonical": "#2f3135",
+        "oklch": "oklch(31.3% 0.008 264.5)",
+        "tonalRamp": [
+          "#0a0b0e",
+          "#222428",
+          "#3e4044",
+          "#5b5e62",
+          "#7e8085",
+          "#a2a5a9",
+          "#c8cad0",
+          "#eceef4"
+        ]
+      }
+    },
+    "projectTint": {
+      "source": "src/lib/color.ts tint(); scoped by .tinted plus inline --p-* properties",
+      "roles": [
+        {
+          "name": "fill",
+          "var": "--p-fill",
+          "derivation": "project primary; pushed toward black until white reaches 4.6:1 if neither white nor ink does",
+          "use": "slabs, card media, demo bench, next-project panel, project button"
+        },
+        {
+          "name": "on-fill",
+          "var": "--p-on",
+          "derivation": "#ffffff or #17181a, whichever contrasts more with fill",
+          "use": "text and outlines on fill"
+        },
+        {
+          "name": "on-fill-muted",
+          "var": "--p-on-2",
+          "derivation": "mix(on-fill, fill, 0.22) pushed back toward on-fill until 4.6:1",
+          "use": "secondary text on fill"
+        },
+        {
+          "name": "ink",
+          "var": "--p-ink-l / --p-ink-d (resolved to --p-ink)",
+          "derivation": "primary pushed toward black (light) or white (dark) until 4.6:1 against bg, surface and wash",
+          "use": "coloured links, tagline, markers, outcomes rule"
+        },
+        {
+          "name": "wash",
+          "var": "--p-wash-l / --p-wash-d (resolved to --p-wash)",
+          "derivation": "light: mix(primary, #ffffff, 0.87); dark: mix(#111214, primary, 0.14)",
+          "use": "case-study hero ground"
+        }
+      ],
+      "examples": {
+        "#1877c2": {
+          "ink": "#166baf",
+          "inkDark": "#3d8dcc",
+          "wash": "#e1edf7",
+          "washDark": "#12202c",
+          "fill": "#1877c2",
+          "onFill": "#ffffff",
+          "onFillMuted": "#fbfdfe"
+        },
+        "#8B5A2B": {
+          "ink": "#8b5a2b",
+          "inkDark": "#a7825e",
+          "wash": "#f0eae3",
+          "washDark": "#221c17",
+          "fill": "#8B5A2B",
+          "onFill": "#ffffff",
+          "onFillMuted": "#ebe4db"
+        },
+        "#566B4E": {
+          "ink": "#566b4e",
+          "inkDark": "#7b8c75",
+          "wash": "#e9ece8",
+          "washDark": "#1b1e1c",
+          "fill": "#566B4E",
+          "onFill": "#ffffff",
+          "onFillMuted": "#e3e6e1"
+        }
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page H1s, demo bench heading, home closer. Home hero H1 uses clamp(2.45rem, 1.5rem + 3.2vw, 4.3rem) at line-height 0.98."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings, case-study H1, wide card titles, next-project name."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles, service names, story subheads."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "H3s, persona names, principle terms."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "One-sentence introductions in graphite ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 52-68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Chips, metadata, captions, toolbar, footer. Sentence case."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "The type-only Solaris wordmark in header (1.4rem) and footer (1.1rem)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "device-lift",
+        "value": "0 1px 2px rgb(10 12 14 / 0.08), 0 18px 40px -18px rgb(10 12 14 / 0.35)",
+        "dark": "0 1px 2px rgb(0 0 0 / 0.4), 0 18px 40px -18px rgb(0 0 0 / 0.7)",
+        "purpose": "Phone frames, case-study hero lead screenshot, bench status pills."
+      },
+      {
+        "name": "bench-device",
+        "value": "0 30px 60px -30px rgb(0 0 0 / 0.55)",
+        "purpose": "The live demo device frame on the drenched bench only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing curve: slab rise, button lift, card screenshot lift, bench morph."
+      },
+      {
+        "name": "slab-rise",
+        "value": "translateY(28px) to 0, 0.9s, delay i*90ms + 80ms",
+        "purpose": "Hero slabs rise once on load; off under reduced motion."
+      },
+      {
+        "name": "bench-morph",
+        "value": "420ms, width of frame and height of viewport animated via WAAPI",
+        "purpose": "Desktop/phone device switch; instant under reduced motion."
+      },
+      {
+        "name": "button-lift",
+        "value": "translateY(-1px), 0.2s",
+        "purpose": "Button hover feedback."
+      },
+      {
+        "name": "card-lift",
+        "value": "translateY(-4px), 0.5s",
+        "purpose": "Card screenshot rises on card hover; transition off under reduced motion."
+      },
+      {
+        "name": "state-colour",
+        "value": "0.15s-0.2s background/color/border",
+        "purpose": "Persona, filter option, ghost button and card border state changes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "400px"
+      },
+      {
+        "name": "md",
+        "value": "760px"
+      },
+      {
+        "name": "story",
+        "value": "860px"
+      },
+      {
+        "name": "lg",
+        "value": "960px"
+      }
+    ],
+    "focus": {
+      "value": "outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px",
+      "note": "--focus is near-black/chalk ink; inside the demo bench it becomes on-fill."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one solid action shape: ink pill, 48px tall.",
+      "html": "<a class=\"ds-btn\" href=\"#\">See the work <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:.7rem 1.3rem;border-radius:999px;border:1.5px solid var(--ink,#17181a);background:var(--ink,#17181a);color:var(--bg,#f3f3f0);font-family:var(--font);font-weight:620;line-height:1.2;text-decoration:none;transition:transform .2s cubic-bezier(.16,1,.3,1),background-color .2s,color .2s}.ds-btn:hover{transform:translateY(-1px)}.ds-btn:active{transform:none}.ds-btn:focus-visible{outline:3px solid var(--focus,#17181a);outline-offset:3px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Outlined pill that fills to ink on hover.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Show all work</a>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.3rem;border-radius:999px;border:1.5px solid var(--ink,#17181a);background:transparent;color:var(--ink,#17181a);font-family:var(--font);font-weight:620;text-decoration:none;transition:transform .2s cubic-bezier(.16,1,.3,1),background-color .2s,color .2s}.ds-btn-ghost:hover{background:var(--ink,#17181a);color:var(--bg,#f3f3f0);transform:translateY(-1px)}.ds-btn-ghost:focus-visible{outline:3px solid var(--focus,#17181a);outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Underlined secondary action; underline thickens on hover.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Email us</a>",
+      "css": ".ds-text-link{display:inline-flex;align-items:center;min-height:44px;font-family:var(--font);font-weight:600;color:var(--ink,#17181a);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}.ds-text-link:hover{text-decoration-thickness:2px}.ds-text-link:focus-visible{outline:3px solid var(--focus,#17181a);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Stack Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Non-interactive metadata pill.",
+      "html": "<ul class=\"ds-chips\"><li class=\"ds-chip\">React</li><li class=\"ds-chip\">TypeScript</li><li class=\"ds-chip\">PostgreSQL</li></ul>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:.375rem;list-style:none;margin:0;padding:0}.ds-chip{padding:.2rem .6rem;border:1px solid var(--line-strong,#b9bbb5);border-radius:999px;font-family:var(--font);font-size:.875rem;line-height:1.5;color:var(--ink-2,#53565b)}"
+    },
+    {
+      "name": "Filter Option",
+      "kind": "chip",
+      "refersTo": "filter-option",
+      "description": "Interactive pill on a hidden native input; solid ink when checked.",
+      "html": "<label class=\"ds-opt\"><input type=\"checkbox\" checked><span>Education</span></label> <label class=\"ds-opt\"><input type=\"checkbox\"><span>Food &amp; beverage</span></label>",
+      "css": ".ds-opt{position:relative;display:inline-block}.ds-opt input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}.ds-opt span{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1.5px solid var(--line-strong,#b9bbb5);border-radius:999px;font-family:var(--font);font-size:.875rem;font-weight:560;color:var(--ink,#17181a);transition:background-color .15s,color .15s,border-color .15s}.ds-opt:hover span{border-color:var(--ink,#17181a)}.ds-opt input:checked+span{background:var(--ink,#17181a);border-color:var(--ink,#17181a);color:var(--bg,#f3f3f0)}.ds-opt input:focus-visible+span{outline:3px solid var(--focus,#17181a);outline-offset:3px}"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Type-only wordmark, graphite links, underlined current page, pill language toggle.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-wordmark\" href=\"#\">Solaris</a><ul><li><a href=\"#\" aria-current=\"page\">Work</a></li><li><a href=\"#\">About</a></li><li><a href=\"#\">Contact</a></li><li><a class=\"ds-lang\" href=\"#\">ID</a></li></ul></header>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:var(--font)}.ds-wordmark{font-size:1.4rem;font-weight:820;letter-spacing:-.045em;color:var(--ink,#17181a);text-decoration:none}.ds-nav ul{display:flex;align-items:center;gap:1.25rem;list-style:none;margin:0;padding:0}.ds-nav ul a{display:inline-flex;align-items:center;min-height:44px;padding-inline:.45rem;font-weight:560;color:var(--ink-2,#53565b);text-decoration:none}.ds-nav ul a:hover,.ds-nav ul a[aria-current]{color:var(--ink,#17181a)}.ds-nav ul a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em}.ds-nav .ds-lang{min-width:44px;justify-content:center;border:1.5px solid var(--line-strong,#b9bbb5);border-radius:999px;color:var(--ink,#17181a);font-size:.875rem;font-weight:700;letter-spacing:.02em}.ds-nav a:focus-visible{outline:3px solid var(--focus,#17181a);outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "28px white card; media panel in project fill with a flush 14px screen frame rising out of it.",
+      "html": "<article class=\"ds-card\" style=\"--p-fill:#1877c2;--p-on:#ffffff;--p-on-2:#fbfdfe;--p-ink:#166baf;--p-wash:#e1edf7;\"><div class=\"ds-card-media\"><div class=\"ds-frame\"></div></div><div class=\"ds-card-body\"><h3><a href=\"#\">Hitung Ceria</a></h3><p class=\"ds-card-tag\">Lesson booking, attendance and progress notes.</p><p class=\"ds-card-read\">Read the case study <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></p></div></article>",
+      "css": ".ds-card{position:relative;display:grid;max-width:26rem;background:var(--surface,#fff);border:1px solid var(--line,#d9dad5);border-radius:28px;overflow:hidden;font-family:var(--font);transition:border-color .2s}.ds-card:hover{border-color:var(--line-strong,#b9bbb5)}.ds-card-media{padding:1.5rem 1.5rem 0;background:var(--p-fill)}.ds-frame{height:9rem;background:var(--surface,#fff);border:1px solid var(--line,#d9dad5);border-bottom:0;border-radius:14px 14px 0 0;transition:transform .5s cubic-bezier(.16,1,.3,1)}.ds-card:hover .ds-frame{transform:translateY(-4px)}.ds-card-body{display:grid;gap:.75rem;padding:1.5rem}.ds-card h3{margin:0;font-size:1.6rem;font-weight:760;letter-spacing:-.025em;line-height:1.12}.ds-card h3 a{color:var(--ink,#17181a);text-decoration:none}.ds-card h3 a::after{content:'';position:absolute;inset:0}.ds-card-tag{margin:0;color:var(--ink-2,#53565b)}.ds-card-read{display:inline-flex;align-items:center;gap:.35em;margin:0;min-height:44px;font-weight:650;color:var(--p-ink)}.ds-card:hover .ds-card-read{text-decoration:underline;text-decoration-thickness:2px}.ds-card:has(a:focus-visible){outline:3px solid var(--focus,#17181a);outline-offset:3px}"
+    },
+    {
+      "name": "Project Slab",
+      "kind": "custom",
+      "refersTo": "project-slab",
+      "description": "Signature: a phone screenshot standing on a 28px project-fill field, labelled in on-fill.",
+      "html": "<a class=\"ds-slab\" href=\"#\" style=\"--p-fill:#1877c2;--p-on:#ffffff;--p-on-2:#fbfdfe;--p-ink:#166baf;--p-wash:#e1edf7;\"><span class=\"ds-slab-field\"></span><span class=\"ds-slab-phone\"></span><span class=\"ds-slab-label\"><b>Hitung Ceria</b><span>Education</span></span></a>",
+      "css": ".ds-slab{position:relative;display:grid;width:10rem;padding:1rem .75rem 0;isolation:isolate;text-decoration:none;font-family:var(--font)}.ds-slab-field{position:absolute;inset:26% 0 0;z-index:-1;background:var(--p-fill);border-radius:28px}.ds-slab-phone{aspect-ratio:9/18;background:var(--surface,#fff);border:4px solid var(--ink,#17181a);border-radius:18px;box-shadow:0 1px 2px rgb(10 12 14/.08),0 18px 40px -18px rgb(10 12 14/.35)}.ds-slab-label{display:grid;padding:.75rem .25rem 1rem;color:var(--p-on);line-height:1.25}.ds-slab-label b{font-weight:700}.ds-slab-label span{font-size:.8rem;color:var(--p-on-2)}.ds-slab:hover b{text-decoration:underline}@media (prefers-reduced-motion:no-preference){.ds-slab{animation:ds-rise .9s cubic-bezier(.16,1,.3,1) both}@keyframes ds-rise{from{transform:translateY(28px)}}}"
+    },
+    {
+      "name": "Persona Button",
+      "kind": "button",
+      "refersTo": "persona-button",
+      "description": "Signature demo-bench control: outlined on-fill tile that inverts when hovered or pressed.",
+      "html": "<div class=\"ds-bench\" style=\"--p-fill:#1877c2;--p-on:#ffffff;--p-on-2:#fbfdfe;--p-ink:#166baf;--p-wash:#e1edf7;\"><a class=\"ds-persona\" href=\"#\" role=\"button\" aria-pressed=\"true\"><span class=\"ds-pn\">Try as the owner</span><span class=\"ds-pd\">Dashboard, payments and reports.</span></a><a class=\"ds-persona\" href=\"#\" role=\"button\" aria-pressed=\"false\"><span class=\"ds-pn\">Try as staff</span><span class=\"ds-pd\">Check in students and mark attendance.</span></a></div>",
+      "css": ".ds-bench{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.75rem;padding:1.5rem;background:var(--p-fill);font-family:var(--font)}.ds-persona{display:grid;gap:.2rem;min-height:56px;padding:1rem 1.5rem;border:2px solid var(--p-on);border-radius:14px;color:var(--p-on);text-decoration:none;transition:background-color .15s,color .15s}.ds-pn{font-size:1.25rem;font-weight:720;letter-spacing:-.01em}.ds-pd{font-size:.875rem;line-height:1.4;color:var(--p-on-2)}.ds-persona:hover,.ds-persona[aria-pressed=true]{background:var(--p-on);color:var(--p-fill)}.ds-persona:hover .ds-pd,.ds-persona[aria-pressed=true] .ds-pd{color:var(--p-fill)}.ds-persona:focus-visible{outline:3px solid var(--p-on);outline-offset:3px}"
+    },
+    {
+      "name": "Device Toggle",
+      "kind": "custom",
+      "refersTo": "device-toggle",
+      "description": "Pill segmented control on the bench switching the desktop/phone frame.",
+      "html": "<div class=\"ds-seg\" style=\"--p-fill:#1877c2;--p-on:#ffffff;--p-on-2:#fbfdfe;--p-ink:#166baf;--p-wash:#e1edf7;\" role=\"group\" aria-label=\"Device\"><button type=\"button\" aria-pressed=\"true\">Desktop</button><button type=\"button\" aria-pressed=\"false\">Phone</button></div>",
+      "css": ".ds-seg{display:inline-flex;padding:3px;border:1.5px solid var(--p-on-2);border-radius:999px;background:var(--p-fill)}.ds-seg button{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:0;border-radius:999px;background:transparent;color:var(--p-on);font-family:var(--font);font-weight:600;font-size:.875rem;cursor:pointer}.ds-seg button[aria-pressed=true]{background:var(--p-on);color:var(--p-fill)}.ds-seg button:focus-visible{outline:3px solid var(--p-on);outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lightbox",
+    "overview": "The site is a neutral viewing table. A cool paper-grey ground, white sheets and near-black ink make up the whole of Solaris's own palette; colour only arrives when a project is laid on the table, and then it arrives in that project's own primary, as a tall slab behind a phone, the field behind a card's screenshot, a pale wash behind a case-study hero, or a fully drenched demo section. Solaris owns the type: one variable grotesk, set heavy and tight at display sizes, carries the identity without a logo.\n\nDensity is calm and screenshot-led. Product screens are the imagery; they sit in thin frames on project-coloured fields, and phones stand up off the page with the one soft shadow. Motion is sparse and purposeful: slabs rise once on load, the demo bench's device frame morphs between desktop and phone, and interactive surfaces give small state feedback. Everything else holds still.\n\nDark mode ships as a first-class twin, not an inversion: the table turns to near-black, sheets to charcoal, and every project tint is re-derived so its text colour still passes WCAG AA against the dark ground.",
+    "keyCharacteristics": [
+      "Neutral table, coloured work: Solaris's chrome never takes a hue.",
+      "One family (Schibsted Grotesk Variable), heavy (760) and negatively tracked for headings.",
+      "Project colour is computed, not picked: wash, ink, fill and on-fill are derived per project and pushed to 4.6:1.",
+      "Three radii carry meaning: 14px screens, 28px slabs and cards, pills for every control.",
+      "Flat sheets with hairline borders; shadow only lifts product devices."
+    ],
+    "rules": [
+      {
+        "name": "The Work Is The Colour Rule",
+        "body": "Site chrome (header, nav, buttons, footer, chips, filters) uses neutrals only. A hue on the page must belong to a specific project and be scoped to that project's element.",
+        "section": "colors"
+      },
+      {
+        "name": "The Derived Tint Rule",
+        "body": "Never hand-pick a project's text or field colour. Run the project's primary through the tint derivation so ink, on-fill and on-fill-muted all clear 4.6:1 in both modes; a new tinted surface uses the existing `--p-*` roles, not raw project hex.",
+        "section": "colors"
+      },
+      {
+        "name": "The Drench Once Rule",
+        "body": "A full field of project colour behind body content (the demo bench) appears once per page; slabs, card media and the next-project panel are bounded shapes, not page-wide fields.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Every role is Schibsted Grotesk; hierarchy comes from weight (400 / 560-650 / 760 / 820), size and tracking, never from a second face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tight Heading Rule",
+        "body": "Headings set at 760 with negative tracking (-0.015em to -0.04em) and balanced wrapping; body text never inherits that tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Numbers Rule",
+        "body": "Numbers in data contexts and all `time` elements use tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Devices Float Rule",
+        "body": "Shadows belong to product screens and devices, never to cards, buttons, nav or text panels. Cards are separated by hairlines.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep chrome neutral and let colour enter only through a project's derived tint roles (fill, on-fill, ink, wash).",
+      "**Do** put product screenshots in the 14px hairline frame (desktop) or the 22px bezelled phone frame.",
+      "**Do** use a full pill for every control and 28px for slabs and cards.",
+      "**Do** set headings in Schibsted Grotesk 760 with negative tracking, body at 400 and 1.55 line-height.",
+      "**Do** keep touch targets at 44px minimum (48px for buttons) and the 3px ink focus outline at 3px offset; on project-fill fields switch the focus colour to on-fill.",
+      "**Do** honour reduced motion: slab rise, card lift transition, smooth scroll and the bench morph all switch off.",
+      "**Do** ship every new surface in both light and dark, using the dark neutral twins and re-derived dark tint values."
+    ],
+    "donts": [
+      "**Don't** give Solaris a brand accent colour or tint the header, footer or buttons with a hue of their own.",
+      "**Don't** use a project's raw primary as text on the page; use its derived ink.",
+      "**Don't** add shadows to cards, buttons or text panels; shadow is for devices only.",
+      "**Don't** add a second typeface or set labels in tracked-out uppercase.",
+      "**Don't** build a dark gradient hero, abstract 3D blobs or a row of three equal service cards.",
+      "**Don't** animate beyond the slab rise, the bench morph and small hover state feedback."
+    ]
+  }
+}

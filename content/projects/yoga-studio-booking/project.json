@@ -1,0 +1,92 @@
+{
+  "slug": "yoga-studio-booking",
+  "name": "Yoga studio booking and back office",
+  "client": "Sanggar Yoga Surabaya",
+  "industry": "Fitness and wellness (boutique yoga studio)",
+  "year": 2026,
+  "role": "Design, full-stack build and launch",
+  "durationWeeks": 4,
+  "liveUrl": null,
+  "tagline": "Class booking, front desk and owner finance for a small yoga studio, in one web app.",
+  "summary": "A complete web platform for a one-room yoga studio in Surabaya, Indonesia: a bilingual public website with a live timetable, online booking and class packages for customers, a front-desk console for payments, attendance and reminders, and a private finance area where the owner sees profit, cash and coach pay. It replaced a WhatsApp chat, a paper attendance list and a spreadsheet.",
+  "problem": "Every booking came in by WhatsApp and was written down by hand. The front desk had to check bank transfers one by one, keep track of who still had credits left on a class package, and chase people who booked and never paid. Classes were sometimes overbooked. The owner only found out how the month went after adding up chats, transfers and a spreadsheet, and coach pay was worked out by hand from the attendance list.",
+  "solution": "One web app with three doors. Customers book a class or buy a package from their phone, pay by bank transfer and get a WhatsApp confirmation. The front desk sees one to-do list: payments to verify, classes for today, reminders to send and memberships about to run out. The owner gets a plain-language finance area with profit by month, a cash book, coach pay worked out from real attendance, and an Excel export. The database itself guarantees that a class can never be overbooked and that credits are never spent twice.",
+  "outcomes": [
+    "Launched on 13 Nov 2026 with an opening voucher, four weeks after work started (TODO confirm launch date and promo)",
+    "Booking, payment checks and attendance moved from WhatsApp and paper to one app (TODO confirm)",
+    "No double bookings or overbooked classes since launch: the seat limit is enforced by the database (TODO confirm)",
+    "Coach pay and the monthly profit report are produced from the system instead of by hand (TODO confirm)",
+    "39 automated test suites guard booking, credits, payments and finance rules"
+  ],
+  "features": [
+    { "title": "Live public timetable", "description": "The website shows this week's classes with the seats left, coach and level, in Indonesian or English.", "persona": "customer" },
+    { "title": "Book in a few taps", "description": "Book a single class (drop-in) or spend a credit from a class package, and add a friend to the same booking.", "persona": "customer" },
+    { "title": "Class packages with credits", "description": "Buy a class package; the account shows credits left, expiry date and every class booked.", "persona": "customer" },
+    { "title": "Pay first, confirmed by the desk", "description": "Customers pay by bank transfer and tap \"I have paid\"; the seat is held until the desk confirms or the hold expires.", "persona": "customer" },
+    { "title": "Private class requests", "description": "Ask for a one-to-one session with a preferred coach and time; the studio confirms and sends the payment details.", "persona": "customer" },
+    { "title": "One to-do list for the day", "description": "The desk overview lists payments to verify, private-class requests, expiring memberships and tomorrow's reminders.", "persona": "frontdesk" },
+    { "title": "Payment verification queue", "description": "Approve or reject transfers in one place; approved bookings and packages activate straight away.", "persona": "frontdesk" },
+    { "title": "Schedule, attendance and cancellations", "description": "Generate the weekly timetable, mark who came, cancel a class and move or refund the people booked in it.", "persona": "frontdesk" },
+    { "title": "WhatsApp messages ready to send", "description": "Reminders, confirmations and payment details open as pre-written WhatsApp messages; no paid messaging service needed.", "persona": "frontdesk" },
+    { "title": "Customer records and search", "description": "Find anyone by name, WhatsApp number or booking code, see their packages and history, adjust credits with a reason.", "persona": "frontdesk" },
+    { "title": "Monthly profit at a glance", "description": "Income, costs and profit per month, by payment date or by class date, with the numbers behind every total.", "persona": "owner" },
+    { "title": "Cash book", "description": "Every payment, refund and expense in one list with filters, notes for money paid ahead, and an Excel export.", "persona": "owner" },
+    { "title": "Coach pay from real attendance", "description": "Pay per class grows with the number of people who came, using tiers the owner sets; bonuses and corrections are recorded.", "persona": "owner" },
+    { "title": "Studio settings", "description": "Prices, packages, vouchers, the promo banner, bank details and booking rules are changed without a developer.", "persona": "owner" }
+  ],
+  "personas": [
+    { "id": "customer", "label": "Customer", "description": "A regular student who books classes from her phone, uses package credits and pays by bank transfer." },
+    { "id": "frontdesk", "label": "Front desk", "description": "The studio admin who verifies payments, runs the timetable, marks attendance and sends WhatsApp reminders." },
+    { "id": "owner", "label": "Owner", "description": "Runs the studio: everything the desk can do, plus profit, cash and coach pay in the finance area." }
+  ],
+  "stack": {
+    "frontend": "TypeScript, React 18 (member area, admin, finance) and a lightweight vanilla TypeScript public site, built with Vite",
+    "backend": "Supabase: Postgres functions (RPC) for all booking, credit and payment rules, plus a Cloudflare Worker for staff-only operations",
+    "database": "PostgreSQL with row-level security, exclusion constraints and scheduled jobs (pg_cron)",
+    "hosting": "Cloudflare Pages, deployed by GitHub Actions",
+    "other": [
+      "WhatsApp click-to-chat (wa.me) message templates",
+      "SheetJS for Excel exports",
+      "Google Apps Script for off-site backups",
+      "Cloudflare Turnstile against bot sign-ups",
+      "Node test runner with PGlite for database tests"
+    ]
+  },
+  "highlights": [
+    "Overbooking is impossible by design: seat counts and credit use are checked inside the database, safe even when two people book the last seat at the same moment.",
+    "A credit ledger for class packages: every credit reserved, used, returned or adjusted is recorded with a reason.",
+    "Pay-first flow built around local bank transfers: seats are held for a set time, the desk verifies, unpaid holds expire on their own.",
+    "Finance that answers both owner questions: money received this month (payment date) and what this month's classes earned (class date), shown to add up.",
+    "Coach pay worked out from attendance with owner-set tiers, so payroll takes minutes.",
+    "Security hardening: row-level security on every table, input limits and an audit log of staff actions."
+  ],
+  "screenshots": [
+    { "file": "screenshots/01-home-hero.png", "caption": "Public website: the studio's front page", "persona": "customer" },
+    { "file": "screenshots/02-public-schedule.png", "caption": "Live timetable with seats left, on the public site", "persona": "customer" },
+    { "file": "screenshots/03-customer-home.png", "caption": "Member area: next classes, credits left and package expiry", "persona": "customer" },
+    { "file": "screenshots/04-customer-book.png", "caption": "Booking a class with a package credit", "persona": "customer" },
+    { "file": "screenshots/05-desk-overview.png", "caption": "Front desk: today's to-do list", "persona": "frontdesk" },
+    { "file": "screenshots/06-desk-verify.png", "caption": "Front desk: bank transfers waiting to be verified", "persona": "frontdesk" },
+    { "file": "screenshots/07-desk-schedule.png", "caption": "Front desk: the week's classes and bookings", "persona": "frontdesk" },
+    { "file": "screenshots/08-owner-overview.png", "caption": "Owner: monthly income, costs and profit", "persona": "owner" },
+    { "file": "screenshots/09-owner-cash.png", "caption": "Owner: the cash book", "persona": "owner" },
+    { "file": "screenshots/10-owner-payroll.png", "caption": "Owner: coach pay from attendance", "persona": "owner" },
+    { "file": "screenshots/m1-customer-home.png", "caption": "Member area on a phone", "persona": "customer" },
+    { "file": "screenshots/m2-customer-book.png", "caption": "Booking on a phone", "persona": "customer" },
+    { "file": "screenshots/m3-desk-overview.png", "caption": "Front desk overview on a phone", "persona": "frontdesk" }
+  ],
+  "demo": {
+    "type": "bundle",
+    "entry": "demo/app/index.html",
+    "personas": ["customer", "frontdesk", "owner"],
+    "basePath": "/demos/yoga-studio-booking/"
+  },
+  "colors": {
+    "primary": "#566B4E",
+    "accent": "#E9D9A6",
+    "background": "#FAFBF8",
+    "text": "#2F3A2B"
+  },
+  "fonts": ["Poppins", "Cormorant Garamond"],
+  "logo": null
+}
